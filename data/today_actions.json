@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app",
-   "what": "开源 AI 视频创作平台，集成剧本创作与短剧全流程制作",
-   "why_today": "2.3万星开源短剧工具，且今日有 v2.0.12 版本更新，可直接本地部署测试分镜与角色一致性，压缩单集制作成本",
-   "time_est": "2-3小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+   "name": "即梦4K长镜头与人物一致性功能",
+   "what": "字节跳动旗下AI视频生成工具，新版本支持4K长镜头和人物一致性",
+   "why_today": "S级情报显示该升级直接提升短剧制作质量与效率，是抢平台流量红利的关键窗口",
+   "time_est": "2小时",
+   "source": "AI 创作，走过产能竞速之后 | 即梦4K长镜头与一致性升级，直接提升短剧制作质量与效率"
+  },
+  {
+   "name": "Toonflow v2.0.12",
+   "what": "开源一站式AI短剧/漫剧创作工具，集成剧本、分镜、视频生成",
+   "why_today": "S级情报推荐本地部署测试，且今日有版本更新，可降本提效替代付费管线",
+   "time_est": "3小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
   },
   {
    "name": "vertical-drama-director-skills",
-   "what": "端到端竖屏短剧 AI 流水线，含分镜/提示词/剪映草稿/质检脚本",
-   "why_today": "直接可用的 37 个脚本，clone 即可跑通，能立刻接入现有短剧生产流程大幅提效",
-   "time_est": "1-2小时",
+   "what": "端到端竖屏短剧Agent管线，含37个脚本，可接入剪映草稿流程",
+   "why_today": "S级情报建议克隆跑通，直接对标核心业务，大幅提效短剧量产",
+   "time_est": "2小时",
    "source": "[GitHub] shiz81463/vertical-drama-director-skills: End-to-end AI verti"
   },
   {
-   "name": "Magi 2",
-   "what": "30秒 1080p 带音频的 AI 视频生成器",
-   "why_today": "新品发布，直接可用于短剧/漫剧素材批量生产，需立即评估角色一致性和音频质量以判断能否替代现有管线",
-   "time_est": "1小时",
-   "source": "[新品] Magi 2: AI video generator for 30-second 1080p clips with audio"
-  },
-  {
-   "name": "即梦（最新4K/长镜头版）",
-   "what": "AI 视频生成工具，升级了 4K、长镜头与一致性能力",
-   "why_today": "在北美 ROI 崩盘、量产内卷背景下，用即梦精品化能力做差异化短剧是摆脱价格战的关键路径，需实测其 4K 与长镜头能否用于短剧生产",
+   "name": "可灵/Veo替代工具",
+   "what": "Sora关停后的替代视频生成工具，用于短剧生产链迁移",
+   "why_today": "S级情报显示Sora关停，需紧急排查依赖并测试替代工具，早期红利窗口",
    "time_est": "1.5小时",
-   "source": "[A] AI 创作，走过产能竞速之后"
+   "source": "[HN] Disney Exits OpenAI Deal After AI Giant Shutters Sora"
   },
   {
-   "name": "Claude Ship",
-   "what": "Anthropic 的 AI Agent 全流程代码交付工具",
-   "why_today": "内部 PR 合并量 3 个月翻倍、回滚比例下降超 40%，小团队可用 Agent 低成本批量开发上架小工具，需跑一个插件小需求验证",
+   "name": "ComfyUI v0.46.0",
+   "what": "节点式AI图像/视频生成工作流工具，新增LTX/MiniMax节点",
+   "why_today": "版本更新带来新视频生成能力，可扩展短剧风格多样性",
    "time_est": "1小时",
-   "source": "[A] Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍"
+   "source": "[版本更新] ComfyUI v0.46.0: v0.46.0"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后的替代工具迁移与竞品动态",
-   "reason": "Sora 关停意味着依赖它的短剧生产管线需紧急迁移，同时竞品工具会趁机抢占市场，需持续跟踪替代方案成熟度与迁移成本"
+   "item": "欧洲短剧订阅转化与本地化题材偏好",
+   "reason": "欧洲订阅转化仅3.2%、德国退款6%，需重估选品逻辑，暂停按国内爆款采购，小成本测试本地偏好题材"
   },
   {
-   "item": "Tidal 拒绝 AI 音乐及平台对 AI 内容的监管趋势",
-   "reason": "预示平台对 AI 内容监管趋严，可能波及短剧配乐 AI 生成与投放合规，需持续观察政策扩散范围"
+   "item": "Tidal拒绝AI音乐及海外平台AI内容监管趋势",
+   "reason": "预示海外平台对AI内容监管趋严，需评估对AI短剧配乐/音频的影响"
   },
   {
-   "item": "印度方言短剧审核新规与本地化红线",
-   "reason": "泰米尔语/孟加拉语剧本限流导致完播率与投放成本双恶化，审核标准模糊，需持续跟踪平台价值观红线变化以调整剧本模板"
+   "item": "澳新与北美支付回款及CPA成本",
+   "reason": "Stripe回款周期长、CPA飙升，影响SaaS现金流和投放策略，需研究本地支付方案和激活漏斗优化"
   }
  ],
  "research_topics": [
   {
-   "topic": "北美短剧投放 ROI 从 0.9 跌至 0.55 的归因与止损策略",
-   "why": "直接亏钱，需研究是砍素材产能还是调排期，并测算 AI 素材工厂替代人工剪辑的降本幅度与回本周期"
+   "topic": "《AIGC内容生产行业自律公约》版权条款",
+   "why": "国内AIGC版权规范趋严，影响知识付费课程合规与短剧素材版权，需研读并检查现有素材合规性"
   },
   {
-   "topic": "印度区内容审核雷区清单与素材预审流程",
-   "why": "印度上架被拒两次、方言短剧限流，审核标准模糊，整理雷区清单可建立预审流程并衍生本地化审核咨询服务"
+   "topic": "印度短剧完播率38%背后的内容与变现策略",
+   "why": "印度市场内容供给缺口可切入，分析其完播率数据可反推自身投放策略"
   },
   {
-   "topic": "DeepSeek API 缓存命中降本策略与 Token 成本核算",
-   "why": "梁文锋展示 Token 成本，缓存命中可大幅降本，需测算自己工具调用 DeepSeek 的 API 成本以优化调用策略"
+   "topic": "非洲（肯尼亚）短剧本地化题材差异",
+   "why": "肯尼亚完播率仅11%，暴露非洲市场题材本地化差异，需用完播率+付费转化双指标拆解并测试AB"
   }
  ],
- "daily_focus": "今天先 clone 并跑通 vertical-drama-director-skills 的 37 个脚本，验证其能否直接接入现有短剧生产流程并量化提效幅度。"
+ "daily_focus": "立即测试即梦4K长镜头与人物一致性功能，并更新短剧制作工作流以抢平台流量红利"
 }
