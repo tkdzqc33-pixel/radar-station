@@ -25820,6 +25820,204 @@
    "date": "2026-11-29",
    "category": "other",
    "level": "B"
+  },
+  {
+   "title": "腾讯明日将发布AI原生语音助手Chatterfly",
+   "link": "https://www.36kr.com/newsflashes/4090515735476614",
+   "summary": "据腾讯云消息，腾讯将于11月30日上午10点发布AI原生语音助手Chatterfly。",
+   "source": "36氪 - 快讯",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相",
+   "link": "https://www.36kr.com/newsflashes/4090350580873608",
+   "summary": "近日，月之暗面开发者关系负责人唐飞虎在社交平台X上发文透露，自己已与公司HR沟通离职决定及后续工作交接事宜。值得注意的是，唐飞虎随后转发了Anthropic的开发者关系岗位招聘信息，并配文“捞捞我”，引发外界关注。2026年云桥大会上，唐飞虎曾以月之暗面Kimi开发者关系负责人的身份出席技术圆桌，却身穿一套酷似竞争对手DeepSeek拟人化形象“鲸鱼娘”的蓝白色女仆装登台。（新浪科技）",
+   "source": "36氪 - 快讯",
+   "date": "2026-11-29",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作",
+   "link": "https://www.36kr.com/newsflashes/4090263149738624",
+   "summary": "OpenAI 当地时间11月27日在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。 OpenAI Group PBC、硬件公司io Products及两名前苹果员工共提出12项反诉主张，涉及侵害商业秘密、干预供应商合同、限制员工流动等。反诉方请求法院颁布禁令并判给损害赔偿，具体金额有待在审理中举证。（财联社）",
+   "source": "36氪 - 快讯",
+   "date": "2026-11-29",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "全国微短剧累计用户规模突破8.5亿 市场迈入千亿量级",
+   "link": "https://www.36kr.com/newsflashes/4090225015748998",
+   "summary": "近年来，我国微短剧发展迅速。数据显示，全国微短剧累计用户规模突破8.5亿，市场迈入千亿量级。与此同时，微短剧也正在成为地方文旅传播与吸引客流的轻量化载体。数据显示，2026年国家广播电视总局“微短剧+”行动计划，两批共281部推荐剧目中，“跟着微短剧去旅行”文旅赛道共入选131部，居各单元之首。多地依托本土资源，把非遗、民俗、自然景观、茶文化等特色元素搬进短剧，通过线上优质内容引流，带动线下景区、商圈消费，让线上流量转化为实实在在的消费增量。（央视财经）",
+   "source": "36氪 - 快讯",
+   "date": "2026-11-29",
+   "category": "short_drama",
+   "level": "A"
+  },
+  {
+   "title": "沙特 TikTok 直播红人合作排期总对不上，该压红人数量还是加人手？",
+   "link": "https://www.baijing.cn/question/639050",
+   "summary": "我们做中东饰品，沙特 TikTok 直播刚起量，3 个人盯红人对接和直播排期。上个月谈了 11 个本地红人，实际开播只成了 4 场，两场因为红人临时改时间跟我们的上新节奏撞了，一场话术没对齐，转化只有 0.6%。现在斋月后的排期表已经排到月底，人手明显不够，每场直播前的脚本确认和货盘核对都要拖两天。试过提前两周锁档期、也试过用固定话术模板，还是卡在红人配合度和我们自己的审核节奏上。这种情况是该先砍红人数量保执行，还是先加人？",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "short_drama",
+   "level": "A"
+  },
+  {
+   "title": "澳新市场AI订阅工具CPA涨到38澳元，拒付率还压不住，该先砍投放还是先换支付通道？",
+   "link": "https://www.baijing.cn/question/639049",
+   "summary": "我们做AI写作助手订阅，澳新市场刚起量三个月，团队6个人，月投放预算大概1.2万澳元。前两个月Meta和Google合计CPA还在22澳元左右，这个月直接冲到38澳元，同期Stripe后台拒付率从0.6%涨到1.9%，主要集中在首次扣费那笔。已经试过把试用期从7天缩到3天、在落地页加本地支付方式说明，拒付没降多少，CPA也没回落。现在卡在预算分配上：是先把投放收紧保住现金流，还是先换支付服务商或加本地钱包通道把拒付压下来再谈量？想听听做过澳新订阅的同行判断标准是什么。",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "TikTok Shop 日本站直播选品，素材本地化后转化反而掉了怎么办？",
+   "link": "https://www.baijing.cn/question/639048",
+   "summary": "TikTok Shop 日本站刚起量，团队 6 人，主营家居收纳小件，月投放预算约 3 万人民币。直播选品用的是国内爆款清单，素材直接翻译配音，结果日本直播间平均停留只有 40 秒，点击转化 1.2%，比韩国站同款低一半。后来换成日本素人出镜、日语原声讲解，停留涨到 1 分 20 秒，但下单转化没起来，退货咨询里反复出现“和想象中不一样”。现在卡在选品和素材的匹配上：国内卖点讲“省空间”“大容量”，日本用户更在意尺寸细节和使用场景，试过加字幕标注厘米数、拍收纳前后对比，效果都不稳定。想确认的是，日本站直播选品到底该按本地生活场景重新筛一遍，还是先在现有爆款里挑适合日语讲解的品类做深？",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "short_drama",
+   "level": "B"
+  },
+  {
+   "title": "墨西哥独立站投放CPA涨到18美元，RFC和清关卡住后该不该转本土仓？",
+   "link": "https://www.baijing.cn/question/639047",
+   "summary": "墨西哥独立站做3C配件，起量阶段，月投放预算约1.2万美元，主投Meta和Google。上个月CPA从9美元涨到18美元，转化率掉到1.1%。排查发现两个卡点：一是清关用DHL小包直发，RFC税号还没下来，部分订单被卡在海关7-10天，客户退款率升到8%；二是落地页没做西班牙语本地化，支付只接了PayPal。已经试过换素材、加WhatsApp客服、投KOL，CPA没降。现在纠结是先解决RFC和清关转本土仓，还是继续烧广告等自然转化。想直接问：在墨西哥市场，RFC没下来之前，独立站投放是该先压预算等合规，还是转本土仓用美客多物流？",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "东南亚海外仓备货周转慢，广告CPA涨到多少该砍SKU？",
+   "link": "https://www.baijing.cn/question/639046",
+   "summary": "印尼和泰国两个海外仓加起来压了约 120 万人民币的货，周转天数从 45 天拉到 78 天，滞销 SKU 占了三分之一。同时 Shopee 和 TikTok Shop 的投放成本在涨，印尼站一个美妆小件的 CPA 从 1.8 万印尼盾涨到 3.2 万印尼盾，泰国站从 25 泰铢涨到 41 泰铢，转化率没怎么动。团队 12 个人，月投放预算大概 8 万美元，现在两边的钱都在烧：一边是仓租和滞销，一边是拉不动的 CPA。已经试过把滞销 SKU 降价清仓、把预算往泰国站倾斜，但印尼的仓租还是照付，泰国站 CPA 也没降下来。卡在不知道该先砍 SKU 止损还是先保投放规模，判断标准到底是什么？",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "TikTok Shop 马来站达人寄样，同一套素材为什么本地达人接受度差这么多？",
+   "link": "https://www.baijing.cn/question/639045",
+   "summary": "我们在马来西亚做家居收纳类目，TikTok Shop 马来站刚起量，本地团队 5 人，月寄样预算约 8000 马币。同一批寄样素材，给马来族达人用英文脚本加中文字幕，完播率只有 12%，评论区常问产品是不是中国直发；换成马来语口播、本地家庭场景拍摄后，完播率到 31%，但华人达人对马来语版本又反馈节奏太慢。现在卡在素材本地化标准上：寄样前是否要按达人族群拆分脚本版本，还是统一用英文加本地场景？判断素材该不该重拍的标准是什么？",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "short_drama",
+   "level": "B"
+  },
+  {
+   "title": "越南短剧上线两周完播率跌到18%，本地化素材到底该怎么改？",
+   "link": "https://www.baijing.cn/question/639044",
+   "summary": "我们做竖屏短剧出海，越南是我们进东南亚的第一站，团队8个人，内容加投放各一半。上线前两周买量跑得还行，第三周开始完播率从35%掉到18%，付费转化也跟着腰斩。复盘发现越南用户对霸总复仇这类开场接受度明显低于印尼，评论区有人说“太吵”“看不懂人物关系”。我们试过把字幕从机器翻译换成越南本地兼职校对，也调整了前3秒的冲突镜头，但数据没回来。卡在不知道是题材本身不吃，还是配音、节奏、封面素材的本地化没做到位。想直接问：判断越南短剧素材能不能跑，你们一般看哪几个前置指标？",
+   "source": "白鲸出海",
+   "date": "2026-11-29",
+   "category": "short_drama",
+   "level": "S"
+  },
+  {
+   "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
+   "link": "https://www.ithome.com/1/034/132.htm",
+   "summary": "IT之家 11 月 29 日消息，谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快， 得益于递归式自我改进技术 （IT之家注：即允许 AI 系统自我升级的技术）的进展。他同时强调，为防范人工智能失控风险， 谷歌不会完全放弃人类监督 。 “人工智能可能是我们这个时代最重要的技术…… 谷歌正在全力推进，”卡武库奥卢以此驳斥了外界关于谷歌已放弃赶超竞争对手的猜测。“公司的重心始终在于技术前沿，这一点我们从未动摇。” 在具体产品方面，卡武库奥卢表示最令他鼓舞的是中端模型 Neon —— 该模型在价格与性能之间找到了“最佳平衡点”。自本月早些时候发布以来，Neon 在谷歌旗下 Antigravity 编程工具及面向消费者的 Gemini 应用中， 均创下了单日使用量新高 。 不过，他拒绝透露具体的用户规模或市场份额数据：“现在下结论还为时过早，但初步市场反馈非常强劲。用户总会迅速转投更好用的产品。”",
+   "source": "IT之家",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "腾讯官宣明日发布 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”",
+   "link": "https://www.ithome.com/1/034/109.htm",
+   "summary": "IT之家 11 月 29 日消息，腾讯今日宣布，将于 11 月 30 日 10:00 发布腾讯 AI 原生语音助手 Chatterfly，号称“能动口绝不动手”。 直播中，多位鹅厂员工将现场挑战不用键盘工作的一天，写周报、做策划、写邮件、用 AI 编程…… 只靠一张嘴，究竟能完成多少工作？ 据IT之家此前报道，腾讯 Chatterfly 输入法在今年 9 月就已开启内测，支持 macOS 和 Windows 系统，后续又发布了安卓版本，iOS 版本目前仍显示为即将发布。 官网显示，Chatterfly 除了将语音变成文字外， 还能理解上下文 ，识别不同的意图和场景，还能听懂用户的需求， 帮用户执行任务 。",
+   "source": "IT之家",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "马斯克再谈 SpaceX 算力对外租赁，嘲讽对手是“伪超大规模厂商”",
+   "link": "https://www.ithome.com/1/034/103.htm",
+   "summary": "IT之家 11 月 29 日消息，当地时间 28 日，据外媒 Wccftech 报道，过去几天，埃隆 · 马斯克多次声称，Anthropic 打算从 SpaceX 租用更多算力。但 SemiAnalysis 机构研究部门近期发布的一份简报，对这一说法提出了直接质疑。 面对外界质疑，马斯克不仅没有收回此前的说法，还进一步透露，谷歌同样有意增加从 SpaceX 租用的算力。他还借机 嘲讽其他超大规模云服务商动作迟缓 ，称他们与其叫作超大规模云服务商，不如称为“伪超大规模厂商”（hyposcalers）。 本月早些时候，Anthropic 高管在与卖方分析师的一次会议上直言，公司与 SpaceX 的算力租赁协议不会延续至明年年中之后。 这一消息传出后，马斯克对此表现得颇为不以为意，称 SpaceX 很乐意收回这些算力，但实际情况恰恰相反。 几天后，马斯克更进一步，直接宣称：“我和 Anthropic 沟通时，他们告诉我，他们极有可能继续向 SpaceX 租用算力，而且希望租用的规模还要大得多。” 不过，本周早些时候，SemiAnalysis 机构研究部门的一份简报又带来了新的说法：Anthropic 可能不会续签与 SpaceX 之间涉及约 50000 块 H200 GPU 的集群租赁协议。 这笔生意对 SpaceX 的影响不小。2026 年第三季度， Anthropic 贡献了 SpaceX 近三分之一的收入 。按照现有安排，从 2026 年 12 月起，待合同约定的算力全部交付后，Anthropic 每月将向 SpaceX 支付 31 亿美元 （IT之家注：现汇率约合 206.92 亿元人民币） 。不过，2027 年初之后，这份协议可以提前 90 天通知取消。 SemiAnalysis 的简报还透露，SpaceX 已经开始向其他客户推介这部分算力资源，预计最早于 2027 年初开放使用，报价约为每 GPU 小时 5 美元 （现汇率约合 33.4 元人民币） 。 与此同时，据报道，SpaceX 还大幅下调了小型算力集群的 Blackwell GPU 现货租赁报价，从每 GPU 小时约 15.0 至 15.5 美元 （现汇率约合 100.1 至 103.5 元人民币） 降至 10 至 12 美元 （现汇率约合 66.7 至 80.1 元人民币） 。这也使小型集群的报价与大型集群持平，后者已经在为 Anthropic 和谷歌等大客户提供服务。 对于 Anthropic 和谷歌未来的算力需求，马斯克也在 X 上作出了回应。他在一则讨论两家公司未来算力需求的帖子下留言称：“我不确定哪家公司会租用更多算力， 但谷歌已经表达了从我们这里租用更多算力的意愿 。” 目前，谷歌每月向 SpaceX 支付 9.2 亿美元 （现汇率约合 61.41 亿元人民币） 租用算力，双方的协议期限截至 2029 年 6 月。 马斯克还解释了 SpaceX 为何下调部分客户的 Blackwell GPU 现货租赁报价。他指出，算力租赁市场正在出现分化：用于高带宽训练的大规模、完整算力集群价格仍在上涨，有时涨幅相当可观；小型集群的租赁价格则在下降。 他对此解释道：“针对高带宽训练配置的大规模、完整算力集群，租赁价格正在上涨，有时涨幅相当显著；但对于规模较小的算力资源（GPU 数量不足约 5000 块），租赁价格正在下降。总体而言，SpaceX 算力的 GPU 平均租赁价格正在上涨。” 此外，马斯克还把矛头指向 SpaceX 的超大规模算力竞争对手， 嘲讽他们动作迟缓，并认为他们根本称不上真正的超大规模服务商 。“人们根本不知道，一家硬件实力极强的公司进入一群行动迟缓者的领域后，会发生什么。…… 称他们为‘伪超大规模厂商’或许更准确。” 按照 SpaceX 的规划，到 2026 年底，公司算力容量将达到 2.5 至 3GW，2027 年还将新增约 10GW，使总容量达到约 13GW。若把供电和冷却基础设施也计算在内，整体规模目标则高达 20GW。 为支撑这项扩张，SpaceX 仅 2027 年的算力相关资本支出就预计将飙升至 3,900 亿美元 （现汇率约合 2.6 万亿元人民币） ，平均每 GW 约需投入 300 亿美元 （现汇率约合 2,002.5 亿元人民币） 。",
+   "source": "IT之家",
+   "date": "2026-11-29",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "覆盖人口超 20 亿的印度电子政务平台 DIGIT 曝出严重 SQL 注入漏洞",
+   "link": "https://www.ithome.com/1/034/093.htm",
+   "summary": "IT之家 11 月 29 日消息，当地时间 27 日，据外媒 The Register 报道，印度免费的电子政务平台 DIGIT 曝出 严重 SQL 注入漏洞 ，多家使用该平台的机构需要尽快安装安全补丁，以保护 20 亿名公民免于风险。 DIGIT 是一套模块化电子政务服务平台，提供 身份验证、支付收取等 基础功能。第三方开发者也可以自行开发 DIGIT 模块，目前已有大量开发者参与其中，推出了涵盖出生和死亡证明管理、税费征收、水处理厂运营等不同用途的扩展模块。 DIGIT 在印度政府体系中应用广泛，全国所有邦和中央直辖区政府均已采用该平台，使用者还包括 超过 20000 个地方政府机构 。 印度也在向海外推广 DIGIT。这是该国数字化政策的一部分：将为自身需求开发的软件转化为数字公共产品（DPI），免费提供给其他国家。目前，已有 9 个国家在不同程度上部署了 DIGIT，分别是 莫桑比克、利比里亚、塞内加尔、尼日利亚、布隆迪、埃塞俄比亚、印度尼西亚、牙买加和斯里兰卡 。 印度人口约 14 亿，印度尼西亚约 2.8 亿，尼日利亚约 2.4 亿。加上其他采用 DIGIT 的国家，使用该平台的政府所覆盖的 人口总数超过 20 亿 。然而，DIGIT 存在的 CVE-2026-136706 漏洞，正使其中部分民众面临风险。 该漏洞是一处严重程度评分达到 9.3 分的 SQL 注入漏洞，问题出在受影响的用户与访问控制服务组件：系统在构建和执行 SQL 查询时，没有正确处理用户输入的数据。 印度计算机应急响应小组（CERT-In）警告称，未经身份验证的远程攻击者可以通过向目标系统中存在漏洞的 API 接口发送特制数据，发动攻击。一旦攻击成功，攻击者就可能执行任意 SQL 查询，进而未经授权地获取、修改或删除目标系统中的数据库信息。 负责 DIGIT 项目的 eGov India 已公布修复该漏洞的更新补丁源代码。 地方政府通常通过中央或邦政府运营的大型部署，以 SaaS（IT之家注：软件即服务）方式使用 DIGIT。但即便如此，目前分布在各个城市及其他机构的运行实例已经超过 1000 个。 这些机构因此也需要将 DIGIT 漏洞修复列入紧急工作清单，与 Java、PHP、vCenter 等其他突然需要紧急安全更新的常用技术一并处理。",
+   "source": "IT之家",
+   "date": "2026-11-29",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "中产育儿集体进入“纯过日子”时代",
+   "link": "https://www.huxiu.com/article/4909280.html",
+   "summary": "大家好，我是卷卷兔。临近年末，一个热梗在社交媒体上突然火了：喝大水，睡大觉，练薄肌。比如拎一桶2升的纯净水去上班，晚上早点睡，有空就撸铁、徒步，身体要什么就给什么，俗称「全民进入纯过日子时代」，不瞎卷了，把力气收回到吃饭、睡觉、上班这些生活本身。有意思的，几乎同时，我发现中产育儿也开始进入「纯过日子」时代。有...... 本文来自微信公众号： 谷雨星球 ，作者：卷卷兔，原文标题：《中产育儿集体进入「纯过日子」时代》 大家好，我是卷卷兔。 临近年末，一个热梗在社交媒体上突然火了：喝大水，睡大觉，练薄肌。 比如拎一桶2升的纯净水去上班，晚上早点睡，有空就撸铁、徒步，身体要什么就给什么，俗称「全民进入纯过日子时代」，不瞎卷了，把力气收回到吃饭、睡觉、上班这些生活本身。 有意思的，几乎同时，我发现中产育儿也开始进入「纯过日子」时代。有点像在美国流行起来的「贝塔妈妈」，不再迷信外界资源堆砌，把目光转回更务实的生活本身。 更神奇的是，这些总说「什么也不管」的家长，却总是能养出很不错的孩子，「纯过日子」，是有点东西在身上的。 日子过好了，才有动力 「纯过日子」听起来有点虚，但落到一个我们具体生活里，其实就是两个场景：一个是在家里，做饭、收拾、照顾彼此；一个在屋外，爬山、逛菜市场、在河边发呆。 而这两件事，反而是被「学习优先」挤得最狠的。家务被一句「你只管好好学习」免掉了，户外被补习班和作业挤没了。 这也是为什么，很多家长开始纯过日子，第一件事就是把这两样还给孩子。 那它们到底给了孩子什么？ 先说一个几乎每个家里都发生过的场景。 你在厨房择菜，三四岁的孩子跑过来：「妈妈，我来帮你！」 你看一眼他湿乎乎的小手，再看一眼钟：「去去去，这儿不用你，看书去。」 再过几年，你喊他收一下碗筷，他窝在沙发上不动：「我作业还没写完呢。」 这个变化，心理学家也研究了很多年。德国马普所的心理学家Felix Warneken和Michael Tomasello发现，18个月大的宝宝，看到大人够不着东西，会自己摇摇晃晃跑过去递，这时候没人教，也没人夸，都是自发主动的。 后来他们又做了一个实验：一组20个月大的宝宝，每帮一次忙，就能拿到一个小奖品。等奖品停了，这组宝宝帮得反而少了。而那些只得到一句夸奖、或者什么都没得到的宝宝，还是照样主动帮。 所以，给父母帮忙这件事，孩子天生就想做。一旦变成交易，劲儿就没了。 ■这个状态在心理学上叫做Reactance（心理抗拒），同一个要求，用控制的口吻说出来，孩子更想对着干，也更不想去做 那做家务对孩子有没有好处？ 澳大利亚拉筹伯大学2022年调查了207个家庭，5到13岁的孩子里，给自己做饭、帮全家做饭这类家务做得多的，工作记忆和管住冲动的能力更好。 不过也得说句实话，这类研究还看不清因果，也可能是本来就更有条理的孩子，更愿意干家务。休斯顿大学的另一项研究，跟踪一批孩子从10岁到16岁，就没发现做家务能让孩子的自控力变强。 所以我更愿意这样理解家务： 它未必能直接把孩子「练聪明」，但它能让孩子一直保有「我对这个家有用」的感觉。这份感觉，就是自驱力的底子。 哈佛大学发布的教育报告也显示，不如让孩子做家务👉🏻哈佛联合数百所大学发声：孩子忙着「改变世界」，却做不好一件小事 ■小时候经常做家务的孩子，长大后可能赚钱也更多 户外这件事，证据更扎实一些。 伊利诺伊大学的研究者带一群有注意力缺陷的孩子，分别在公园、市中心、居民区各走20分钟。在公园走完的那次，孩子做专注力测试的成绩最好。 研究者估算，这个效果和当时一项药物研究的效果差不多，甚至更大。 在巴塞罗那，研究者跟踪了约2500名7到10岁的小学生一整年。学校周围绿植越多，孩子的工作记忆进步越大，走神也越少。 还有一个家长最揪心的：近视。 中山大学中山眼科中心在广州12所小学做了一项随机试验，一半学校每天多上约40分钟户外课。三年后，户外组的近视发生率约30%，另一组接近40%，差别还真的不小。 很多网友说，开始认认真真「纯过日子」之后，亲子关系好像也变好了。 比利时鲁汶大学的心理学家Moïra Mikolajczak研究「父母倦怠」很多年。她的团队追踪了上千名父母，发现被养育耗干的父母，后来更容易对孩子不管不顾，也更容易发火、动手。 她给家长的建议特别容易做到：凡是能让父母充上电、不被耗干的事，对孩子都是好事。 而且，父母的状态，孩子是能敏锐捕捉得到的。 2014年，加州大学旧金山分校的研究者Sara Waters请来69位妈妈，带着12到14个月大的宝宝到实验室。妈妈们先离开宝宝，单独给两位评委做演讲。有的妈妈收到点头和微笑，有的收到皱眉、摇头、抱臂，还有的评委全程面无表情。 母子重聚几分钟之内，被冷脸对待过的妈妈，她们的宝宝心率明显升高了。宝宝什么也没看见，身体却把妈妈带回来的压",
+   "source": "虎嗅资讯-全部",
+   "date": "2026-11-29",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Docsmith: Free PDF scanner, signer & form filler. Private, on-device.",
+   "link": "https://www.producthunt.com/products/docsmith?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Docsmith is the all-in-one document app that crafts and shapes your paperwork. Scan, import, sign, fill in, mark up, split, merge and protect documents, then share a clean PDF in seconds. No account o",
+   "source": "Product Hunt",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] ThreadMint: Outline, redact & export AI chats 100% locally",
+   "link": "https://www.producthunt.com/products/threadmint?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "ThreadMint is a 100% local Chrome and Edge extension for ChatGPT, Google Gemini, Claude, and DeepSeek. Navigate long threads with a live Side Panel outline, auto-redact API keys, emails, and user path",
+   "source": "Product Hunt",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[新品] RestaurantDoctorAI: 24/7 AI phone ordering, table bookings & menu SEO audits",
+   "link": "https://www.producthunt.com/products/restaurantdoctorai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "All-in-one AI operations platform for independent restaurants. Answer every call 24/7 with AI takeout ordering and live table bookings, manage your host stand floor view, and run instant AI visibility",
+   "source": "Product Hunt",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] SwiftTool Hub: 211+ Free Online Tools, Converters, PDF & Calculators",
+   "link": "https://www.producthunt.com/products/swifttool-hub?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "211+ free browser tools: AI & T-shirt background removers, 50KB image compressor, PDF tools, IFSC checker & converters.",
+   "source": "Product Hunt",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] OutbidMyAI: Launch your AI product for free. Let the community decide.",
+   "link": "https://www.producthunt.com/products/outbidmyai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "OutbidMyAI is a free launch and discovery platform for AI startups and tools. Submit your product at no cost, explore what other founders are building, and take part in weekly Showdowns where communit",
+   "source": "Product Hunt",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[新品] PaidPilot: Free invoices, estimates, receipts & checks. No signup.",
+   "link": "https://www.producthunt.com/products/paidpilot?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "PaidPilot is free browser software for invoices, estimates, receipts, checks, QR codes, and a check register. No signup. An optional Pro license is $7 a month or $49 a year.",
+   "source": "Product Hunt",
+   "date": "2026-11-29",
+   "category": "ai_tools",
+   "level": "B"
   }
  ]
 }
