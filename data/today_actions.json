@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow v2.0.12",
-   "what": "开源一站式 AI 短剧/漫剧创作工具，集成剧本创作到视频生成全流程",
-   "why_today": "2.3万星开源项目发布 v2.0.12 版本更新，可直接本地部署测试剧本分镜到视频全流程，替代付费管线压缩制作成本",
-   "time_est": "2-3小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app & [版本更新] Toonflow短剧工具 v2.0.12"
+   "name": "Toonflow-app",
+   "what": "开源 AI 视频创作平台，集成剧本创作到成片的全流程短剧/漫剧制作工具",
+   "why_today": "S 级情报，开源短剧全流程工具可直接替代付费管线，降本提效，且与我短剧出海业务高度同构",
+   "time_est": "2-3 小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
    "name": "vertical-drama-director-skills",
-   "what": "端到端竖屏短剧 Agent 流水线，含37个脚本可接入剪映草稿",
-   "why_today": "S级情报，直接提效核心短剧业务，可克隆仓库跑通全流程并评估作为课程案例的潜力",
-   "time_est": "2-3小时",
-   "source": "[GitHub] shiz81463/vertical-drama-director-skills"
+   "what": "端到端竖屏短剧 Agent 管线，含 37 个脚本覆盖制作与质检",
+   "why_today": "S 级情报，直接对标核心业务，克隆跑通后可对比现有流程提升产能与质检效率",
+   "time_est": "2-3 小时",
+   "source": "[GitHub] shiz81463/vertical-drama-director-skills: End-to-end AI verti"
   },
   {
-   "name": "即梦 4K 长镜头 + 人物一致性",
-   "what": "字节跳动 AI 创作平台的 4K 长镜头生成与人物一致性功能",
-   "why_today": "情报显示即梦刚完成 4K 长镜头与一致性升级，直接决定短剧制作质量与成本，是精品化差异化路线的关键工具",
-   "time_est": "1-2小时",
-   "source": "[A] AI 创作，走过产能竞速之后"
+   "name": "Open-Sora",
+   "what": "开源视频生成模型，可本地部署生成短剧片段",
+   "why_today": "S 级情报，Sora 关停后需紧急评估替代视频模型，Open-Sora 可自建管线省 API 费用并分散工具依赖",
+   "time_est": "3-4 小时（含环境配置）",
+   "source": "[GitHub] hpcaitech/Open-Sora: Democratizing Efficient Video"
   },
   {
-   "name": "ComfyUI v0.46.0",
-   "what": "节点式 AI 图像/视频生成工作流工具，新增 LTX/MiniMax 视频生成与放大节点",
-   "why_today": "新版本增强视频生成与放大能力，可升级后测试 LTX AlphaGen 与 Upscale 节点提升短剧画质与分辨率",
-   "time_est": "1-2小时",
-   "source": "[版本更新] ComfyUI v0.46.0"
+   "name": "automate-for-growth 指南",
+   "what": "Sora2 批量生成+多平台分发的自动化指南",
+   "why_today": "S 级情报，直接可用，精读后搭建 TikTok 批量分发流程，放大矩阵号收益",
+   "time_est": "1-2 小时精读+梳理流程",
+   "source": "[GitHub] cporter202/automate-for-growth: Complete guide to automating"
   },
   {
-   "name": "Gemini 4 Neon",
-   "what": "谷歌 DeepMind 新模型，性价比高，单日使用量创新高",
-   "why_today": "情报显示 Neon 性价比高可降 AI 短剧与工具开发成本，今天用 Neon 测试短剧脚本生成与插件开发成本对比",
-   "time_est": "1小时",
-   "source": "[A] 谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高"
+   "name": "Claude Ship",
+   "what": "Anthropic 内部 AI Agent 开发流程工具，自动化 PR 合并与回滚",
+   "why_today": "A 级情报，可加速插件/SaaS 交付效率，降低小团队人力成本，注册试用评估接入现有开发流程",
+   "time_est": "1 小时",
+   "source": "[A] Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后的替代工具格局",
-   "reason": "Sora 关停且 Disney 退出 OpenAI 合作，AI 视频工具格局剧变，需持续跟踪替代工具窗口期与竞品动态，同时排查现有工作流是否依赖 Sora"
+   "item": "Sora 关停后的替代视频模型生态（Open-Sora、Veo、即梦等）",
+   "reason": "Sora 关停致迪士尼撤资，AI 视频赛道洗牌，需持续跟踪替代模型能力与价格，避免工作流单点依赖"
   },
   {
-   "item": "腾讯 Chatterfly 语音助手发布会",
-   "reason": "明天发布 AI 原生语音助手，可能降低 AI 内容创作门槛并影响工具形态，需观看直播评估语音写脚本/做策划能力"
+   "item": "尼日利亚短剧本地化产能瓶颈案例",
+   "reason": "3 人内容组排期问题与我短剧出海业务高度同构，跟踪其皮钦语单语种跑通方案，可复制到其他小语种市场"
   },
   {
-   "item": "Tidal 拒绝 AI 音乐及平台 AI 内容监管趋势",
-   "reason": "Tidal 拒绝 AI 音乐预示平台对 AI 内容监管趋严，需持续关注对短剧配乐/配音 AI 合规风险的影响"
+   "item": "中东/东南亚本地化素材接受度差异（沙特女性主播、越南/马来素材转化）",
+   "reason": "文化合规与地域分层直接影响投流 ROI，需持续观察红线清单与筛选标准调整效果"
   }
  ],
  "research_topics": [
   {
-   "topic": "越南短剧本地化素材改造方法论",
-   "why": "越南短剧上线两周完播率跌到18%，直接关系东南亚首站成败，需复盘前3秒冲突与配音节奏，研究越南吃口题材以复制到东南亚"
+   "topic": "尼日利亚皮钦语单语种短剧跑通方案与排期优化",
+   "why": "S 级情报指出其产能瓶颈与我业务同构，研究其单语种先跑通模式可复制到其他小语种市场，优化自己 3 人内容组排期"
   },
   {
-   "topic": "澳新市场本地支付通道对比（Afterpay/本地转账 vs Stripe）",
-   "why": "澳新市场 AI 订阅工具 CPA 涨到38澳元且拒付率压不住，回款周期卡现金流，需研究本地支付通道对拒付率与回款速度的实际影响"
+   "topic": "TikTok Shop 各站点本地化素材 ROI 临界点（越南/马来/尼日利亚）",
+   "why": "多篇 A 级情报显示本地化过度反降转化，需测算本地拍摄 vs 混剪的 ROI 临界点，制定素材预算规则与地域筛选指标"
   },
   {
-   "topic": "微短剧+文旅出海模式",
-   "why": "全国微短剧用户破8.5亿、市场千亿量级，文旅短剧模式可借鉴出海，需研究海外城市推广结合微短剧的选题与本地化改编可行性"
+   "topic": "沙特及中东市场素材文化红线与合规方案",
+   "why": "女性主播出镜接受度分层，短剧出海沙特需规避文化坑，整理红线清单并测试不露脸口播方案抢占蓝海"
   }
  ],
- "daily_focus": "本地部署 Toonflow v2.0.12 并跑通剧本到分镜全流程，同时用即梦 4K 长镜头测试一段越南题材前3秒冲突素材，验证降本与本地化改造两条线"
+ "daily_focus": "克隆并跑通 vertical-drama-director-skills 的 37 个脚本，对比现有短剧制作流程，输出产能与质检效率差距清单"
 }
