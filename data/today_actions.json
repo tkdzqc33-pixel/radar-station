@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app",
-   "what": "开源 AI 视频创作平台，集成剧本创作到成片的全流程短剧/漫剧制作工具",
-   "why_today": "S 级情报，开源短剧全流程工具可直接替代付费管线，降本提效，且与我短剧出海业务高度同构",
+   "name": "LibTV APP",
+   "what": "手机端 AI 视频创作工具，内置模板与 Agent 出片流程",
+   "why_today": "S 级情报显示其能大幅降低短剧/二创制作门槛，适合快速验证海外爆款二创短剧的模板出片效率",
+   "time_est": "1-2 小时",
+   "source": "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
+  },
+  {
+   "name": "豆包工作 × 即梦",
+   "what": "对话式 AI 工作流，将上下文转化为视觉创作资产，实现“对话即成片”",
+   "why_today": "S 级情报强调其直接提效短剧制作，可测试批量产漫剧投海外的可行性",
    "time_est": "2-3 小时",
+   "source": "豆包工作 × 即梦：把上下文变成创作资产，视觉创作简单到「对话即成片」"
+  },
+  {
+   "name": "Toonflow-app",
+   "what": "开源 AI 视频创作平台，集成剧本创作、分镜到视频生成全流程",
+   "why_today": "S 级 GitHub 项目，直接对标核心制作需求，可本地部署测试全流程并评估替代付费工具的成本节省",
+   "time_est": "3-4 小时",
    "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
    "name": "vertical-drama-director-skills",
-   "what": "端到端竖屏短剧 Agent 管线，含 37 个脚本覆盖制作与质检",
-   "why_today": "S 级情报，直接对标核心业务，克隆跑通后可对比现有流程提升产能与质检效率",
+   "what": "端到端竖屏短剧 Agent 流水线，含 37 个脚本",
+   "why_today": "S 级 GitHub 项目，可克隆跑通并接入现有流程，快速提升产能抢平台分账红利",
    "time_est": "2-3 小时",
    "source": "[GitHub] shiz81463/vertical-drama-director-skills: End-to-end AI verti"
   },
   {
-   "name": "Open-Sora",
-   "what": "开源视频生成模型，可本地部署生成短剧片段",
-   "why_today": "S 级情报，Sora 关停后需紧急评估替代视频模型，Open-Sora 可自建管线省 API 费用并分散工具依赖",
-   "time_est": "3-4 小时（含环境配置）",
-   "source": "[GitHub] hpcaitech/Open-Sora: Democratizing Efficient Video"
-  },
-  {
-   "name": "automate-for-growth 指南",
-   "what": "Sora2 批量生成+多平台分发的自动化指南",
-   "why_today": "S 级情报，直接可用，精读后搭建 TikTok 批量分发流程，放大矩阵号收益",
-   "time_est": "1-2 小时精读+梳理流程",
-   "source": "[GitHub] cporter202/automate-for-growth: Complete guide to automating"
-  },
-  {
-   "name": "Claude Ship",
-   "what": "Anthropic 内部 AI Agent 开发流程工具，自动化 PR 合并与回滚",
-   "why_today": "A 级情报，可加速插件/SaaS 交付效率，降低小团队人力成本，注册试用评估接入现有开发流程",
-   "time_est": "1 小时",
-   "source": "[A] Anthropic 放出 Claude Ship：内部 PR 合并量 3 个月翻倍"
+   "name": "Open-Generative-AI",
+   "what": "3.7 万星的无审查多模型图像/视频生成工具，可自托管",
+   "why_today": "S 级 GitHub 项目，自托管可替代付费 API 大幅降本，测试接入短剧出图出片",
+   "time_est": "2-3 小时",
+   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后的替代视频模型生态（Open-Sora、Veo、即梦等）",
-   "reason": "Sora 关停致迪士尼撤资，AI 视频赛道洗牌，需持续跟踪替代模型能力与价格，避免工作流单点依赖"
+   "item": "Sora 关停后的替代方案与管线迁移",
+   "reason": "Sora 关停导致依赖其的短剧管线断供，需持续关注备选视频模型（如即梦、Veo、LibTV 等）的可用性与成本变化"
   },
   {
-   "item": "尼日利亚短剧本地化产能瓶颈案例",
-   "reason": "3 人内容组排期问题与我短剧出海业务高度同构，跟踪其皮钦语单语种跑通方案，可复制到其他小语种市场"
+   "item": "越南短剧内容审核红线",
+   "reason": "越南审核不透明导致短剧下架亏损，需跟踪本地 MCN 反馈的审核清单与政策变动"
   },
   {
-   "item": "中东/东南亚本地化素材接受度差异（沙特女性主播、越南/马来素材转化）",
-   "reason": "文化合规与地域分层直接影响投流 ROI，需持续观察红线清单与筛选标准调整效果"
+   "item": "欧洲短剧付费墙转化优化",
+   "reason": "欧洲订阅转化卡在 2.1%，付费墙 AB 测试可能提升 0.5-1 个点，需关注测试结果与合规（GPSR）影响"
   }
  ],
  "research_topics": [
   {
-   "topic": "尼日利亚皮钦语单语种短剧跑通方案与排期优化",
-   "why": "S 级情报指出其产能瓶颈与我业务同构，研究其单语种先跑通模式可复制到其他小语种市场，优化自己 3 人内容组排期"
+   "topic": "Enjoy-AI Town 的 UGC 经济与付费点设计",
+   "why": "月流水 300 万美金的 AI 互动叙事产品，拆解其付费点可复制到短剧形态，提升变现能力"
   },
   {
-   "topic": "TikTok Shop 各站点本地化素材 ROI 临界点（越南/马来/尼日利亚）",
-   "why": "多篇 A 级情报显示本地化过度反降转化，需测算本地拍摄 vs 混剪的 ROI 临界点，制定素材预算规则与地域筛选指标"
+   "topic": "DeepSeek 开源昇腾推理代码（DeepInfer）的部署成本与可行性",
+   "why": "国产算力推理成本下降直接影响短剧批量生成与工具运营成本，需评估自建推理方案"
   },
   {
-   "topic": "沙特及中东市场素材文化红线与合规方案",
-   "why": "女性主播出镜接受度分层，短剧出海沙特需规避文化坑，整理红线清单并测试不露脸口播方案抢占蓝海"
+   "topic": "非洲投放素材本地化标准（语言+演员+场景三维度）",
+   "why": "同一素材在尼日利亚和肯尼亚效果差三倍，拆解本地化标准可抓住非洲短剧市场素材红利"
   }
  ],
- "daily_focus": "克隆并跑通 vertical-drama-director-skills 的 37 个脚本，对比现有短剧制作流程，输出产能与质检效率差距清单"
+ "daily_focus": "立即盘点现有短剧管线对 Sora 的依赖度，并测试 LibTV APP 的模板出片效率作为替代方案之一"
 }
