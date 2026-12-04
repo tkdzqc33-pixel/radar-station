@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow v2.0.12",
-   "what": "开源AI短剧/漫剧全流程创作平台，集成剧本创作与视频生成",
-   "why_today": "S级情报点名开源短剧全流程工具，且今日恰有v2.0.12版本更新，可立即本地部署测试分镜与视频生成，评估替代付费管线的降本空间",
-   "time_est": "2-3小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app + [版本更新] Toonflow短剧工具 v2.0.12"
+   "name": "抖音CLI",
+   "what": "抖音官方命令行工具，支持AI智能体代发作品、替用户评论",
+   "why_today": "S级情报，官方工具化机会，可开发抖音AI代运营SaaS，今天安装测试自动发布流程",
+   "time_est": "1小时",
+   "source": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论"
+  },
+  {
+   "name": "Toonflow-app",
+   "what": "开源AI视频创作平台，集成剧本创作与短剧/漫剧制作全流程",
+   "why_today": "S级情报，开源短剧全流程工具，直接降本提效核心生产，且v2.0.12版本更新，今天本地部署测试漫剧生成流程",
+   "time_est": "2小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
   },
   {
    "name": "vertical-drama-director-skills",
-   "what": "端到端竖屏短剧Agent管线，含37个可复用脚本",
-   "why_today": "S级情报直接对标核心业务，克隆跑通37个脚本即可与自研流程做效率对比，是今天最高杠杆的技术验证",
-   "time_est": "2-3小时",
-   "source": "[GitHub] shiz81463/vertical-drama-director-skills"
+   "what": "端到端AI竖屏短剧Agent流水线，含37个脚本，支持剪映草稿输出",
+   "why_today": "S级情报，直接提升制作效率，可批量产短剧抢红利，今天克隆仓库跑通脚本测试剪映草稿输出",
+   "time_est": "1.5小时",
+   "source": "[GitHub] shiz81463/vertical-drama-director-skills: End-to-end AI verti"
   },
   {
-   "name": "Open-Sora",
-   "what": "开源视频生成模型，可自建低成本视频生成流水线",
-   "why_today": "Sora关停+迪士尼撤资双重信号验证单点依赖风险，今天必须盘点Sora依赖并测试开源替代，Open-Sora是最直接的自托管选项",
-   "time_est": "3-4小时（含环境部署）",
-   "source": "[HN] Goodbye to Sora + [HN] Disney Exits OpenAI Deal After AI Giant Shutters Sora"
+   "name": "Open-Generative-AI",
+   "what": "无审查多模型视频生成工具，支持Flux/Kling/Sora等模型自托管",
+   "why_today": "S级情报，可低成本批量产短剧素材，无审查题材差异化出海，今天部署自托管测试生成短剧分镜",
+   "time_est": "2小时",
+   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
   },
   {
    "name": "LibTV APP",
-   "what": "手机端AI视频生成工具，支持模板替换快速出片",
-   "why_today": "A级情报实测反馈好，手机端模板化生产可加速海外爆款二创引流素材，今天下载测试模板替换与生成质量，判断能否纳入投流素材快反流程",
-   "time_est": "1小时",
+   "what": "手机端AI视频工具，提供模板化视频生成",
+   "why_today": "A级情报，可加速短剧素材与二创产出，今天下载测试模板替换与生成质量",
+   "time_est": "0.5小时",
    "source": "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
-  },
-  {
-   "name": "StoryGen-Atelier",
-   "what": "基于Gemini+Veo的AI分镜与视频生成管线",
-   "why_today": "A级情报指向短剧前期分镜自动化，可补足当前管线最耗人力的前期环节，今天测试分镜与转场片段生成质量",
-   "time_est": "1.5-2小时",
-   "source": "[GitHub] 0xsline/StoryGen-Atelier"
   }
  ],
  "things_to_watch": [
   {
-   "item": "韩国市场原版vs本土翻拍素材完播率数据",
-   "reason": "S级情报显示本土演员翻拍完播率反低于中国原版+字幕，需持续跟踪自家韩语市场素材数据验证该结论，再决定是否调整多语种素材策略"
+   "item": "Sora关停后的替代工具迁移（Veo等）",
+   "reason": "Sora关停+迪士尼退出，平台生态剧变，替代工具早期红利窗口，需持续关注迁移进展和替代工具表现"
   },
   {
-   "item": "国内AI短剧监管收紧与全量人审的执行节奏",
-   "reason": "S级情报显示监管倒逼出海，需跟踪人审细则落地时间与出清速度，判断出海竞争窗口的开启时点"
+   "item": "字节扣子品牌升级为TRAE轻量版",
+   "reason": "影响现有Bot/工作流部署，需关注积分翻倍期薅免费额度，并备份工作流"
   },
   {
-   "item": "字节AI眼镜对短剧投放与分账的支持情况",
-   "reason": "A级情报提示眼镜端可能是短剧新分发场景，但尚未确认是否支持投放分账，需持续关注官方开放节奏再决定是否布局"
+   "item": "字节“豆包版Vision Pro”眼镜端短剧投放可能性",
+   "reason": "字节硬件+Seedance短剧或成新分发渠道，需研究是否支持短剧投放，抢先布局"
   }
  ],
  "research_topics": [
   {
-   "topic": "Sora关停后的替代工具组合与多平台备份工作流方案",
-   "why": "Sora关停+迪士尼撤资验证AI视频平台不稳定，需系统调研可替代工具矩阵与备份方案，避免产线单点依赖，同时可作为课程/知识付费选题"
+   "topic": "TikTok Shop巴西达人带货CPA基准与投流成本",
+   "why": "巴西市场达人带货仍有空间，CPA 7雷亚尔基准可参考，需对比自投成本优化投流策略"
   },
   {
-   "topic": "短剧自建站+会员复购的私域沉淀模式",
-   "why": "B级情报提示DTC独立站逻辑可借鉴，平台红利见顶背景下需研究短剧自有渠道的复购机制，为长期留存做储备"
+   "topic": "Agent权限失控案例与安全护栏设计",
+   "why": "云厂商Agent权限失控警示，开发AI工具需设边界，研究API权限与沙箱隔离方案"
   },
   {
-   "topic": "TikTok Shop美国站达人邀约效率基准与自动化发布流程",
-   "why": "A级情报给出回复率8%、寄样转化3%基准线，结合automate-for-growth指南，需研究多账号自动发布与邀约量化的最优打法"
+   "topic": "多平台批量发布与自动化运营方案",
+   "why": "automate-for-growth项目提供多平台批量发布+Sora2自动化，直接对应短剧出海投流，需研究其API集成方案"
   }
  ],
- "daily_focus": "今天上午先克隆跑通vertical-drama-director-skills的37个脚本并与自研流程做效率对比，下午部署Toonflow v2.0.12测试分镜生成，同时盘点现有Sora依赖产线并列出替代工具清单。"
+ "daily_focus": "安装抖音CLI并测试自动发布流程，评估开发抖音AI代运营SaaS工具的可行性"
 }
