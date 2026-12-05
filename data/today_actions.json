@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "抖音CLI",
-   "what": "抖音官方命令行工具，支持AI智能体代发作品、替用户评论",
-   "why_today": "S级情报，官方工具化机会，可开发抖音AI代运营SaaS，今天安装测试自动发布流程",
-   "time_est": "1小时",
-   "source": "抖音官方推出 CLI 命令行工具：让 AI 智能体代发作品、替用户评论"
+   "name": "LibTV APP",
+   "what": "手机端AI视频生成工具，支持模板替换与批量二创",
+   "why_today": "S级情报，直接降低短剧素材制作门槛，可快速测试模板化二创投TikTok",
+   "time_est": "30分钟",
+   "source": "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
   },
   {
    "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作与短剧/漫剧制作全流程",
-   "why_today": "S级情报，开源短剧全流程工具，直接降本提效核心生产，且v2.0.12版本更新，今天本地部署测试漫剧生成流程",
-   "time_est": "2小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
+   "what": "开源一站式AI短剧/漫剧制作平台，集成剧本创作",
+   "why_today": "S级开源工具，可替代付费工具省订阅费，且今日有v2.0.12版本更新，需测试新功能",
+   "time_est": "1小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+  },
+  {
+   "name": "wind-comic",
+   "what": "多智能体AI管线，一句话生成完整短剧",
+   "why_today": "S级情报，直击核心生产，可批量产漫剧投海外，需克隆部署跑通流程",
+   "time_est": "1.5小时",
+   "source": "[GitHub] ChrisChen667788/wind-comic: Multi-agent AI pipeline that turn"
   },
   {
    "name": "vertical-drama-director-skills",
-   "what": "端到端AI竖屏短剧Agent流水线，含37个脚本，支持剪映草稿输出",
-   "why_today": "S级情报，直接提升制作效率，可批量产短剧抢红利，今天克隆仓库跑通脚本测试剪映草稿输出",
-   "time_est": "1.5小时",
+   "what": "端到端竖屏短剧管线，含剪映草稿导出与帧级质检",
+   "why_today": "S级情报，可直接接入现有短剧生产流程，重点研究剪映草稿导出与QC模块",
+   "time_est": "45分钟",
    "source": "[GitHub] shiz81463/vertical-drama-director-skills: End-to-end AI verti"
   },
   {
-   "name": "Open-Generative-AI",
-   "what": "无审查多模型视频生成工具，支持Flux/Kling/Sora等模型自托管",
-   "why_today": "S级情报，可低成本批量产短剧素材，无审查题材差异化出海，今天部署自托管测试生成短剧分镜",
-   "time_est": "2小时",
-   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
-  },
-  {
-   "name": "LibTV APP",
-   "what": "手机端AI视频工具，提供模板化视频生成",
-   "why_today": "A级情报，可加速短剧素材与二创产出，今天下载测试模板替换与生成质量",
-   "time_est": "0.5小时",
-   "source": "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
+   "name": "HookWand",
+   "what": "一键将提示词/脚本/链接转为可发布短视频，支持28种风格",
+   "why_today": "A级新品，可批量产短剧素材投TikTok测爆款，快速验证生成质量",
+   "time_est": "30分钟",
+   "source": "[新品] HookWand: Turn any prompt, script or link into short videos"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代工具迁移（Veo等）",
-   "reason": "Sora关停+迪士尼退出，平台生态剧变，替代工具早期红利窗口，需持续关注迁移进展和替代工具表现"
+   "item": "红果短剧配额制新规",
+   "reason": "广电治理+配额制将重塑短剧供给，影响题材与流量分配，需持续跟踪细则以调整AI短剧题材"
   },
   {
-   "item": "字节扣子品牌升级为TRAE轻量版",
-   "reason": "影响现有Bot/工作流部署，需关注积分翻倍期薅免费额度，并备份工作流"
+   "item": "Sora关停后的替代工具动态",
+   "reason": "Sora已关停，依赖它的工作流需迁移，需关注Veo、Open-Sora等替代方案的成熟度与成本"
   },
   {
-   "item": "字节“豆包版Vision Pro”眼镜端短剧投放可能性",
-   "reason": "字节硬件+Seedance短剧或成新分发渠道，需研究是否支持短剧投放，抢先布局"
+   "item": "字节眼镜（豆包版Vision Pro）的短剧投放与分账政策",
+   "reason": "新分发场景可能带来流量红利，需关注是否支持短剧投放与分账"
   }
  ],
  "research_topics": [
   {
-   "topic": "TikTok Shop巴西达人带货CPA基准与投流成本",
-   "why": "巴西市场达人带货仍有空间，CPA 7雷亚尔基准可参考，需对比自投成本优化投流策略"
+   "topic": "红果短剧配额制具体规则与题材限制",
+   "why": "配额制下精品化有机会，但需避开霸总重生等敏感题材，研究规则以调整内容方向"
   },
   {
-   "topic": "Agent权限失控案例与安全护栏设计",
-   "why": "云厂商Agent权限失控警示，开发AI工具需设边界，研究API权限与沙箱隔离方案"
+   "topic": "巴西信用卡分期新规与3DS支付网关方案",
+   "why": "拉美支付合规坑导致订阅续费失败率涨至22%，研究解决方案可做咨询内容或优化自身订阅"
   },
   {
-   "topic": "多平台批量发布与自动化运营方案",
-   "why": "automate-for-growth项目提供多平台批量发布+Sora2自动化，直接对应短剧出海投流，需研究其API集成方案"
+   "topic": "海外平台对AI生成短剧的版权与审核红线",
+   "why": "迪士尼与OpenAI合作预示版权规范化，需研究平台新规以避免内容下架风险"
   }
  ],
- "daily_focus": "安装抖音CLI并测试自动发布流程，评估开发抖音AI代运营SaaS工具的可行性"
+ "daily_focus": "下载LibTV APP并测试模板替换生成质量，快速验证手机端二创短剧投TikTok的可行性"
 }
