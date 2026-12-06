@@ -2,67 +2,67 @@
  "tools_to_test": [
   {
    "name": "LibTV APP",
-   "what": "手机端AI视频生成工具，支持模板替换与批量二创",
-   "why_today": "S级情报，直接降低短剧素材制作门槛，可快速测试模板化二创投TikTok",
-   "time_est": "30分钟",
+   "what": "手机端 AI 视频生成与模板化二创工具",
+   "why_today": "S 级情报，手机端模板化二创可直接降低短剧引流素材生产成本，今天下载测试模板替换与生成质量，验证能否批量产素材",
+   "time_est": "1-1.5 小时",
    "source": "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
   },
   {
-   "name": "Toonflow-app",
-   "what": "开源一站式AI短剧/漫剧制作平台，集成剧本创作",
-   "why_today": "S级开源工具，可替代付费工具省订阅费，且今日有v2.0.12版本更新，需测试新功能",
-   "time_est": "1小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+   "name": "Toonflow v2.0.12",
+   "what": "开源一站式 AI 短剧/漫剧创作平台，集成剧本到成片全流程",
+   "why_today": "S 级开源项目且今日有 v2.0.12 版本更新，23k 星验证热度，今天本地部署跑通一条漫剧生产链路并测试新功能稳定性",
+   "time_est": "2-3 小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app + [版本更新] Toonflow短剧工具 v2.0.12"
   },
   {
    "name": "wind-comic",
-   "what": "多智能体AI管线，一句话生成完整短剧",
-   "why_today": "S级情报，直击核心生产，可批量产漫剧投海外，需克隆部署跑通流程",
-   "time_est": "1.5小时",
-   "source": "[GitHub] ChrisChen667788/wind-comic: Multi-agent AI pipeline that turn"
+   "what": "多智能体 AI 流水线，一句话生成完整短剧",
+   "why_today": "S 级情报，直击短剧制作核心业务，今天克隆部署跑通从文本到成片全流程，评估降本周期",
+   "time_est": "2-3 小时",
+   "source": "[GitHub] ChrisChen667788/wind-comic"
   },
   {
    "name": "vertical-drama-director-skills",
-   "what": "端到端竖屏短剧管线，含剪映草稿导出与帧级质检",
-   "why_today": "S级情报，可直接接入现有短剧生产流程，重点研究剪映草稿导出与QC模块",
-   "time_est": "45分钟",
-   "source": "[GitHub] shiz81463/vertical-drama-director-skills: End-to-end AI verti"
+   "what": "端到端竖屏短剧 Agent 管线，含 37 个脚本",
+   "why_today": "S 级情报，直接提升制作效率，今天克隆仓库跑通脚本，测试分镜与剪辑草稿输出质量",
+   "time_est": "1.5-2 小时",
+   "source": "[GitHub] shiz81463/vertical-drama-director-skills"
   },
   {
-   "name": "HookWand",
-   "what": "一键将提示词/脚本/链接转为可发布短视频，支持28种风格",
-   "why_today": "A级新品，可批量产短剧素材投TikTok测爆款，快速验证生成质量",
-   "time_est": "30分钟",
-   "source": "[新品] HookWand: Turn any prompt, script or link into short videos"
+   "name": "可灵 / Runway / Pika（替代视频生成工具）",
+   "what": "Sora 关停后的主流 AI 视频生成替代方案",
+   "why_today": "Sora 关停 + 迪士尼退出 OpenAI 合作，AI 视频工具洗牌，替代工具早期红利窗口，今天快速对比测试生成质量并建立新工作流",
+   "time_est": "1.5-2 小时",
+   "source": "[HN] Goodbye to Sora + Disney Exits OpenAI Deal After AI Giant Shutters Sora"
   }
  ],
  "things_to_watch": [
   {
-   "item": "红果短剧配额制新规",
-   "reason": "广电治理+配额制将重塑短剧供给，影响题材与流量分配，需持续跟踪细则以调整AI短剧题材"
+   "item": "Sora 关停后的替代工具生态与价格变动",
+   "reason": "格局剧变期，替代工具可能推出迁移优惠或新功能，需持续跟踪以抢占早期红利"
   },
   {
-   "item": "Sora关停后的替代工具动态",
-   "reason": "Sora已关停，依赖它的工作流需迁移，需关注Veo、Open-Sora等替代方案的成熟度与成本"
+   "item": "豆包眼镜（字节眼镜）的短剧投放与分账能力",
+   "reason": "新分发场景可能带来眼镜端短剧内容红利，但尚未成熟，先观察不急于投入"
   },
   {
-   "item": "字节眼镜（豆包版Vision Pro）的短剧投放与分账政策",
-   "reason": "新分发场景可能带来流量红利，需关注是否支持短剧投放与分账"
+   "item": "TikTok Shop 美区/马来站达人寄样回款周期与物流时效",
+   "reason": "影响短剧投流现金流与达人合作 SOP，需持续跟踪账期数据再优化投放策略"
   }
  ],
  "research_topics": [
   {
-   "topic": "红果短剧配额制具体规则与题材限制",
-   "why": "配额制下精品化有机会，但需避开霸总重生等敏感题材，研究规则以调整内容方向"
+   "topic": "Sora 关停后短剧制作工具链的替代方案与迁移成本",
+   "why": "现有流程若依赖 Sora 需立即换工具，研究替代方案组合与迁移成本，避免生产中断"
   },
   {
-   "topic": "巴西信用卡分期新规与3DS支付网关方案",
-   "why": "拉美支付合规坑导致订阅续费失败率涨至22%，研究解决方案可做咨询内容或优化自身订阅"
+   "topic": "TikTok Shop 达人寄样 ROI 方法论迁移到短剧投流的可行性",
+   "why": "达人分层寄样标准可降低样品损耗，研究如何提炼成短剧推广 SOP"
   },
   {
-   "topic": "海外平台对AI生成短剧的版权与审核红线",
-   "why": "迪士尼与OpenAI合作预示版权规范化，需研究平台新规以避免内容下架风险"
+   "topic": "开源短剧工具（Toonflow / TOONOOT / wind-comic）的角色一致性与分镜质量对比",
+   "why": "多个开源方案涌现，需横向对比选型，决定主用工具与二次开发方向"
   }
  ],
- "daily_focus": "下载LibTV APP并测试模板替换生成质量，快速验证手机端二创短剧投TikTok的可行性"
+ "daily_focus": "本地部署 Toonflow v2.0.12 并跑通一条从剧本到成片的漫剧生产链路，同时记录与 wind-comic 的流程差异，为短剧工具选型定基调。"
 }
