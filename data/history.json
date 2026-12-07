@@ -1,276 +1,6 @@
 {
  "items": [
   {
-   "title": "[GitHub] D-Ogi/WatermarkRemover-AI: AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from i",
-   "link": "https://github.com/D-Ogi/WatermarkRemover-AI",
-   "summary": "⭐1774星 | 语言:HTML | 更新:2026-08-19 | AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from images and videos, including AI-generated content from Sora, Runway, and others. Features a modern PyWebview GUI.",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] lichao-sun/Mora: Mora: More like Sora for Generalist Video Generation",
-   "link": "https://github.com/lichao-sun/Mora",
-   "summary": "⭐1593星 | 语言:Python | 更新:2026-08-17 | Mora: More like Sora for Generalist Video Generation",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] all-in-aigc/sorafm: Sora AI Video Generator by Sora.FM",
-   "link": "https://github.com/all-in-aigc/sorafm",
-   "summary": "⭐1154星 | 语言:TypeScript | 更新:2026-08-15 | Sora AI Video Generator by Sora.FM",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "B"
-  },
-  {
-   "title": "[GitHub] cporter202/automate-for-growth: Complete guide to automating content for growth: Sora 2 video generation, brand ",
-   "link": "https://github.com/cporter202/automate-for-growth",
-   "summary": "⭐762星 | 语言:未知 | 更新:2026-08-19 | Complete guide to automating content for growth: Sora 2 video generation, brand authority automation, multi-platform posting, bulk content creation, and API integration.",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] AIM-Intelligence/video2robot: End-to-end pipeline converting generative videos (Veo, Sora) to humanoid robot m",
-   "link": "https://github.com/AIM-Intelligence/video2robot",
-   "summary": "⭐725星 | 语言:Python | 更新:2026-08-19 | End-to-end pipeline converting generative videos (Veo, Sora) to humanoid robot motions",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "other",
-   "level": "B"
-  },
-  {
-   "title": "[GitHub] SamurAIGPT/Vibe-Workflow: Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFau",
-   "link": "https://github.com/SamurAIGPT/Vibe-Workflow",
-   "summary": "⭐558星 | 语言:JavaScript | 更新:2026-08-19 | Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFauna AI — node-based AI workflow builder for generative image & video pipelines",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] mazsola2k/ai-video-editor: AI Video Editor Pipeline with Vision LLM Models",
-   "link": "https://github.com/mazsola2k/ai-video-editor",
-   "summary": "⭐57星 | 语言:Python | 更新:2026-08-17 | AI Video Editor Pipeline with Vision LLM Models",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] weshopai/awesome-Seedance-2.0-prompt: A curated library of high-quality Seedance 2.0 prompts, tools, and workflows. Le",
-   "link": "https://github.com/weshopai/awesome-Seedance-2.0-prompt",
-   "summary": "⭐26星 | 语言:未知 | 更新:2026-07-22 | A curated library of high-quality Seedance 2.0 prompts, tools, and workflows. Learn how to generate cinematic videos, anime scenes, UGC content, social media creatives, memes, and ads with precision. ",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "S"
-  },
-  {
-   "title": "[GitHub] bitsandbrainsai/ai-ad-creative-strategist: Advanced, end-to-end, enterprise-grade agentic AI pipeline that automates compet",
-   "link": "https://github.com/bitsandbrainsai/ai-ad-creative-strategist",
-   "summary": "⭐21星 | 语言:未知 | 更新:2026-08-18 | Advanced, end-to-end, enterprise-grade agentic AI pipeline that automates competitor ad intelligence, performs multimodal creative strategy extraction, enables brand-safe adaptation, and generates AI ",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] nabobery/veo3-workflow-agents: A complete AI-powered video generation pipeline that enhances creative prompts a",
-   "link": "https://github.com/nabobery/veo3-workflow-agents",
-   "summary": "⭐16星 | 语言:Python | 更新:2026-07-03 | A complete AI-powered video generation pipeline that enhances creative prompts and generates high-quality videos using Google's Veo3 API, requiring only a single API key.",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "A"
-  },
-  {
-   "title": "[GitHub] ajoesoft/ai0-video-creator: Full-featured Tauri v2 desktop AI video creator, compatible with local ComfyUI w",
-   "link": "https://github.com/ajoesoft/ai0-video-creator",
-   "summary": "⭐15星 | 语言:TypeScript | 更新:2026-08-13 | Full-featured Tauri v2 desktop AI video creator, compatible with local ComfyUI workflows and cloud APIs. Create short dramas, translated videos, vocabulary tutorials, dialogue clips and original stori",
-   "source": "GitHub开源",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "S"
-  },
-  {
-   "title": "[HN] Show HN: A different kind of AI Video generation",
-   "link": "https://news.ycombinator.com/item?id=44383086",
-   "summary": "👍45分 | 19评论 | 2025-06-26 | Hello!<p>I&#x27;m Andrew Arrow, a developer and Final Cut Pro user. My history with FCP goes back years and years, I tried to be a video editor as a career but ended up a software developer. I purchas",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[HN] Show HN: Text-to-video model from scratch (2 brothers, 2 years, 2B params)",
-   "link": "https://huggingface.co/collections/Linum-AI/linum-v2-2b-text-to-video",
-   "summary": "👍158分 | 24评论 | 2026-01-22 | Writeup (includes good&#x2F;bad sample generations): <a href=\"https:&#x2F;&#x2F;www.linum.ai&#x2F;field-notes&#x2F;launch-linum-v2\">https:&#x2F;&#x2F;www.linum.ai&#x2F;field-notes&#x2F;launch-linum-v2",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
-   "title": "[HN] Meta’s new text-to-video AI generator is like DALL-E for video",
-   "link": "https://www.theverge.com/2022/9/29/23378210/meta-text-to-video-ai-generation-make-a-video-model-dall-e",
-   "summary": "👍103分 | 28评论 | 2022-09-29 | ",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "B"
-  },
-  {
-   "title": "[HN] Google announces Veo, their Sora competing text/image-to-video model",
-   "link": "https://aitestkitchen.withgoogle.com/tools/video-fx",
-   "summary": "👍88分 | 3评论 | 2024-05-14 | ",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "A"
-  },
-  {
-   "title": "[HN] Sora: Creating video from text",
-   "link": "https://openai.com/sora",
-   "summary": "👍3647分 | 2231评论 | 2024-02-15 | ",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "A"
-  },
-  {
-   "title": "[HN] Sora is here",
-   "link": "https://openai.com/index/sora-is-here/",
-   "summary": "👍1152分 | 983评论 | 2024-12-09 | ",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "S"
-  },
-  {
-   "title": "[HN] Goodbye to Sora",
-   "link": "https://twitter.com/soraofficialapp/status/2036532795984715896",
-   "summary": "👍1142分 | 851评论 | 2026-03-24 | <a href=\"https:&#x2F;&#x2F;xcancel.com&#x2F;soraofficialapp&#x2F;status&#x2F;2036532795984715896\" rel=\"nofollow\">https:&#x2F;&#x2F;xcancel.com&#x2F;soraofficialapp&#x2F;status&#x2F;20365327959847158..",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "S"
-  },
-  {
-   "title": "[HN] Sora 2",
-   "link": "https://openai.com/index/sora-2/",
-   "summary": "👍905分 | 878评论 | 2025-09-30 | Video: <a href=\"https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=gzneGhpXwjU\" rel=\"nofollow\">https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=gzneGhpXwjU</a><p>System card: <a href=\"https:&#x2F;&#x2F;open",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "S"
-  },
-  {
-   "title": "[HN] Disney making $1B investment in OpenAI, will allow characters on Sora AI",
-   "link": "https://www.cnbc.com/2025/12/11/disney-openai-sora-characters-video.html",
-   "summary": "👍327分 | 2评论 | 2025-12-11 | ",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "A"
-  },
-  {
-   "title": "[HN] The Walt Disney Company and OpenAI Partner on Sora",
-   "link": "https://openai.com/index/disney-sora-agreement/",
-   "summary": "👍269分 | 501评论 | 2025-12-11 | <a href=\"https:&#x2F;&#x2F;www.cnbc.com&#x2F;2025&#x2F;12&#x2F;11&#x2F;disney-openai-sora-characters-video.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.cnbc.com&#x2F;2025&#x2F;12&#x2F;11&#x2F;disney-ope",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "A"
-  },
-  {
-   "title": "[HN] Disney Exits OpenAI Deal After AI Giant Shutters Sora",
-   "link": "https://www.hollywoodreporter.com/business/digital/openai-shutting-down-sora-ai-video-app-1236546187/",
-   "summary": "👍206分 | 3评论 | 2026-03-24 | ",
-   "source": "Hacker News",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "S"
-  },
-  {
-   "title": "广汽埃安焕新 LOGO 首车 Ray7 亮相，搭载新一代华为 DriveONE 多合一电驱",
-   "link": "https://www.ithome.com/0/991/827.htm",
-   "summary": "IT之家 8 月 19 日消息，在今晚的埃安超级纯电诞生夜活动上， 广汽埃安焕新 LOGO 第一车 Ray7 正式亮相 ，主打“超高颜值、超级底盘、超级三电、超级智能”。 据介绍，广汽埃安焕新 LOGO 首车 Ray7 拥有“闪电黄”和“仲夏紫”两款车色， 提供 5 米级越级尺寸车身 ，采用经典运动姿态 + 低趴宽体设计，并配备量子星环前后灯组。新车还拥有豪车级车漆 + 光影型面设计， 支持 0.22Cd 低风阻 。 新车整车控制全面电气化， 全球首发芯片级驱制融合架构，全球首搭华为 EMB 全电线控制动 ，并配有华为 iTRACK 智能扭矩控制系统。广汽埃安 Ray 7 还采用铝混前双叉臂 + 后五连杆悬挂，辅以前后稳定杆， 同时配有 FSD 可变阻尼悬架 + HRS 液压回弹止动器 。 广汽埃安 Ray 7 拥有全新热管理系统 + 28 合 1 热管理模块， 搭载新一代华为 DriveONE 多合一电驱 ，内置宁德时代整包电池， 采用弹匣电池 2.0 方案 。新车还拥有文远知行 L4 级同源大模型算法， 配备 27 个车规级全视角传感器 ，含 192 线激光雷达 + 3 颗 4D 毫米波雷达， 支持无导航漫游找车位等功能 。 工信部本月早些时候公布的申报信息显示，广汽埃安 Ray 7 搭载华为数字能源技术有限公司的 180kW 峰值功率电机，配备时代广汽动力电池有限公司（宁德时代、广汽、埃安合资）、因湃电池科技有限公司（广汽埃安旗下自研电池企业）的电池。 据IT之家此前报道，“Ray”是广汽埃安今年 7 月官宣的全新车系，首款车型“Ray 7”定位是“年轻人热爱的超级纯电轿车”。该车尺寸为 4960×1900×1455mm，轴距 2920mm。 相关阅读： 《 广汽埃安 Ray 7 纯电轿车申报：华为 180kW 电机、宁德时代 / 因湃电池 》",
-   "source": "IT之家",
-   "date": "2026-08-19",
-   "category": "other",
-   "level": "B"
-  },
-  {
-   "title": "Anthropic和亚马逊为什么要销毁正版图书？",
-   "link": "https://www.huxiu.com/article/4884366.html",
-   "summary": "为了训练大语言模型，一些美国科技巨头正在系统性销毁人类文明的实体载体——书籍。2026年初，媒体曝光了Anthropic公司自2024年起斥资数千万美元收购数百万册二手纸质图书，高速扫描后将实体原件全部销毁。近日亚马逊公司也被追踪到大量购买实体书籍、扫描后销毁原书。实际上，美国AI公司...... 题图来自：AI生成 为了训练大语言模型，一些美国科技巨头正在系统性销毁人类文明的实体载体——书籍。2026年初，媒体曝光了Anthropic公司自2024年起斥资数千万美元收购数百万册二手纸质图书，高速扫描后将实体原件全部销毁。近日亚马逊公司也被追踪到大量购买实体书籍、扫描后销毁原书。实际上，美国AI公司销毁书籍是为了迎合美国的著作权法规定，降低训练素材授权的版权风险，而中国法律的规定有所不同，所以中国AI公司没必要这么做，今天就跟大家聊聊这个事情。 一、毁书百万册的巴拿马计划 Anthropic拆书、扫描然后销毁的项目，内部代号为巴拿马。根据公开披露的诉讼文件，该项目以流水线方式运作：大批正版图书被运入处理中心，工人将书脊切离、书页分离，再通过高速扫描设备将每一页转化为数字文本，这些文本会留存，用于大模型训练，而书的纸质原件则会被销毁。目前这么做的已经不只Anthropic，随着亚马逊等公司的跟进，二手书商们开始接到更多的异常订单。 但值得注意的是，并不是所有人工智能公司都选择这种方式。马斯克在2026年7月公开表示，SpaceX&nbsp;AI对于珍贵图书会采用更麻烦的方式扫描，而不是直接切掉书脊；Google早年的Google Books项目则是典型的非破坏性数字化，即使扫描全书建立数据库，也没有把原书销毁。换句话说，拆书并不是技术上的必然选择，而是Anthropic等公司在权衡法律风险与商业成本后的选择，而决策的逻辑需要从美国著作权法中寻找答案。 二、销毁图书只是为了版权合规吗？ Anthropic和亚马逊为什么要销毁正版图书？实际是在试图构建一条符合美国《著作权法》的训练数据获取通道，以便抵御著作权人的诉讼攻击。Anthropic曾经尝试与出版商谈判获得授权，但美国的大型出版商要求的许可费用极其高昂，且谈判周期极长。所以Anthropic最终决定直接从市场上匿名大量购买二手实体书。 美国著作权法规定，版权所有者在售出特定实体副本后，无权干涉买方对该特定副本的处置权 （如转售、出借或销毁） 。Anthropic合法出资购买正版书，确保了其对实体书籍拥有合法的处分权。但如果购买了纸质书并将其扫描为数字版，同时保留纸质书，在法律上容易被认定为复制权侵权。而销毁纸质原件，则可以主张一份合法购买的实体复制件被一份数字复制件替代，未侵害著作权人的权益。 这样获得的数字版合规性更高，作为镜像对照，Anthropic曾从多个盗版站点免费下载逾700万本盗版书，被法院认定为侵权，其不得不和版权人达成了一个总额高达15亿美元的集体诉讼和解。 但除了训练素材版权合规外，Anthropic和亚马逊这么做还有没有其他目的，笔者表示怀疑，因为同样要训练大模型，OpenAI和谷歌就没有传出大规模销毁图书的新闻。所以不排除销毁实体书也是为了增加自身大模型的竞争力，如果孤本图书被销毁，其内容只有用其训练的大模型还保留着线索，其他大模型没有，这也是一种独特的竞争力。 三、为什么中国AI公司无需销毁训练用图书？ 如果中国公司模仿Anthropic的做法，购买书籍、扫描后销毁原件、用于训练大模型，由于法律规定不同，很难起到Anthropic在美国的效果。 根据中国的法律，扫描的行为本质是复制，即便人工智能公司买了实体书，根据法律，其可以转卖、赠与或者销毁实体书，但无权未经许可复制该实体书，否则涉嫌侵权图书作者对作品享有的复制权，而扫描就是复制。当然，个人用户把自己的书扫描后供个人使用，可能构成合理使用，但公司扫描书用于模型训练的，不管扫描后是不是销毁原件，在扫描前就必须取得版权许可。 最后，书籍变成了大模型记忆的一部分，对人类的文明是不是有好处，目前尚未可知。但如果大模型公司竞争失败倒闭了，这些模型不再在市场上流通，书籍又被销毁了，那么人类文化的一部分就会消失。所以这种破坏式的数据获取方式，实际是对人类文明载体的不可逆的消耗。 本文作者：游云庭，知识产权律师。Email: yytbest@gmail.com，本文仅代表作者观点。",
-   "source": "虎嗅资讯-全部",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "S"
-  },
-  {
-   "title": "[版本更新] Open-Sora v1.3: Open-Sora V1.3 Release",
-   "link": "https://github.com/hpcaitech/Open-Sora/releases/tag/v1.3",
-   "summary": "2025-02-21 发布 | We are excited to introduce Open-Sora V1.3.0, bringing improvements in model architecture and generation quality.\r\n\r\nOpen-Sora V1.3.0 Release 🎉\r\n\r\n### 🚀 Key Highlights:\r\n📦 Upgraded Video Compression\r\n",
-   "source": "GitHub版本",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "A"
-  },
-  {
-   "title": "[版本更新] Toonflow短剧工具 v1.1.8: ToonFlow v1.1.8",
-   "link": "https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v1.1.8",
-   "summary": "2026-06-08 发布 | ## 📦 下载指南\n\n| 操作系统 | 架构 | 文件 | 说明 |\n|---------|------|------|------|\n| 🪟 Windows | x64 | `ToonFlow-*-win-x64-setup.exe` | **推荐**，适用于大多数 Windows 电脑 |\n| 🪟 Windows | ARM64 | `ToonFlow-*-win-arm64-setup.ex",
-   "source": "GitHub版本",
-   "date": "2026-08-19",
-   "category": "short_drama",
-   "level": "A"
-  },
-  {
-   "title": "[版本更新] ComfyUI v0.33.1: v0.33.1",
-   "link": "https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.33.1",
-   "summary": "2026-08-13 发布 | ## What's Changed\r\n* Fix KSamplerAdvanced with add_noise disabled on nested latents by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/15447\r\n* Update workflow templates to v0.11.40 by @comfyui-wi",
-   "source": "GitHub版本",
-   "date": "2026-08-19",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[版本更新] MoneyPrinter v1.3.4: v1.3.4",
-   "link": "https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.4",
-   "summary": "2026-08-12 发布 | ## Highlights\n\n- Added a WebUI preference to disable automatically opening the task folder after video generation.\n- Generated videos now use the video subject as the download filename, with automatic",
-   "source": "GitHub版本",
-   "date": "2026-08-19",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "昆仑万维：2026上半年营收53.59亿元，同比增长43.55%",
-   "link": "https://www.36kr.com/newsflashes/3946412741197186",
-   "summary": "8月19日，昆仑万维发布2026年半年度报告。2026年上半年，公司实现营业收入53.59亿元，同比增长43.55%。其中，海外收入52.03亿元，同比增长51.21%。同期，由于投资业务回暖，公司实现归属于上市公司股东的净利润10.88亿元。随着AI技术商业化进程加速，天工AI业务收入规模逐季抬升，成为公司重要增长动能。公司于2026年3月全新升级“4+3战略”，以视频模型、音乐音频模型、游戏世界模型、基座文本与多模态模型四大SOTA模型为技术底座，持续支撑AI短剧、AI音乐、AI游戏三大AI原生平台经济体建设。",
-   "source": "36氪 - 快讯",
-   "date": "2026-08-19",
-   "category": "industry",
-   "level": "B"
-  },
-  {
-   "title": "分析师警告：若索尼 PS6 和微软 Xbox Helix 卖 1000 美元，恐致 5 年累计销量比前代低四成",
-   "link": "https://www.ithome.com/0/991/831.htm",
-   "summary": "IT之家 8 月 19 日消息，据外媒 VGC 今天（19 日）晚间报道，市场研究机构 Ampere Analysis 认为，如果 PlayStation 6 或 Xbox Project Helix 的首发价格达到 1,000 美元 （IT之家注：现汇率约合 6,757 元人民币） ，次世代游戏主机的销量和普及速度 都可能遭到明显冲击 。 Ampere Analysis 在最新报告中指出，如果索尼和微软选择在 2028 年推出采用传统形态、主要进行渐进式性能升级的次世代主机，同时把售价定在 1,000 美元，玩家换购新一代主机的速度将 明显慢于本世代 。 按照 Ampere Analysis 的预测，PS6 和 Xbox Project Helix 上市前五年的累计销量，最多可能 比 PS5 和 Xbox Series X/S 上市同期的合计销量低 38% 。 高价还会直接影响玩家在游戏和服务上的支出。Ampere Analysis 预计，到 2031 年，如果两款次世代主机售价为 1,000 美元，而不是 700 美元 （现汇率约合 4,730 元人民币） ，PlayStation 和 Xbox 平台的主机游戏及服务市场规模 将少 34 亿美元 （现汇率约合 229.73 亿元人民币） ，降幅达到 12%。 如果索尼和微软不希望把新主机卖到 1,000 美元，并希望尽可能压低售价，Ampere Analysis 提出了三条可能的路线。 第一条是继续采用现有思路，在上一代 硬件基础上进行渐进升级 ，同时把次世代主机的上市时间 推迟到 2028 年底以后 ，延长现有主机的生命周期，等待零部件价格回落。 第二条是继续争取在分析师普遍预计的 2028 年推出新主机，通过 加大硬件补贴、引入新的变现模式、采取更积极的数字内容策略及优化销售渠道 来降低售价。 第三条则是改变产品方向， 大幅创新硬件形态和使用场景，减少对图形性能提升的强调 。这样既能让次世代产品与现有主机形成足够明显的区别，也有机会控制成本，思路类似任天堂当年推出 Wii。",
-   "source": "IT之家",
-   "date": "2026-08-19",
-   "category": "other",
-   "level": "B"
-  },
-  {
    "title": "全新捷途山海 L7 PLUS 上市：顶配搭载激光雷达，超级置换价 10.99 万-15.99 万元",
    "link": "https://www.ithome.com/0/991/837.htm",
    "summary": "IT之家 8 月 19 日消息，全新捷途山海 L7 PLUS 今天（19 日）晚间正式上市，新车提供 1.5L C-DM 经济型、1.5TD C-DM 性能型两种动力共 6 种配置，官方指导价 11.99 万-16.99 万元，超级置换价 10.99-15.99 万元。 1.5L C-DM 经济型 220km 五座启航版：官方指导价 11.99 万元，超级置换价 10.99 万元 220km 五座标准版：官方指导价 12.99 万元，超级置换价 11.99 万元 220km 五座舒适版：官方指导价 13.99 万元，超级置换价 12.99 万元 1.5TD C-DM 性能型 220km 五座精英版：官方指导价 14.59 万元，超级置换价 13.59 万元 220km 五座豪华版：官方指导价 15.59 万元，超级置换价 14.59 万元 220km 五座激光雷达旗舰版：官方指导价 16.99 万元，超级置换价 15.99 万元 该车采用最新的家族设计语言，搭载猎鹰 700 智能驾驶辅助系统。动力方面采用 1.5T 插混系统，配备 32.66kWh 电池组，全系标配 220km 纯电续航。 据IT之家了解，全新捷途山海 L7 PLUS 采用最新的家族设计语言，顶配车型配备了激光雷达，搭载猎鹰 700 智能驾驶辅助系统。此外，新车内置 高通骁龙 8255 智舱芯片 ，提供云朵舒适座椅、车载冰箱、二排小桌板等实用配置。新车长宽高分别为 4810/1930/1705mm，轴距为 2820mm。 该车座舱采用 10.25 英寸仪表屏 +15.6 英寸可左右 10 度旋转的中控屏，搭载 TOUR OS 3.0 智慧 AI 座舱系统，车机内置语音大模型，还配备了伯牙之音 12 扬声器，12 通道独立功放，7.1 全景声道布局。 动力方面，全新捷途山海 L7 PLUS 将保留在售车型的 1.5T 插混动力系统。电池方面新车全系搭载 32.66kWh 电池组，标配 220km 纯电续航。 其中，1.5TGDI 混动发动机版本最大功率 115kW，峰值扭矩 220N·m，发动机热效率 45.79%；综合最大功率 300kW，峰值扭矩 500N·m。1.5L 混动专用发动机热效率 46.09%，最大功率 82kW，峰值扭矩 137N·m；综合最大功率 267kW，峰值扭矩 417N·m。",
@@ -26997,6 +26727,276 @@
    "summary": "The books on your shelf, now in your pocket imagepub turns the printed books you own into a reader on your iPhone. The camera finds the page and captures it when you hold still; text is recognized on ",
    "source": "Product Hunt",
    "date": "2026-12-06",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "长鑫科技增资至约678.8亿",
+   "link": "https://www.36kr.com/newsflashes/4101645745030151",
+   "summary": "36氪获悉，天眼查App显示，近日，长鑫科技集团股份有限公司发生工商变更，注册资本由约601.9亿人民币增至约678.8亿人民币，增幅约13%。该公司成立于2016年6月，法定代表人为赵纶，经营范围包括集成电路设计、制造、加工，电子产品销售并提供相关售后服务及技术服务，设备、房屋租赁等。股东信息显示，该公司由合肥清辉集电企业管理合伙企业（有限合伙）、合肥长鑫集成电路有限责任公司、浙江阿里巴巴云计算有限公司等共同持股。",
+   "source": "36氪 - 快讯",
+   "date": "2026-12-07",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "Meta称已在澳大利亚关停超150万个青少年账号",
+   "link": "https://www.36kr.com/newsflashes/4101642819617794",
+   "summary": "Meta发布声明称，2025年12月至2026年11月30日，该公司在澳大利亚封禁了认定属于16岁以下人群的逾150万个Facebook、Instagram账号。最新累计数量达153万余个，对比8月更新（统计截至6月30日，当时为75万个）大幅上升。Meta表示，其强化了AI识别能力、简化举报渠道，并且完善了防范账号重新注册的相关措施。（新浪财经）",
+   "source": "36氪 - 快讯",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "软银信用风险创2009年以来最高，AI投资回报前景蒙阴",
+   "link": "https://www.36kr.com/newsflashes/4101613000393989",
+   "summary": "随着OpenAI营收增长放缓，市场再度担忧日本科技投资公司软银集团能否从其巨额人工智能（AI）投资中收回成本，软银信用风险飙升至2009年以来最高水平。彭博汇编的数据显示，软银五年期债务违约保险成本一度升至约585个基点，为2009年8月以来最高。自11月25日突破500个基点以来，信用违约互换（CDS）利差大幅扩大。Fujiwara Capital首席执行官Taketoshi Tsuchiya表示：“整个AI行业都面临逆风”，软银信用利差扩大因此难以避免。他指出，OpenAI营收增长放缓、IPO可能推迟等都是不利因素。（新浪财经）",
+   "source": "36氪 - 快讯",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "A"
+  },
+  {
+   "title": "早报｜曝苹果拟推AI版App Store/SK海力士24GB手机内存明年或停产/法拉第未来收到退市认定",
+   "link": "https://www.ifanr.com/1699040?utm_source=rss&utm_medium=rss&utm_campaign",
+   "summary": "· 曝美国考虑限制 AI 加密研究 · Google Antigravity 周活达 500 万 · 天问二号首次取得小行星样品 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "source": "爱范儿",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "中国模型的大规模 RL 终于跑通了",
+   "link": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+   "summary": "导语：算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 算力可以被限制，智能的上限不会被锁死。这条路，国模只能自己走通。 &nbsp; &nbsp; 作者丨 郑佳美 &nbsp; &nbsp; 编辑丨岑 &nbsp; 峰 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 这几年，国产大模型的能力一直在往前走，但与全球前沿模型的差距一直有不同的声音。在高端算力获取受到限制，模型蒸馏面临更多约束，行业最大的问题是如何寻找新的突破口？ 如何用有限的算力把模型训练得更好，成了新的竞争方向。 MiniMax 发布了 MiniMax M4，目前唯一可以大规模 RL 的大 Size（3T 量级）、高上限的开源模型，同时也公布了相关的技术报告《Scaling Model Intelligence Under Compute Constraints》，报告中讨论的正是这个问题： 当算力资源受到限制，如何持续提升模型的智能水平？ 技术报告中，M4 将 3T 级大参数基模与大规模 RL 训练结合起来，同时针对训练算法、长上下文架构、存储和算力调度做了大量优化。 除了让模型能够开展更大规模的 RL，MiniMax 还让这套训练体系能够在国产算力上高效运行，M4 在国产昇腾 950DT 加速器上实现了单芯片 1589 Token/s 的解码吞吐和单用户 100 Token/s 的生成速度。 报告还显示，在输出速度是 100TPS 的情况下，在华为 950DT 上部署的 M4 的吞吐比英伟达最先进的 GB300 上部署的 某 2.8T 级大参数模型大 3 倍。 考虑到昇腾 950DT 的 HBM 容量和带宽仅为 GB300 的一半，FP8 峰值算力约为其 20%，这组数据也体现了 M4 在国产算力上的架构优化与推理效率。 M4 能在国产硬件上高效部署并开源，这意味着企业拿到的不再只是一个具备通用能力的大模型基座，还可以结合自身的 Domain Data 和 Domain Knowledge，通过 Post-training、RL 和 Rollout 持续训练，让模型逐步掌握企业内部的专业知识、业务流程和复杂任务，最终形成真正能够解决行业问题的模型。 能实现这一效果，M4 不是靠针对某一个环节的单独优化，而是从 RL 训练本身出发，将任务生产、策略优化和多领域能力整合结合起来，再通过 MSA2 缓解长上下文带来的计算与存储压力，最后由 Forge 负责 Rollout、训练任务和异构算力之间的协同。 其中，RL 训练体系是整套技术路线的核心，也是 M4 能够在 3T 级基模上开展大规模训练的关键。 01 算力受限下， 大参数模型如何做大规模 RL 训练？ 大参数模型做 RL，难点在于模型规模、训练任务和计算资源需要一起扩展，但在当前算力资源有限、难以获得大规模算力的情况下，训练规模的进一步扩大也面临着现实限制。 Coding、Computer Use、Cowork 等 Agent 任务涉及多轮交互，模型需要根据执行结果不断调整行为，训练轨迹也会随任务复杂度不断拉长。传统 RL 流程在任务供给、训练稳定性和计算效率上容易遇到瓶颈。 通过大规模 RL 训练，MiniMax M4 显著提升了模型的能力上限，尤其在专业领域和长程任务上表现突出。为此，MiniMax M4 采用了 Scale-Out 再 Scale-In 的训练路线，从同一个 SFT 基模出发，针对 7 个以上领域、28 条不同任务轨道分别开展专家 RL 训练，再将各领域的专业能力整合回一个统一的通用模型。 这套设计让不同领域可以使用独立的任务、执行环境和奖励规则，也能在不同加速器集群上并行训练。随着任务范围扩大，可以继续增加专家轨道，原有基模和训练流程仍然能够复用。雷峰网 (公众号：雷峰网) 这样一来，不同领域的训练可以独立推进，减少任务分布和奖励规则不同带来的相互干扰，也让 RL 能够从单一任务扩展到更多专业场景。",
+   "source": "雷峰网",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换本土工厂不关闭；腾讯取消对外部模型额度比例限制；法拉第未来被纳斯达克通知退市",
+   "link": "https://www.leiphone.com/category/zaobao/Igl6NDJ8WP7JOKqq.html",
+   "summary": "导语：早报来啦~ 要闻提示 1.德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭 2.字节回应不蒸馏原因：最容易，但会带来长期问题 3.腾讯向员工致歉！取消对外部模型额度比例限制 4.贾跃亭的法拉第未来，被纳斯达克通知退市 5.金山软件：雷军、求伯君签订终止协议，解除一致行动投票权 6.桶装水告急，宗馥莉家族成员称娃哈哈集团“没人管” 7.470元时薪保不住了！大众要求德国员工在薪资福利上让步，工会酝酿罢工 8.黄仁勋之后马斯克或被国会质询！美国多家科技公司成立“作战室”，模拟应对质询 今日头条 德国汽车工人也要无薪加班了！奔驰员工同意延长工时，换取本土工厂不关闭 12月6日，根据梅赛德斯-奔驰集团股份公司与工会的联合声明，该公司将向德国整车组装以及零部件工厂投入超过70亿欧元，而员工每周将额外工作2.5小时，且不获得额外报酬。 这意味着，德国汽车行业长期实行的每周35小时工作制，在奔驰相关工厂将变为37.5小时。按照每周工作五天计算，相当于每天多干半小时，工资却不会增加。 声明称，该临时协议规定保留梅赛德斯所有德国生产基地，并为其进一步发展设定具有约束力的目标。自2027年起，集体协议附加津贴（T-ZUG A）将按比例削减。集体协议补充金额（T-ZUG B）将自2027年1月1日起不再适用。这些条款有效期至2031年12月31日。 事实上，这场劳资博弈已经持续了数月。今年6月，奔驰管理层就曾警告德国本土生产成本过高，要求员工在薪酬不变的情况下延长工作时间。此前报道，奔驰生产负责人迈克尔·希贝甚至曾表示，如果德国生产成本无法降至具有竞争力的水平，公司将关闭两家德国工厂。经过数周谈判及罢工行动，劳资双方最终达成妥协。（快科技、都市现场） 国内资讯 字节回应不蒸馏原因：最容易，但会带来长期问题 12 月 6 日消息，日前，字节跳动大模型研发团队Seed管理层朱文佳在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏： 一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。Seed内部讨论过蒸馏：如果想在几个月内快速发布能力比较强的模型，蒸馏是最容易的选择；但AGI的发展还在序幕阶段，如果选择走捷径拿结果，会带来长期问题，最终决定不做。 近期Seed可能会公布生物领域最新成果：通用模型可以驱动专业的科研工作流，完成多个目标蛋白质分子的设计，不仅是数字模拟，也成功通过了外部的CRO验证，其中部分工作建立在Seed之前开源的Protenix之上。（科创板日报） 腾讯向员工致歉！取消对外部模型额度比例限制 12月6日消息，据腾讯内部通知，腾讯HR部门针对此前推行的Token额度试点方案引发的争议向员工致歉。通知指出，经过一周的试点与员工反馈，项目组发现原方案存在盲点。经充分评估，腾讯决定暂停试点，并从12月7日起取消对外部模型额度比例的限制。 在未来的Token额度管理导向上，腾讯表示将在合理预算管理的基础上，不限制模型使用类别，由各部门基于业务特征和员工实际情况酌情分配额度。自2027年1月起，部门可根据Token总预算及实际工作情况，自主分配员工的Token额度。同时，公司鼓励员工在内部优先使用自研的混元大模型。 腾讯方面还称，试点方案在前期调研论证上不够充分，不够尊重员工的选择权，按岗位限制模型使用类别也不符合目前的业务与管理导向。项目组正在对政策执行进行反思和复盘，并就试点给员工日常工作带来的干扰真诚道歉。 此外，通知特别澄清，该试点方案是由HR项目组主导推出，过程中被员工误解为混元团队推动，导致混元团队“躺枪”并承受额外压力，对此也一并表达了歉意。（鞭牛士） 贾跃亭的法拉第未来，被纳斯达克通知退市 12月6日消息，当地时间12月4日，法拉第未来（NASDAQ: FFAI）宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。 据此，纳斯达克向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。法拉第未来表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。（21财经、第一财经） 红果短剧撤下“重生”“穿越”等入口 12 月 6 日消息，据媒体报道，红果短剧 App 搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。 报道称，这一",
+   "source": "雷峰网",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "美国手游买量ATT后归因窗口缩到7天，我们该不该把预算全压到SKAdNetwork？",
+   "link": "https://www.baijing.cn/question/639221",
+   "summary": "我们做一款中度策略手游，北美（美国/加拿大）刚上线两个月，投放团队只有3个人，其中1个还兼着素材剪辑，月买量预算大概8万美元。ATT上线后iOS端SKAdNetwork回传的转化值延迟明显，我们按D7看ROI，结果发现Meta和TikTok后台显示的安装数和Adjust归因对不上，差了将近30%，导致每周排期会上根本没法判断该砍哪个渠道。已经试过把转化值改成粗粒度映射、也拉长了观察周期到14天，但人手不够，素材迭代和数据分析抢同一个人，节奏完全乱。现在纠结的是要不要干脆把iOS预算全压到SKAdNetwork能回传的campaign上，还是保留一部分做增量测试？想听判断标准，不是泛泛的“两边都做”。",
+   "source": "白鲸出海",
+   "date": "2026-12-07",
+   "category": "short_drama",
+   "level": "A"
+  },
+  {
+   "title": "AI 写作工具在德国转化率只有法国的一半，是素材本地化没做到位吗？",
+   "link": "https://www.baijing.cn/question/639218",
+   "summary": "我们做 AI 写作助手，欧洲起量中，团队 12 人，主投德国、法国、西班牙，月投放预算约 3 万欧元，素材是英文直译成德法西三语。同样一套 AI 生成文案的演示视频，法国 CPI 0.9 欧、注册转化 11%，德国 CPI 1.6 欧、转化只有 5%，西班牙居中。德国用户评论区反复提到数据用途和训练授权，我们已经在落地页加了 GDPR 说明和删除入口，也换过两版强调效率的素材，德国转化没动。现在卡在不确定该改素材诉求本身，还是先补本地信任背书。想直接问：德国市场这类 AI 工具素材，第一屏到底该先讲效率还是先讲数据可控？",
+   "source": "白鲸出海",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "德国客户要求签数据处理协议，回款却卡了45天，SaaS订阅该先改哪头？",
+   "link": "https://www.baijing.cn/question/639217",
+   "summary": "我们做B2B SaaS工单系统，欧洲客户主要来自德国和法国，团队12人，月投放预算约3万欧元。上季度德国一家中型制造客户签约前要求我们签数据处理协议并出具子处理者清单，我们照做了，但对方财务以合规审查未完成为由，把首笔年费回款拖了45天；同期法国客户的订阅款走SEPA一般3天到账，对比下来现金流压力很明显。我们试过在合同里加提前开票条款、也换了本地支付服务商，卡在客户法务坚持先完成GDPR数据处理条款审核才放款。这种合规与回款绑定的情况，是该优先把数据处理协议模板标准化，还是先谈付款节点？",
+   "source": "白鲸出海",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "国漫《雪中悍刀行》12 月 17 日开播，定档 PV 发布",
+   "link": "https://www.ithome.com/1/037/918.htm",
+   "summary": "IT之家 12 月 7 日消息，腾讯视频动漫频道官方微博今日宣布， 动漫《雪中悍刀行》将于 12 月 17 日开播 。 腾讯视频动漫频道官方还放出了动漫定档 PV。 IT之家查询获悉，《雪中悍刀行》改编自烽火戏诸侯同名小说， 由铸梦动画制作，极光 TV、腾讯视频独播 。本片将讲述： 三年六千里苦旅，天下第一纨绔徐凤年重返北凉。面对父亲徐骁，他明白这把北凉刀终归要握在自己手中。这一次，仆从老黄以命为帖，恭请世子入江湖。徐凤年不再藏锋，而是悍然出刀，直面庙堂与江湖的双重杀局，实现自己的谋篇布局，并层层揭开母亲吴素之死的真相。 庙堂为局，江湖作幕。纨绔皮下藏锋芒，风雪路上见肝胆 — 这一刀，斩尽天下不平事！",
+   "source": "IT之家",
+   "date": "2026-12-07",
+   "category": "short_drama",
+   "level": "B"
+  },
+  {
+   "title": "让 AI 给最近 500 年的数万篇数学论文挑错，谷歌 DeepMind 开源 Formal Papers",
+   "link": "https://www.ithome.com/1/037/898.htm",
+   "summary": "IT之家 12 月 7 日消息，据 X（推特）用户 Binkg 发现， 谷歌已经将自 1500 年到 2026 年的约 2 万 4 千篇数学与计算机科学论文用机器进行了形式化验证 。 Lean 形式化、文档以及逐篇论文说明均由 AI 系统自主生成，这一成果被谷歌在 12 月 2 日到 4 日之间上传到 Github 的 43 个仓库内。 其中 1,109 篇论文被标注为“关键结论证伪” ，即定理表述与原论文之间存在偏差。 这个过程中用到了微软研究院于 2021 年推出的 Lean 4，它既是一个编程语言，也是一个交互式定理证明器：数学家可以将数学定理转化成 C 代码后进行编译，以严格验证这些定理的正确性、开发高效的特定领域自动化。Lean 的标准三公理就是 propext（命题外延）、 Classical.choice （选择公理）、 Quot.sound （商类型）。除此之外任何多余的公理名出现在这个列表里，都意味着有东西尚未得到证明，并且输出一个 sorry 作为占位符。 而 DeepMind 通过在 lakefile.toml 编写相关代码，进而将 sorry 占位符转为编译报错，来检测关键结论是否被证伪。 尽管如此，DeepMind 也在 README 文件中声明，尽管目前检测后的论文可以确保证明项合法， 但是这并不能保证已通过的论文完全不存在错误 ：它无法保证定理陈述完全忠于原论文，陈述本身可能存在“错误表述、过度简化、特殊化，或以其他方式偏离所意图的非形式数学”；此外，为不在每次检查时都引用上万个底库，他们将著名定理直接声明为公理，打上 @[megatheorem] 标签而并没有尝试证伪，因而如果上游出现错误，下游引用定理的论文将全部证伪。 每篇论文都提供了可供查验的报告，IT之家附 Github 仓库如下： https://github.com/google-deepmind/formal-papers 谷歌此前已尝试应用 Gemini 4 AI 智能体结合 Lean， 对经典量子算法进行了优化 。",
+   "source": "IT之家",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "社交媒体正在改变儿童的大脑吗？",
+   "link": "https://www.huxiu.com/article/4911458.html",
+   "summary": "1972年，社会学家兼犯罪学家Stanley Cohen出版了《民间恶魔与道德恐慌》（Folk Devils and Moral Panics）一书，探讨了“道德恐慌”（moral panic）这一概念：社会时常将某种新出现的现象、行为、身份或群体视为对公众的威胁，并由此陷入集体性的焦虑。这种焦虑通常表现出三...... 本文来自微信公众号： 自然系列 ，作者：Nature&nbsp;Portfolio 1972年，社会学家兼犯罪学家Stanley Cohen出版了《民间恶魔与道德恐慌》（Folk Devils and Moral Panics）一书，探讨了“道德恐慌”（moral panic）这一概念：社会时常将某种新出现的现象、行为、身份或群体视为对公众的威胁，并由此陷入集体性的焦虑。这种焦虑通常表现出三个特征：社会领袖“忧心忡忡”并呼吁采取行动；媒体报道呈现出某种特定的模式；以及专家对问题加以剖析，并提出诊断与解决方案。 如今，关于数字媒体和社交媒体对儿童与青少年影响的担忧频频见诸报端，但越来越多的证据表明，这并非又一轮简单的道德恐慌。政治人物、宗教领袖及其他各界人士正以日益强烈的语气公开谈论社交媒体对青少年造成的伤害。与此同时，不断增加的科学文献也在探究这些伤害的性质与普遍程度，以及可能采取的应对措施1,2。 这一现象与道德恐慌的一个不同之处在于：青少年自己也对此感到担忧。位于剑桥大学的MRC认知与脑科学研究中心（MRC Cognition and Brain Sciences Unit）的神经科学学者Georgia Turner表示：“不仅仅是年长一代在对孩子们说‘别再盯着屏幕了’。”Turner及其同事的研究表明，近半数青少年认为自己对社交媒体上瘾。 “无论他们对这一临床术语的使用是否准确，他们显然对自己使用屏幕的情况感到不满，”Turner说，“我认为，我们应当将人们认为自己'有问题'这件事本身，视为一个需要去理解的问题或值得关注的现象。” 科学家们投入了大量精力来理解\"屏幕成瘾\"的本质。美国北卡罗来纳大学教堂山分校温斯顿国家技术使用、大脑与心理发展中心（Winston National Center on Technology Use,Brain,and Psychological Development）联合主任、心理学家兼神经科学家Eva Telzer表示：“我们知道，青春期是大脑发育方式、以及大脑对社会环境、同伴和家庭背景做出反应的方式发生深刻变化的时期。”如今，在这一重要的发育阶段，青少年花在数字技术、尤其是社交媒体上的时间却越来越多。 出于对社交媒体影响儿童与青少年的担忧，多国政府正试图对其使用加以监管或限制。去年12月，澳大利亚政府实施了一项针对16岁以下人群的社交媒体禁令，旨在阻止他们访问或拥有Facebook、Instagram、TikTok和X等社交媒体平台的账号。包括英国、法国和意大利在内的多个欧洲国家，也正试图效仿这一做法。 Telzer表示，这一局面引出了一个根本性的问题：“在大脑如此敏感、处于这一极其重要的发育阶段时，这种社会环境究竟会如何潜在地重塑正在发育中的大脑？” 风险交织 从出生开始，随着儿童不断学习和发育，神经元之间持续形成被称为“突触”的连接，大脑的体积和神经连接也迅速增长。但在幼儿早期，这种增长会伴随着一个被称为“突触修剪”（synaptic pruning）的过程，在此过程中，神经元之间的突触会断开并被清除。这一过程结束时，突触数量比起初要减少约40%。神经元也会通过一种名为“细胞凋亡”（apoptosis）的过程走向死亡。与此同时，大脑中留存下来的神经元的轴突外会不断包覆上一层绝缘的髓磷脂（myelin），这对电脉冲信号的高效传递至关重要。 在突触修剪进行的同时，青春期大脑的各个区域也在依次发育成熟，而这种成熟的顺序并不利于形成冷静、理性的思维与行为。 最先发育成熟的脑区富含催产素受体和多巴胺受体。催产素是一种对社会联结具有重要作用的激素，而多巴胺则是一种与奖励和愉悦感相关的神经递质。美国北卡罗来纳大学教堂山分校的心理学家Mitch Prinstein表示：“这是初中生热衷于讨论谁坐在食堂的哪个位置、谁比谁更受欢迎的理由。” 最后发育成熟的脑区是前额叶皮层，它对决策制定、判断力的运用，以及对恐惧和快乐等情绪的处理都至关重要。 遗憾的是，这使得青春期的大脑格外容易受到社交媒体某些设计元素的影响，例如“点赞”等具有社会比较性质的功能，以及推送通知、无限滚动这类令人沉迷的设计。“设想一下，在上世纪80年代，如果你所在的街区上空出现了一行文字，写着全校最受欢迎的孩子正和年级里大多数同学一起议论你，”Prinstein说，“你一定会跑上街到处找他们，这种冲动无法抗拒。” Pri",
+   "source": "虎嗅资讯-全部",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "AI 开始“自我改进”，我们真的完了……吗？",
+   "link": "https://www.huxiu.com/article/4911425.html",
+   "summary": "「递归自我改进」（RSI）的说法，最近突然火了起来。11月29日，谷歌DeepMind负责人刚在采访里说，谷歌内部跑通了RSI，让前一代AI参与下一代AI的设计、开发和测试，所以才有了近期Gemini 4系列的抢眼表现。结果转天，Anthropic的Dario就发布长文，向美国国会「献计」，要求立法「强制冻结...... 本文来自微信公众号： 无限研究所 ，作者：无限研究所，原文标题：《AI 开始「自我改进」，我们真的完了……吗？》 「递归自我改进」（RSI）的说法，最近突然火了起来。 11月29日，谷歌DeepMind负责人刚在采访里说，谷歌内部跑通了RSI，让前一代AI参与下一代AI的设计、开发和测试，所以才有了近期Gemini 4系列的抢眼表现。 结果转天，Anthropic的Dario就发布长文，向美国国会「献计」，要求立法「强制冻结」刚训练完的突破性模型，在两三个月的冷却期里，严禁立即拿最新模型去搞下一代的RSI研发。 △Dario Amodei在11月30日政策长文中提议设定60至90天的模型「强制冷却期」 Sam Altman也跟着呼吁，说要给超级智能设定「渐进式智能上限」。 AI真的已经能够自己给自己升级了吗？指数级的「智能爆炸」马上就要到来了吗？那机器是不是就要脱离人类控制了？ 01挡在「智能爆炸」前的三道屏障 DeepMind的内部研发统计显示，截至今年9月，他们内部提交的代码变更中，AI完成的比例高达91.3%。Anthropic和OpenAI同期披露的数字也差不多，都在80%到90%之间。 但与此同时，在所有的代码合并请求中，只有11.9%属于「全自主合并请求」，也就是人类指令交互少于3轮、基本靠AI自己独立跑完的PR。 这是什么意思呢？就是说还有88.1%的工程改动，仍然离不开人类研究员来设定方向、多轮纠偏、甚至手动改写核心模块。 △DeepMind安全报告内部统计：91.3%代码变更主要由AI编写，但全自主合并仅占11.9% 所以「御三家」今天真正跑通的，只是「人类在环」（Human in the loop）的研发提速。AI的任务能力和效率确实提升了，但距离AI真正能够独立改写底层范式的「奇点」，还隔着三道难以逾越的屏障。 第一道屏障是计算机科学里的「阿姆达尔定律」。简单说就是，一个系统整体最多能快多少，最终取决于这个系统中没法被加速的环节。 就好比，你一套连招放完要花5秒钟，然后要等5秒技能冷却。然后你苦练手速，把连招动作极限压缩到无限趋近于0，然而5秒CD还是只能等。所以这个技能释放效率最多只能提升一倍，而不可能因为手速提升而无限翻番。 AI研发面对的也是一样的问题。哪怕模型在软件和算法层面真的实现了自主迭代，真要把新一代模型实打实做出来，单轮大规模训练就得在机房里跑上几个月，消耗的电力是吉瓦级的，还得解决极限散热问题。一旦算力不够要扩容，还得等着芯片生产排期、机房基建完工，这都是以年为单位计算的工期。 长期追踪AI算力与硬件趋势的Epoch AI做过测算，即使算法设计和代码更新快上1000倍，整体研发进度还是会被物理通信延迟、电网扩容和芯片生产周期这些硬性的「冷却时间」卡住。 第二道屏障，是技术研发中的「边际收益递减」。 「智能爆炸」这个说法背后，其实隐藏着一个前提假设，那就是，投入一倍的智力，可以持续换来一倍甚至更多的智力回报，从而触发智能增长的「链式反应」。 但斯坦福大学经济学家Charles Jones的增长模型和科学史都表明，低垂的果实被摘完之后，哪怕只是想让智能保持线性提升，需要投入的实验量和算力都会呈几何级暴增。 就好比，一向不学习的你突然决定用功一把，然后就从60分考到了80分。但你继续用功一把，却没那么容易考到100分了。 当「问题变难的速度」超过了「机器变聪明的速度」，AI自我升级的曲线就会像历史上所有成熟技术一样慢慢变平，最后落在一条先快后慢的S型曲线上。 △斯坦福学者Charles Jones等实证研究：维持摩尔定律匀速推进，研发人力需暴增逾18倍 通用智能基准测试ARC-AGI的设计者François Chollet也认为，智力不可能脱离外部环境无限增长，而是必然受限于和真实环境的交互反馈。 最后一道屏障，叫做「验证瓶颈」。 AI想靠自己试错来升级，有个绕不开的前提，那就是要有一套快速、低成本且客观准确的实时验证机制。 比方围棋有明确的胜负规则，写代码有单元测试校验，数学证明也有Lean 4做形式化验证。在这些规则明确、有标准答案可以用来自动快速判定的封闭环境中，机器确实能靠高频试错、实现自我迭代升级。 可一旦到了真实的开放世界里，不管是要取得科学突破，还是系统架构的颠覆创新，或者是复杂的人类价值权衡，都没有现成的自动验证机制。 而如果仅仅设置几个替代指标让AI自己给自",
+   "source": "虎嗅资讯-全部",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "算力价格跌了，但是没有见顶，只有分层",
+   "link": "https://www.huxiu.com/article/4911444.html",
+   "summary": "算力的价格第一次跌了，但跌的不是需求判断算力是紧是松，该看的不是均价，是集群规模。0110%的跌幅，和一份贴着地板的财报过去两年，算力是这轮AI里唯一没有降过价的东西。卡价涨，租金涨，连二手卡都跟着涨。所有人默认了一件事：算力是稀缺资源，稀缺资源不会降价。11月，这件事第一次反过来了。半导体研究机构SemiA...... 本文来自微信公众号： 大G看科技 ，作者：大G看科技 算力的价格第一次跌了，但跌的不是需求 判断算力是紧是松，该看的不是均价，是集群规模。 0110%的跌幅，和一份贴着地板的财报 过去两年，算力是这轮AI里唯一没有降过价的东西。卡价涨，租金涨，连二手卡都跟着涨。所有人默认了一件事：算力是稀缺资源，稀缺资源不会降价。 11月，这件事第一次反过来了。半导体研究机构SemiAnalysis的数据显示，英伟达B300和GB300的租赁合同价格环比下跌10%，对多数合同来说，这是有记录以来的第一次月度回落，也是2026年整年里第一次有人用\"跌\"来形容顶级算力的价格。 同一周，甲骨文交出一份很难看的成绩。12月4日收盘97.52美元，单日跌9.44%，52周区间是96.66到250.25，收盘价几乎贴在下沿。《华尔街日报》同一周披露，OpenAI截至11月底的年化营收约500亿美元，与两个月前基本持平，比公司内部四季度目标低约20%。而这家客户跟甲骨文签了五年、超过3000亿美元的云计算合同。 两条消息放在一起，市场的第一反应是同一个词：见顶。算力租不出去了，AI的资本开支要到头了，甲骨文那种靠一个大客户撑起全部订单储备的模式要出问题。 这个解释有一个很明显的漏洞。如果需求真的塌了，价格应该是全线下跌，而且最先崩的应该是那些等着交付出货的远期合约。但真实情况正相反：这一周里，马斯克在X上公开求租算力，条件苛刻到只要已经通电上线的GB300现货，任何规划中、未来才能交付的产能一律不要。 一个需求见顶的市场，不会有人挑货。 02用均价解释不了，用产能过剩也解释不了 算力租赁价格，一直是这行最诚实的体温计。卡不骗人，一万张卡空转一个月，租金账单一分不会少，所以价格跌了，通常就是需求真的松了。 但这次这个体温计失灵了，失灵的原因不在需求侧，在统计口径。SemiAnalysis统计的是租赁合同价格，而2026年大部分时间里，期限三年以下的GPU短期租赁市场几乎是停摆的：新增产能几乎全部被AI实验室和大型云厂商锁进五年长约，短期市场上流通的卡少、成交稀、价格严重扭曲。所以在十一月之前，那个\"均价\"其实不是一个价格，是一个没有成交的挂牌价。 11月的变化，是三股新供给同时入场。英伟达的AICP项目联合Firmus、Zankore、SharonAI、GMI等合作方，推动超过600兆瓦算力上线，其中大部分用于一到三年期的合同；SpaceX正在建3吉瓦的算力基础设施，计划按\"建好自然有需求\"的路子投进短租市场；此外还有约300兆瓦原本签了长约的算力，因出口管制规则调整需要重新寻找承租方。 这三股供给改变的不是总量，是流动性。短期市场从\"没有成交\"变成\"有成交\"，价格才第一次有了发现的机会。跌10%是成交出来的价格，不是抛售出来的价格。 三股供给出现的动机其实完全不同，这一点很少被提到。英伟达的AICP是自己下场推租赁，它要证明卡不只可以卖给云厂商，也可以直接租给中等规模的客户，这是在给整个市场扩容。SpaceX是被自己的建设速度逼出来的，3吉瓦的机房在建，模型迭代的速度已经追不上，闲置产能必须找到出口，所以它才说\"建好自然有需求\"。那300兆瓦则是被动的，规则一变，原本的长约要重签，算力得临时找下家。 三个原因凑在同一个季度，才形成这次供给的集中释放。这种巧合不会重复第二次，所以10%这个数，也不能当成一条趋势的起点。它更像一次压力测试：把长期被长约遮住的价格，第一次放到了公开市场上。 所以\"供给过剩\"这个解释同样站不住。产能过剩的前提是有多余的卡流到市场上，但这三股供给里有明确交付时间的部分，已经被提前锁走了：买方现在能够锁定2027年2月起租、规模2万颗GB300的订单，并且能在真实供给的支撑下议价。能锁到明年二月的货，说明明年的产能也不是闲着等买家的。 用需求解释不了，用供给也解释不了。真正的问题出在问法上。 03\"算力是过剩还是紧缺\"，这个问题本身不成立 行业里长期有一个默认前提：算力是一个统一市场，有一个大致统一的价格，价格涨就是紧，价格跌就是松。 这个前提在2026年11月被证伪了。马斯克在回应里给出一条很具体的界限：规模在约5000颗GPU以下、对网络速度要求不高的小型集群，租赁价格在走低；而配备高质量高速互联网络的大规模GPU集群，租金仍在显著攀升。这5000张卡是他结合网络条件给出的观察，不是全市场通用的分界线，但它指向的",
+   "source": "虎嗅资讯-全部",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "A"
+  },
+  {
+   "title": "GTA6大卖，游戏公司还敢冒险吗？",
+   "link": "https://www.huxiu.com/article/4911430.html",
+   "summary": "《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？等待了13年，《侠盗猎车手6》（GTA6）终于在11月19日正式发售。发行商Take-Two公布的估算显示，游戏首日全球零售销售额达到37.9亿美元，创下了娱乐产...... 本文来自微信公众号： 经济观察网 ，作者：艾凌馨 《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？ 等待了13年，《侠盗猎车手6》（GTA6）终于在11月19日正式发售。发行商Take-Two公布的估算显示，游戏首日全球零售销售额达到37.9亿美元，创下了娱乐产业有史以来规模最大的首发纪录。 但这场商业奇迹背后，是超过八年的开发周期和十亿美元级别的成本估算。《GTA6》的成功也让一些业内人士开始担心，超级大作正在成为少数游戏巨头才玩得起的生意。 八年研发靠什么支撑 一款游戏连续开发八年多，需要持续投入大量资金和人力。《GTA6》开发商R星（Rockstar Games）能够支撑该游戏如此漫长的研发周期，很大程度上得益于GTA系列积累的玩家基础和持续创造收入的能力。 《GTA5》自2013年发售以来，累计销量接近2.35亿份。游戏先后登陆多代主机和PC平台，多次获得新的销售机会。 除了销售游戏本体，R星还通过多人在线模式GTA Online，不断更新任务、车辆和其他游戏内容，吸引玩家持续参与和付费。随后又推出GTA+会员服务，为玩家提供额外的付费内容和游戏权益。 R星的母公司、GTA系列发行商Take-Two在11月9日的财报电话会上披露，截至9月底的季度，GTA系列来自游戏内购买等持续性消费的相关指标实现两位数增长，GTA+月均会员人数也增长了两位数。 不过，要完成《GTA6》这样的大型项目，公司还需要在不同游戏的研发安排之间作出取舍。 据IT之家援引彭博社报道，R星最初计划让《GTA6》与《荒野大镖客2》同步开发，但随着后者制作规模扩大，公司不得不调动大部分员工参与其中，《GTA6》的开发因此推迟。此后，R星改变了多款大型游戏同时开发的做法，将主要开发力量集中到一款作品上。 上一代作品带来的持续收入和庞大的玩家基础，让R星有条件将大量人员和资金集中投入《GTA6》，不必急于推出新作来维持经营。 超级大作的成功难以复制 《GTA6》取得了巨大的商业成功，但Take-Two前首席执行官本·费德（Ben Feder）对大型游戏的发展前景并不乐观。他认为，3A游戏（通常指高成本、高体量、高质量的游戏作品）是当前游戏产业承受压力最大的领域之一。 麦肯锡2026年发布的研究显示，3A游戏的制作预算经常超过2亿美元，约为2000年水平的8倍，开发周期通常为3至5年。 费德将开发一款投入3亿美元、耗时五年的游戏比作把整个开发团队放进“时间胶囊”。立项时看好的题材和玩法，五年后未必还能吸引玩家。相比中小规模游戏，3A游戏的试错成本更高，开发商很难根据市场变化大幅调整已经投入巨资的项目。 高投入也意味着更高的商业回报压力。当公司将大量资金和研发人员集中在超级大作上，其他新作的开发进度就会受到影响，未来数年的新作收入也将更加依赖单个项目的表现。一旦核心项目延期或市场表现不及预期，前期巨额投入就可能难以收回，甚至会影响公司的资金周转和正常经营。 《GTA6》的成功还可能加剧这种困境。它在开放世界规模、内容丰富度和制作水准上的表现，可能抬高玩家对同类大型游戏的期待。其他开发商如果想达到类似的制作水准，就必须增加研发投入。 新IP难产 随着超级大作需要投入越来越多的资金和人才，游戏公司留给其他项目的研发资源也随之减少。这也导致尚未得到市场验证的原创项目，在企业调整研发计划时更容易被舍弃。 今年1月，法国游戏公司育碧在公布业务重组方案时指出，开发成本不断上涨，创建新IP的难度也在增加。公司重新审查了未来三年的研发项目，提高项目筛选标准，取消六款正在开发的游戏，其中包括三个尚未公布的新IP项目。 《杀出重围》系列创作者沃伦·斯佩克特（Warren Spector）也对游戏行业的资源分配表达了担忧。他认为，《GTA6》十亿美元级的开发成本和高昂营销费用，不应该成为其他公司的效仿模式。相比一款超级大作，他更愿意看到数百款游戏问世，以及更多开发者获得工作机会。 一款游戏的研发投入越高，发行商在立项时就越看重市场需求的确定性。与拥有现成玩家群体的成熟IP相比，原创游戏需要从头积累玩家、建立知名度，投资风险相对更高。 当越来越多的资金和人才集中于少数成熟IP，原创游戏获得投资和试错的空间就会被压缩。游戏产业可能因此变得更加依赖续作，也更难培育出下一个",
+   "source": "虎嗅资讯-全部",
+   "date": "2026-12-07",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "[GitHub] szczyglis-dev/py-gpt: Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Per",
+   "link": "https://github.com/szczyglis-dev/py-gpt",
+   "summary": "⭐2050星 | 语言:Python | 更新:2026-12-06 | Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis ",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[GitHub] 0xsline/StoryGen-Atelier: AI-assisted storyboard and video generation tool. Uses Gemini for generating sto",
+   "link": "https://github.com/0xsline/StoryGen-Atelier",
+   "summary": "⭐1040星 | 语言:JavaScript | 更新:2026-12-06 | AI-assisted storyboard and video generation tool. Uses Gemini for generating storyboard text and frames, Vertex AI Veo for generating transition clips, and ffmpeg for stitching the final video. Built-",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "short_drama",
+   "level": "A"
+  },
+  {
+   "title": "[GitHub] clipturbo/clipturbo: 小视频宝：AI 驱动的视频生成工具，一键生成高质量营销视频 AI-powered video generation tool for creating high",
+   "link": "https://github.com/clipturbo/clipturbo",
+   "summary": "⭐857星 | 语言:未知 | 更新:2026-12-01 | 小视频宝：AI 驱动的视频生成工具，一键生成高质量营销视频 AI-powered video generation tool for creating high-quality marketing videos with one click.",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[GitHub] TorresLi608/SceneFlow: 一个Ai 工作台，支持智能对话，ai生图/视频，ai短剧/ai漫剧等功能。以及一系列的管理后台An AI workbench supporting intell",
+   "link": "https://github.com/TorresLi608/SceneFlow",
+   "summary": "⭐4星 | 语言:Python | 更新:2026-11-12 | 一个Ai 工作台，支持智能对话，ai生图/视频，ai短剧/ai漫剧等功能。以及一系列的管理后台An AI workbench supporting intelligent dialogue, AI-generated images/videos, AI short dramas/AI animated series, and a suite of management backends.",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "short_drama",
+   "level": "B"
+  },
+  {
+   "title": "[GitHub] winsentrobot008/TOONOOT: TOONOOT开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本",
+   "link": "https://github.com/winsentrobot008/TOONOOT",
+   "summary": "⭐0星 | 语言:HTML | 更新:2026-05-23 | TOONOOT开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本批量产出视觉内容。Toonflow is an open-source AI tool that turns stories and scripts into animated short dramas. Features AI scrip",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "short_drama",
+   "level": "A"
+  },
+  {
+   "title": "[GitHub] YouMind-OpenLab/awesome-nano-banana-pro-prompts: 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with ",
+   "link": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+   "summary": "⭐13953星 | 语言:TypeScript | 更新:2026-12-07 | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[GitHub] jamez-bondos/awesome-gpt4o-images: Awesome curated collection of images and prompts generated by GPT-4o and gpt-ima",
+   "link": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+   "summary": "⭐8185星 | 语言:JavaScript | 更新:2026-12-05 | Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabili",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[GitHub] hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video Production for All",
+   "link": "https://github.com/hpcaitech/Open-Sora",
+   "summary": "⭐29979星 | 语言:Python | 更新:2026-12-06 | Open-Sora: Democratizing Efficient Video Production for All",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[GitHub] SoraWebui/SoraWebui: SoraWebui is an open-source Sora web client, enabling users to easily create vid",
+   "link": "https://github.com/SoraWebui/SoraWebui",
+   "summary": "⭐2394星 | 语言:TypeScript | 更新:2026-11-29 | SoraWebui is an open-source Sora web client, enabling users to easily create videos from text with OpenAI's Sora model.",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 P",
+   "link": "https://github.com/shiz81463/your-best-AIGC-end-to-end-Director",
+   "summary": "⭐212星 | 语言:JavaScript | 更新:2026-12-07 | End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 Prompt Compiler + Jianying/CapCut Pro Draft & Frame-Level QC): 37 scripts turning AI video generation into a compilable, ",
+   "source": "GitHub开源",
+   "date": "2026-12-07",
+   "category": "short_drama",
+   "level": "S"
+  },
+  {
+   "title": "[新品] SongRush AI: AI Song Generator for Viral Songs & Music",
+   "link": "https://www.producthunt.com/products/songrush-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "SongRush AI turns a simple description into a complete, original song — lyrics, vocals and instrumentation included. Create songs and instrumentals in any genre, then download and share.",
+   "source": "Product Hunt",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[新品] WhatsApp AI CRM: A CRM that ties every WhatsApp sale to the ad behind it",
+   "link": "https://www.producthunt.com/products/whatsapp-ai-crm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Every WhatsApp chat, lead score, stage and sale lands in one pipeline. Each lead stays linked to the ad that brought them in, so you see your real cost per paying customer, not just cost per lead.",
+   "source": "Product Hunt",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] caes.dev: Bug reports with full telemetry for teams & AI agents",
+   "link": "https://www.producthunt.com/products/caes-dev-one?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "caes.dev captures screen recordings, DOM state, console logs, network payloads, and system telemetry in a single click. Bug reports are instantly packaged and delivered straight to Linear, GitHub, Jir",
+   "source": "Product Hunt",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] SwiftDoc: Free Online Tools for PDF, Images & Calculators",
+   "link": "https://www.producthunt.com/products/swiftdoc?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Fast, free and private online tools. Merge, split and compress PDFs, convert images, and calculate taxes — right in your browser.",
+   "source": "Product Hunt",
+   "date": "2026-12-07",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Serene Talks: Talk privately to a counsellor by voice, video or chat",
+   "link": "https://www.producthunt.com/products/serene-talks?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Choose what you want to talk about, pick a counsellor, see the fee before you pay, and talk by voice, video or chat. Your phone number stays hidden unless you choose to share it. Android, 18+. Counsel",
+   "source": "Product Hunt",
+   "date": "2026-12-07",
    "category": "other",
    "level": "B"
   }
