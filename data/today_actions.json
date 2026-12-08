@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "LibTV APP",
-   "what": "手机端 AI 视频生成工具，支持模板替换与 Agent 生成短剧素材",
-   "why_today": "S 级情报指出手机端 AI 视频工具已成熟，能大幅降低短剧/漫剧制作门槛与成本，适合快速做漫剧二创投 TikTok 测爆款",
-   "time_est": "1 小时",
-   "source": "在手机上做 AI 视频，LibTV APP 真让我玩爽了"
+   "name": "SkyProduction天工工作台",
+   "what": "昆仑万维与阿里合作的AI视频生成工作台，0.03元/秒视频生成",
+   "why_today": "S级情报，成本极低，适合批量产短剧素材投海外，且建议测试45秒一镜到底生成",
+   "time_est": "1小时",
+   "source": "昆仑万维SkyProduction天工工作台携手阿里，首发接入HappyWan"
+  },
+  {
+   "name": "LibTV",
+   "what": "首发HappyWan视频模型的平台，支持45秒一镜到底生成",
+   "why_today": "S级情报，一镜到底能力直接提升短剧成片质量，降低剪辑成本，建议实测生成短剧片段",
+   "time_est": "1小时",
+   "source": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流"
   },
   {
    "name": "Toonflow-app",
-   "what": "开源 AI 视频创作平台，集成剧本创作到视频生成的全流程短剧/漫剧制作工具",
-   "why_today": "S 级开源项目且今日发布 v2.0.12 版本更新，可能提升漫剧产出效率，同时可替代付费 SaaS 省订阅费",
-   "time_est": "2 小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app 及 [版本更新] Toonflow短剧工具 v2.0.12"
+   "what": "开源AI视频创作平台，集成剧本创作、分镜等短剧全流程工具",
+   "why_today": "S级情报，2.4万星开源工具，可替代付费工具省订阅费，且今日有v2.0.12版本更新，建议本地部署测试分镜与角色一致性",
+   "time_est": "2小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
-   "name": "wind-comic",
-   "what": "多智能体 AI 流水线，一句话生成完整短剧的开源项目",
-   "why_today": "S 级情报强调其直接降本增效，可批量产短剧投海外，需验证角色一致性效果",
-   "time_est": "2 小时",
-   "source": "[GitHub] ChrisChen667788/wind-comic"
+   "name": "Open-Generative-AI",
+   "what": "无审查多模型视频生成工具，集成Kling/Sora/Veo等",
+   "why_today": "S级情报，无审查模型批量产出海短剧素材，直接利好短剧/漫剧生产，建议本地部署测试",
+   "time_est": "1.5小时",
+   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
   },
   {
-   "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧流水线，含剪映草稿导出与 QC 脚本",
-   "why_today": "S 级情报指出可直接用于竖屏短剧量产提效，研究其分镜与 QC 脚本可接入现有流程",
-   "time_est": "1.5 小时",
-   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
-  },
-  {
-   "name": "automate-for-growth",
-   "what": "Sora2 批量生成+多平台分发的自动化指南",
-   "why_today": "S 级情报直接对应短剧出海打法，可搭建批量生成分发流程放大投放产能，但需注意 Sora 关停风险，重点学习其自动化分发框架",
-   "time_est": "1 小时",
-   "source": "[GitHub] cporter202/automate-for-growth"
+   "name": "video-watermark-remover",
+   "what": "开源视频去水印工具，支持AI无痕去水印和批量去水印",
+   "why_today": "S级情报，专为短剧出海设计，去水印去硬字幕是刚需，建议下载测试批量效果",
+   "time_est": "0.5小时",
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后续及替代工具窗口期",
-   "reason": "Sora 关停导致依赖它的短剧制作管线需紧急迁移，迪士尼撤资实锤平台风险，需持续关注替代工具（如 Sora 2、Open-Sora、Linum.ai）的可用性与迁移方案"
+   "item": "Sora相关动态（Sora开放、Sora 2升级、Sora关停风险）",
+   "reason": "情报中同时出现Sora开放、Sora 2升级和Sora关停的矛盾信息，需持续关注官方动态，避免工作流断供风险，同时评估Sora 2生成质量提升对短剧产能的影响"
   },
   {
-   "item": "苹果 AI 版 App Store 入驻条件与分成政策",
-   "reason": "AI 版 App Store 可能改变 AI 工具上架与分发规则，抢先上架 AI 短剧/漫剧相关工具可抢占流量，需跟踪政策细节"
+   "item": "越南短剧审核红线与CPA成本",
+   "reason": "越南短剧审核卡住投放导致CPA涨到8.5万越南盾，需持续跟踪审核政策变化，整理红线清单以提前批量送审抢投放窗口"
   },
   {
-   "item": "AI 资本退潮信号（软银信用风险、算力价格分层）",
-   "reason": "软银信用风险创 2009 年以来最高，可能影响 AI 工具融资与平台补贴；算力价格下跌但分层，需关注对制作成本与订阅定价的长期影响"
+   "item": "苹果AI版App Store上架规则",
+   "reason": "AI版App Store或成插件新分发渠道，抢先上架AI插件可吃早期流量，需关注规则发布"
   }
  ],
  "research_topics": [
   {
-   "topic": "SKAdNetwork 归因方案在短剧出海投放中的应用",
-   "why": "美国手游买量 ATT 后归因窗口缩至 7 天，短剧出海投流同样受 iOS 归因困扰，研究粗粒度转化值映射可搭建短剧专用归因看板服务同行"
+   "topic": "越南TikTok/YouTube短剧内容审核红线清单",
+   "why": "直接决定投放窗口和CPA成本，提前整理暴力情感尺度红线，前置删减敏感镜头可降低CPA"
   },
   {
-   "topic": "德国市场 AI 工具本地化合规话术与信任背书",
-   "why": "AI 写作工具在德国转化率只有法国一半，德国对数据合规敏感，研究落地页首屏合规话术模板可提升欧洲市场转化"
+   "topic": "AI漫剧IP化变现路径（以《万妖图录传》为例）",
+   "why": "头部AI漫剧进军院线，粉丝付费转化数据是关键参考，研究其粉丝运营与变现路径可指导IP衍生变现"
   },
   {
-   "topic": "GPU 短租平台报价对比与视频生成降本空间",
-   "why": "算力价格下跌但分层，短租算力供给增加，对比报价可评估低价跑视频生成、压低制作成本的可行性"
+   "topic": "多Agent协作在短剧生产流水线中的应用（参考Google Antigravity）",
+   "why": "多Agent协作模式可复用到内容生产流水线，搭建短剧多Agent自动生产管线可大幅压缩制作周期与人力"
   }
  ],
- "daily_focus": "下载并跑通 Toonflow-app v2.0.12，测试其剧本到视频生成链路与分镜效果，评估能否作为短剧/漫剧主力生产工具替代付费 SaaS。"
+ "daily_focus": "注册并测试SkyProduction天工工作台，用0.03元/秒的成本生成一段45秒一镜到底的短剧素材，评估其质量与成本效益"
 }
