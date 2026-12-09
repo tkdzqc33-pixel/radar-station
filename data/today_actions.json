@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "SkyProduction天工工作台",
-   "what": "昆仑万维与阿里合作的AI视频生成工作台，0.03元/秒视频生成",
-   "why_today": "S级情报，成本极低，适合批量产短剧素材投海外，且建议测试45秒一镜到底生成",
-   "time_est": "1小时",
-   "source": "昆仑万维SkyProduction天工工作台携手阿里，首发接入HappyWan"
-  },
-  {
-   "name": "LibTV",
-   "what": "首发HappyWan视频模型的平台，支持45秒一镜到底生成",
-   "why_today": "S级情报，一镜到底能力直接提升短剧成片质量，降低剪辑成本，建议实测生成短剧片段",
-   "time_est": "1小时",
+   "name": "LibTV HappyWan",
+   "what": "LibTV 首发的视频模型，支持 45 秒一镜到底生成",
+   "why_today": "S 级情报，45 秒一镜到底直接提升短剧成片效率，且建议立即注册测试",
+   "time_est": "2 小时",
    "source": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流"
   },
   {
    "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作、分镜等短剧全流程工具",
-   "why_today": "S级情报，2.4万星开源工具，可替代付费工具省订阅费，且今日有v2.0.12版本更新，建议本地部署测试分镜与角色一致性",
-   "time_est": "2小时",
+   "what": "开源 AI 视频创作平台，集成剧本创作到分镜生成",
+   "why_today": "2.4 万星开源短剧工具，可降本替代付费工作流，S 级建议本地部署测试全流程",
+   "time_est": "3 小时",
    "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
-   "name": "Open-Generative-AI",
-   "what": "无审查多模型视频生成工具，集成Kling/Sora/Veo等",
-   "why_today": "S级情报，无审查模型批量产出海短剧素材，直接利好短剧/漫剧生产，建议本地部署测试",
-   "time_est": "1.5小时",
-   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
+   "name": "video-watermark-remover",
+   "what": "开源视频去水印工具，支持 AI 无痕去水印和批量去硬字幕",
+   "why_today": "专为短剧出海设计，去硬字幕+批量去水印是二次剪辑刚需，S 级建议立即下载测试",
+   "time_est": "1 小时",
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
   },
   {
-   "name": "video-watermark-remover",
-   "what": "开源视频去水印工具，支持AI无痕去水印和批量去水印",
-   "why_today": "S级情报，专为短剧出海设计，去水印去硬字幕是刚需，建议下载测试批量效果",
-   "time_est": "0.5小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "name": "Nano Banana 3",
+   "what": "AI 生图模型，支持图层化改图",
+   "why_today": "A 级情报，图层化改图适合短剧分镜与漫剧素材迭代，可省外包费，建议实测角色一致性",
+   "time_est": "1.5 小时",
+   "source": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」"
+  },
+  {
+   "name": "DeepSeek/智谱 API",
+   "what": "国产开源大模型 API，编程能力强且成本低",
+   "why_today": "S 级情报，OpenRouter 开源模型份额反超闭源，国产模型性价比高，可降开发成本",
+   "time_est": "1 小时",
+   "source": "中国 AI 模型加速抢占编程市场：OpenRouter 开源模型份额反超闭源模型"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora相关动态（Sora开放、Sora 2升级、Sora关停风险）",
-   "reason": "情报中同时出现Sora开放、Sora 2升级和Sora关停的矛盾信息，需持续关注官方动态，避免工作流断供风险，同时评估Sora 2生成质量提升对短剧产能的影响"
+   "item": "Sora 关停后续及替代方案（Veo/可灵等）",
+   "reason": "Sora 若关停，依赖它的短剧产线面临断供风险，需持续关注替代工具的动态和开放政策"
   },
   {
-   "item": "越南短剧审核红线与CPA成本",
-   "reason": "越南短剧审核卡住投放导致CPA涨到8.5万越南盾，需持续跟踪审核政策变化，整理红线清单以提前批量送审抢投放窗口"
+   "item": "字节 Seedance/即梦视频模型迭代与开放 API 政策",
+   "reason": "字节 AI 资源集中，Seedance/即梦能力将加速迭代，可能影响短剧产能工具选择"
   },
   {
-   "item": "苹果AI版App Store上架规则",
-   "reason": "AI版App Store或成插件新分发渠道，抢先上架AI插件可吃早期流量，需关注规则发布"
+   "item": "巴西短剧投放素材拒审率及 Meta/TikTok 拉美新规",
+   "reason": "拒审率涨到四成直接卡投放节奏，需持续跟踪平台规则变化以调整素材策略"
   }
  ],
  "research_topics": [
   {
-   "topic": "越南TikTok/YouTube短剧内容审核红线清单",
-   "why": "直接决定投放窗口和CPA成本，提前整理暴力情感尺度红线，前置删减敏感镜头可降低CPA"
+   "topic": "ReelShort/DramaBox 等短剧出海平台的分账规则与入驻门槛",
+   "why": "S 级情报建议梳理平台分账与投流规则，海外渗透率仅 13.9% 且无垄断，是入场窗口"
   },
   {
-   "topic": "AI漫剧IP化变现路径（以《万妖图录传》为例）",
-   "why": "头部AI漫剧进军院线，粉丝付费转化数据是关键参考，研究其粉丝运营与变现路径可指导IP衍生变现"
+   "topic": "DataEye 榜单前五短剧平台的分成模式与投流 ROI 测算",
+   "why": "S 级情报建议研究榜单前五平台的分成与入驻门槛，结合巴西 CPI 和支付转化数据做投放预算"
   },
   {
-   "topic": "多Agent协作在短剧生产流水线中的应用（参考Google Antigravity）",
-   "why": "多Agent协作模式可复用到内容生产流水线，搭建短剧多Agent自动生产管线可大幅压缩制作周期与人力"
+   "topic": "TikTok 东南亚代运营+多语种字幕短剧的合规与变现路径",
+   "why": "S 级情报指出东南亚 TikTok 代运营+多语种字幕短剧是机会，需研究本地化运营和变现模式"
   }
  ],
- "daily_focus": "注册并测试SkyProduction天工工作台，用0.03元/秒的成本生成一段45秒一镜到底的短剧素材，评估其质量与成本效益"
+ "daily_focus": "立即注册 LibTV 并用 HappyWan 跑一集短剧测试 45 秒一镜到底的成片效率与成本"
 }
