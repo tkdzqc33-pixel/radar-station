@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "LibTV HappyWan",
-   "what": "LibTV 首发的视频模型，支持 45 秒一镜到底生成",
-   "why_today": "S 级情报，45 秒一镜到底直接提升短剧成片效率，且建议立即注册测试",
-   "time_est": "2 小时",
+   "name": "TapNow",
+   "what": "一元成本生成15秒视频的AI视频工具，集成HappyWan模型",
+   "why_today": "情报显示15秒视频成本降至约2元，直接压低短剧制作成本，且建议注册测试HappyWan生成短剧片段",
+   "time_est": "1小时",
+   "source": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」"
+  },
+  {
+   "name": "即梦短剧工作室",
+   "what": "即梦AI推出的短剧全流程创作工具，支持从剧本到成片交付",
+   "why_today": "情报指出AI视频进入完整作品交付阶段，建议试用全流程做一集测试以提效短剧量产",
+   "time_est": "2小时",
+   "source": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？"
+  },
+  {
+   "name": "LibTV + HappyWan",
+   "what": "LibTV平台首发的HappyWan视频模型，支持45秒一镜到底生成",
+   "why_today": "45秒一镜到底直接提升短剧制作效率，可差异化抢流量，建议注册跑一条样片",
+   "time_est": "1.5小时",
    "source": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流"
   },
   {
-   "name": "Toonflow-app",
-   "what": "开源 AI 视频创作平台，集成剧本创作到分镜生成",
-   "why_today": "2.4 万星开源短剧工具，可降本替代付费工作流，S 级建议本地部署测试全流程",
-   "time_est": "3 小时",
+   "name": "Toonflow（开源短剧漫剧工具）",
+   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程",
+   "why_today": "开源可省制作成本，且有两个相关仓库（HBAI-Ltd/Toonflow-app 和 dingai2046/Toonflow-app-20260617），建议本地部署测试剧本到视频全流程",
+   "time_est": "3小时",
    "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源视频去水印工具，支持 AI 无痕去水印和批量去硬字幕",
-   "why_today": "专为短剧出海设计，去硬字幕+批量去水印是二次剪辑刚需，S 级建议立即下载测试",
-   "time_est": "1 小时",
+   "what": "开源AI视频去水印工具，支持批量去硬字幕和水印",
+   "why_today": "专为短剧出海设计，去硬字幕水印直接省制作成本，建议立即部署测试批量去字幕与擦除效果",
+   "time_est": "1小时",
    "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
-  },
-  {
-   "name": "Nano Banana 3",
-   "what": "AI 生图模型，支持图层化改图",
-   "why_today": "A 级情报，图层化改图适合短剧分镜与漫剧素材迭代，可省外包费，建议实测角色一致性",
-   "time_est": "1.5 小时",
-   "source": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」"
-  },
-  {
-   "name": "DeepSeek/智谱 API",
-   "what": "国产开源大模型 API，编程能力强且成本低",
-   "why_today": "S 级情报，OpenRouter 开源模型份额反超闭源，国产模型性价比高，可降开发成本",
-   "time_est": "1 小时",
-   "source": "中国 AI 模型加速抢占编程市场：OpenRouter 开源模型份额反超闭源模型"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后续及替代方案（Veo/可灵等）",
-   "reason": "Sora 若关停，依赖它的短剧产线面临断供风险，需持续关注替代工具的动态和开放政策"
+   "item": "Sora关停后的替代工具选型与行业格局变化",
+   "reason": "Sora关停导致依赖它的短剧生产管线断供，迪士尼撤资，替代工具需求爆发，需持续关注Runway/Kling等稳定平台动态"
   },
   {
-   "item": "字节 Seedance/即梦视频模型迭代与开放 API 政策",
-   "reason": "字节 AI 资源集中，Seedance/即梦能力将加速迭代，可能影响短剧产能工具选择"
+   "item": "字节AI资源集中后的工具供给变化（Seedance、剪映、红果短剧）",
+   "reason": "字节组织巨震聚焦AI，视频模型和短剧业务汇报线变化可能影响工具供给和API开放节奏，需跟踪后续产品策略"
   },
   {
-   "item": "巴西短剧投放素材拒审率及 Meta/TikTok 拉美新规",
-   "reason": "拒审率涨到四成直接卡投放节奏，需持续跟踪平台规则变化以调整素材策略"
+   "item": "中东短剧投放素材形式（原声字幕 vs 方言配音）的完播率数据",
+   "reason": "实测数据显示配音降完播12个点，原声字幕版或成低成本起量打法，需持续复盘自身素材并测试对比"
   }
  ],
  "research_topics": [
   {
-   "topic": "ReelShort/DramaBox 等短剧出海平台的分账规则与入驻门槛",
-   "why": "S 级情报建议梳理平台分账与投流规则，海外渗透率仅 13.9% 且无垄断，是入场窗口"
+   "topic": "韩国CLIFF团队的同人AI短剧Studio模式和打赏变现机制",
+   "why": "近零投放、收入80%来自中国，同人垂类+粉丝经济模式跑通付费，值得研究以复制到女性向同人AI短剧赛道"
   },
   {
-   "topic": "DataEye 榜单前五短剧平台的分成模式与投流 ROI 测算",
-   "why": "S 级情报建议研究榜单前五平台的分成与入驻门槛，结合巴西 CPI 和支付转化数据做投放预算"
+   "topic": "俄罗斯和哈萨克斯坦的数据本地化存储合规要求",
+   "why": "出海SaaS客服多语言合规新规下，小团队需调整，避免踩坑，可做合规咨询内容变现"
   },
   {
-   "topic": "TikTok 东南亚代运营+多语种字幕短剧的合规与变现路径",
-   "why": "S 级情报指出东南亚 TikTok 代运营+多语种字幕短剧是机会，需研究本地化运营和变现模式"
+   "topic": "国产低价模型API（如Qwen等）替代现有工作流的成本效益",
+   "why": "智能体成主流，国产模型性价比高，可批量生成短剧脚本降本，需调研API定价和生成质量"
   }
  ],
- "daily_focus": "立即注册 LibTV 并用 HappyWan 跑一集短剧测试 45 秒一镜到底的成片效率与成本"
+ "daily_focus": "注册TapNow并测试HappyWan生成一条15秒短剧片段，评估其成本与质量是否满足批量生产要求"
 }
