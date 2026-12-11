@@ -2,67 +2,67 @@
  "tools_to_test": [
   {
    "name": "TapNow",
-   "what": "一元成本生成15秒视频的AI视频工具，集成HappyWan模型",
-   "why_today": "情报显示15秒视频成本降至约2元，直接压低短剧制作成本，且建议注册测试HappyWan生成短剧片段",
+   "what": "视频生成平台，支持HappyWan等模型，宣称1元级成本生成视频",
+   "why_today": "情报显示TapNow可1元手搓「西部世界」，成本极低，适合快速验证短剧片段生成可行性",
    "time_est": "1小时",
    "source": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」"
   },
   {
-   "name": "即梦短剧工作室",
-   "what": "即梦AI推出的短剧全流程创作工具，支持从剧本到成片交付",
-   "why_today": "情报指出AI视频进入完整作品交付阶段，建议试用全流程做一集测试以提效短剧量产",
-   "time_est": "2小时",
-   "source": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？"
-  },
-  {
-   "name": "LibTV + HappyWan",
-   "what": "LibTV平台首发的HappyWan视频模型，支持45秒一镜到底生成",
-   "why_today": "45秒一镜到底直接提升短剧制作效率，可差异化抢流量，建议注册跑一条样片",
-   "time_est": "1.5小时",
-   "source": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流"
-  },
-  {
-   "name": "Toonflow（开源短剧漫剧工具）",
-   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程",
-   "why_today": "开源可省制作成本，且有两个相关仓库（HBAI-Ltd/Toonflow-app 和 dingai2046/Toonflow-app-20260617），建议本地部署测试剧本到视频全流程",
-   "time_est": "3小时",
+   "name": "Toonflow-app",
+   "what": "开源AI视频创作平台，集成剧本创作、分镜、视频生成，一站式短剧/漫剧制作工具",
+   "why_today": "24k星验证，开源可本地部署，直接降本增效，替代付费工具批量产漫剧投海外",
+   "time_est": "2-3小时",
    "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
-   "name": "video-watermark-remover",
-   "what": "开源AI视频去水印工具，支持批量去硬字幕和水印",
-   "why_today": "专为短剧出海设计，去硬字幕水印直接省制作成本，建议立即部署测试批量去字幕与擦除效果",
-   "time_est": "1小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "name": "your-best-AIGC-end-to-end-Director",
+   "what": "37脚本端到端AI视频管线，覆盖分镜到剪映草稿全流程",
+   "why_today": "直接对标核心业务，可跑通分镜到剪映草稿流程，提效短剧量产或二次开发卖课",
+   "time_est": "2小时",
+   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
+  },
+  {
+   "name": "HappyWan",
+   "what": "阿里视频生成模型，支持30-45秒单次生成，价格战主力",
+   "why_today": "情报多次提及HappyWan与Seedance 2.6竞争，30-45秒生成直接降低短剧单集成本，需实测质量",
+   "time_est": "1.5小时",
+   "source": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan"
+  },
+  {
+   "name": "Seedance 2.6",
+   "what": "字节视频生成模型，预计先推，与HappyWan打价格战",
+   "why_today": "字节预计先推Seedance 2.6，需对比HappyWan的45秒生成质量，选型影响短剧成本",
+   "time_est": "1.5小时",
+   "source": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代工具选型与行业格局变化",
-   "reason": "Sora关停导致依赖它的短剧生产管线断供，迪士尼撤资，替代工具需求爆发，需持续关注Runway/Kling等稳定平台动态"
+   "item": "Sora关停与Sora 2发布动态",
+   "reason": "情报矛盾（Goodbye to Sora vs Sora 2发布），需核实官方状态，依赖Sora的流程需紧急迁移或申请测试"
   },
   {
-   "item": "字节AI资源集中后的工具供给变化（Seedance、剪映、红果短剧）",
-   "reason": "字节组织巨震聚焦AI，视频模型和短剧业务汇报线变化可能影响工具供给和API开放节奏，需跟踪后续产品策略"
+   "item": "迪士尼与OpenAI合作进展",
+   "reason": "迪士尼投资10亿美元并允许角色上Sora，可能重塑AI视频内容生态，影响短剧出海题材选择"
   },
   {
-   "item": "中东短剧投放素材形式（原声字幕 vs 方言配音）的完播率数据",
-   "reason": "实测数据显示配音降完播12个点，原声字幕版或成低成本起量打法，需持续复盘自身素材并测试对比"
+   "item": "TikTok Shop黑五爆品品类与短剧挂链可行性",
+   "reason": "TikTok电商爆发（美国+84%，欧洲翻倍），短剧+电商挂链是新变现路径，需研究爆品品类"
   }
  ],
  "research_topics": [
   {
-   "topic": "韩国CLIFF团队的同人AI短剧Studio模式和打赏变现机制",
-   "why": "近零投放、收入80%来自中国，同人垂类+粉丝经济模式跑通付费，值得研究以复制到女性向同人AI短剧赛道"
+   "topic": "印地语vs乌尔都语短剧素材CTR与卸载率差异",
+   "why": "南亚短剧投放本地化ROI数据直接可参考，印地语素材CTR高1.8倍，需建立分语种素材库优化投放"
   },
   {
-   "topic": "俄罗斯和哈萨克斯坦的数据本地化存储合规要求",
-   "why": "出海SaaS客服多语言合规新规下，小团队需调整，避免踩坑，可做合规咨询内容变现"
+   "topic": "AI视频模型价格战与成本结构（HappyWan vs Seedance 2.6 vs TapNow）",
+   "why": "价格战直接影响短剧制作成本与工具选型，需量化对比单集成本以制定批量生产策略"
   },
   {
-   "topic": "国产低价模型API（如Qwen等）替代现有工作流的成本效益",
-   "why": "智能体成主流，国产模型性价比高，可批量生成短剧脚本降本，需调研API定价和生成质量"
+   "topic": "开源短剧制作工具链（Toonflow、Open-Generative-AI、StoryGen-Atelier）的集成与二次开发潜力",
+   "why": "多个开源项目可替代付费工具，需评估部署成本、出片质量与商业化封装可能性"
   }
  ],
- "daily_focus": "注册TapNow并测试HappyWan生成一条15秒短剧片段，评估其成本与质量是否满足批量生产要求"
+ "daily_focus": "注册TapNow并实测HappyWan生成30-45秒短剧片段，同时对比Seedance 2.6的生成质量与成本，确定本周批量生产的主力模型。"
 }
