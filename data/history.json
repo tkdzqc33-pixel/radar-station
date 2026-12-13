@@ -1,42 +1,6 @@
 {
  "items": [
   {
-   "title": "DeepSeek 上线多模态，我用它做了《牛来》小游戏｜AI 上新",
-   "link": "http://www.geekpark.net/news/369278",
-   "summary": "作者｜Wildcard 编辑｜靖宇 多模态也是「梁心」地板价。 「鲸鱼睁眼了！」 非常突然的，8 月 21 日 DeepSeek 官方正式宣布，V4-Flash-Vision-Exp 上线，开启多模态 API 服务。 等了这么久，DeepSeek 模型终于补上了多模态能力，欢喜的人们甚至差点忘了 DeepSeek 刚刚开始根据使用时间涨价的事儿。 梁文锋滑动变阻器，旋钮向着「梁圣」方向前进一格。 极客公园按耐不住，马上测试了起来。 栏目作者召集 极客公园的新栏目「AI 上新」，将带大家体验最新的 AI 应用和硬件，让你成为 AI 时代「最靓的仔」！ 现在，我们也向所有喜欢尝鲜和体验 AI 的同学发出召集，只要你发现并体验了新的 AI 应用或者功能，按照格式（参考案例： 实测正式版 DeepSeek V4 Pro，补齐 Agent 能力｜AI 上新 ）向栏目投稿，在极客公园公众号发布，不仅能获得相应稿费，且会为你「报销」AI 应用的订阅费用。 同时， 优秀作者还有机会进入极客公园 AI 体验群 ，获得最新 AI 应用和工具的内测资格，参加极客公园专属相关 AI 活动，和 AI 应用创始人一对一沟通。 AGI 太久，只争朝夕，让一部分人先 AI 起来吧！ 投稿、进群请扫描下方二维码添加极客小助手微信👇 01 能力接近 Opus4.8 DeepSeek 在微信公众号发布公告，全新的多模态视觉理解模型 DeepSeek-V4-Flash-Vision-Exp 正式上线 API 平台 。开发者可以通过设置 model='deepseek-v4-flash-vision-exp' 直接调用，支持 base64 内联、外部 URL、Files API 三种图片传入方式。 但名字里带着「Exp」三个字母，说明故事才刚开始。 从官方公告来看，V4-Flash-Vision-Exp 有几个关键参数值得注意。 DeepSeek 官方给出的数据｜图片来源：DeepSeek 定价与 V4-Flash 一致。 一张图片最多占 384 个 token，按 token 计费，没有额外的视觉处理溢价。做个对比&mdash;&mdash;GPT 和 Claude 处理同等分辨率的图片通常消耗 800 到 1100 个 token。 同一张图，DeepSeek 的 token 开销不到竞品的一半。 这个数字背后是 DeepSeek 此前公布的「Thinking with Visual Primitives」框架在起作用，它将视觉元素压缩成空间坐标式的原语，而不是把整张图拆成密密麻麻的图像 patch。 纯文本能力没有降级。 官方强调，在 Agent、推理、世界知识等纯文本基准上，Vision-Exp 与 V4-Flash 正式版持平。这意味着它不是一个「为了看图牺牲了文本能力」的特化模型，而是在 Flash 基础上叠加了视觉理解。 多模态 Agent 能力「已接近 Opus-4.8」。 这是官方公告里最大胆的一句话。在需要视觉理解的 Agent Benchmark 上，Vision-Exp 相比纯文本的 V4-Flash 实现了大幅跃升。 同步上线的还有 Files API &mdash;&mdash;这个接口本身不收费，开发者可以先把图片上传到平台拿到 file_id，之后在请求中直接引用，同一张图多次调用不用重复传输。对于需要反复分析同一批图片的 Agent 工作流来说，这是一个很实际的优化。 02 给《牛来》做个 AI 重制版 规格说完了，上手测。 2026 年暑假最火的梗是什么？《牛来》。这部母子手搓 5 年、3D 建模粗糙到被网友称为「连 AI 都生成不出来」的动画电影，票房从 7169 元逆袭到 3000 万，成了全网最大的行为艺术。 我们决定用它来做第一个测试&mdash;&mdash; 把《牛来》那个经典的「妈妈」特写截图喂给 DeepSeek Vision，让它看懂画面后用纯代码画一个「AI 重制版」。 对比图_牛来重制.png&mdash;&mdash; 左边原片截图，右边 AI 重制版｜图片来源：极客公园 DeepSeek 的表现多少有点一言难尽。 但至少它准确识别了牛的橙色配色、皱着的眉毛、厚嘴唇和「既凶又委屈」的表情，还保留了画面底部的「妈妈」字幕。 输出的 SVG + CSS 代码渲染出来，是一头有渐变光泽、圆润线条的卡通牛&mdash;&mdash;从「恐怖谷」直接跳到了「萌系」。 整个过程只用了 35 秒，图片仅消耗 384 个 token。网友说「AI 都比原片更像电影」，现在有了实锤（不是。 我们还做了一个更有趣的测试&mdash;&mdash;给 DeepSeek 看了《牛来》两头牛面对面的截图，让它根据画面中牛的形象，直接写",
-   "source": "极客公园",
-   "date": "2026-08-25",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
-   "title": "AI 开发者每天都要刷的网站，准备 130 亿美金卖了",
-   "link": "https://www.ifanr.com/1676393?utm_source=rss&utm_medium=rss&utm_campaign=",
-   "summary": "AI 行业下一笔百亿美元级收购，可能落在许多开发者每天都会打开的网站上：Hugging Face——对，就是前不久险些被 OpenAI 的神秘新模型攻破的那个平台。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "source": "爱范儿",
-   "date": "2026-08-25",
-   "category": "industry",
-   "level": "B"
-  },
-  {
-   "title": "为什么手机内存进入英伟达机柜后，贵过HBM？",
-   "link": "https://www.leiphone.com/category/chips/ZqmXnIyBKGDpHOJl.html",
-   "summary": "导语：为CPU省电扩容的LPDDR，连英伟达都只能拿到六成需求量。&nbsp; 过去长期由HBM主导的AI服务器内存账单，正在被“手机内存”改写。 8月11日，外媒Wccftech援引美国银行（BofA）测算称，英伟达面向Vera Rubin Ultra NVL144的Kyber机柜将配置124.4TB HBM4E，成本约为250万美元；同柜216TB LPDDR5X虽然单价更低，但总成本趋近280万美元，超出前者约12%。 LPDDR5X原本主要用于手机等移动设备，例如iPhone 17 Pro搭载12GB LPDDR5X内存。如果做一个换算，Kyber单柜所使用的相当于约1.8万部手机的运行内存总量。 这并不是LPDDR第一次走进数据中心。早在Grace CPU时代，英伟达就已经开始用LPDDR5X代替传统服务器使用的DDR。 三年后，新一代Vera CPU内存不仅形式发生改变——SOCAMM2（Small Outline Compression Attached Memory Module 2，小型压接式内存模块）将原本固定式设计升级为可拆卸、可维护的服务器内存模块，单颗CPU的LPDDR5X容量也从GB级别提升至TB级别（1TB=1000GB）。 这个原本为手机等端侧设备而设计的兼顾带宽、容量和功耗的产品，正在迎来和HBM相似的境遇—— 越来越贵的同时，也越来越稀缺 。 01 为何曾经的手机内存能跑进AI服务器？ 答案在于CPU的核心数持续增加，以及智算、超算等工作负载的数据量不断攀升。这些压力传导到内存端，转化为对更大容量和更高带宽的明确需求。 然而，传统服务器主内存所采用的DDR5 RDIMM（寄存式双列直插内存模块），很难在控制功耗的同时，满足CPU对极致内存吞吐能力的追求。 图源ServeTheHome YouTube频道 于是，英伟达开始另辟蹊径，瞄准LPDDR这类低功耗手机内存。首款数据中心CPU Grace首次应用的LPDDR5X，围绕CPU布置了多个内存通道，提供远高于手机场景的总带宽。 按照官方2023年披露的数据，相比当时典型的服务器DDR5内存方案，Grace的LPDDR5X在成本相近的情况下，带宽最高可提升53%；提供同样1GB/s带宽，所需的功耗也只有前者的约八分之一。 美光与Meta最新的联合测试更直观地展示了瓶颈如何被LPDDR5X解决： 一项AI数据整理任务的吞吐量，在内存速度提升后增加了 11% ；当容量翻倍、避免中间数据频繁写入SSD后，大数据分析任务速度甚至提高到原来的 2至3倍 ；在其中一项AI任务中，LPDDR5X本身只占整机功耗的 6.8% 。 当手机内存被搬进服务器，性能与功耗之间的平衡得以被维持。但下一个问题随之而来：传统移动设备的安装方式，未必适配服务器的工作节奏。 为了缩短信号路径、降低传输损耗，Grace将LPDDR5X固定在CPU计算模块上。 这种设计往往意味着LPDDR5X一经损坏，就需要更换承载内存的整块计算板，并不符合服务器需要连续运行多年、故障部件必须能在现场快速替换的特性。 除此之外，供应端的灵活性也被削弱。在整机厂必须提前锁定内存容量和颗粒规格的情况下，已交付的服务器难以完成后续的迭代升级。一旦某种颗粒供应紧张，厂商也很难像更换RDIMM那样自如调整配置。 于是，将LPDDR5X模块化的SOCAMM应运而生。 但它没有继承DDR5 RDIMM的布局思路，而是借鉴了轻薄本内存的CAMM（压接式内存模块）设计： 传统RDIMM采用竖向插槽，虽然拆换方便，但由于内存条较高，会占用CPU周围的立体空间； 平铺加压接的方案，不仅保留了可拆换性，还大大降低模块高度，为CPU周围的散热部件和更多LPDDR5X模块留出空间。 图源Micron官网 据美光测算，同等容量下，首代SOCAMM可提供RDIMM 2.5倍以上的带宽，占用面积约为后者的三分之一；其后续SOCAMM2的功耗也约为等容量RDIMM的三分之一。 在机架总能耗的约束下，SOCAMM的低功耗优势还在被放大。 英伟达官方数据披露，一个GB200计算节点中的4个GPU模块（含计算及其配套HBM）最大功耗合计5.6kW，约占该节点6.7kW最大功耗预算的84%。 当 GPU模块已占据AI机架的大部分用电预算 ，CPU内存的扩展不得不精打细算，而SOCAMM恰好击中痛点。因此，也不难理解为何英伟达会连续押注从LPDDR到SOCAMM的CPU内存赛道。 不过 高带宽、低功耗、大容量 的性能优势只说明了这条路线的可行性，却解释不了它正在发生的另一面—— 当AI系统动辄消耗TB级别的LPDDR用量、更多厂商陆续下场押注，过去主要由手机周期主导价格和库存的逻辑，开始发生改变。 02 当只有六成需求被满足，英伟达或将减配 ",
-   "source": "雷峰网",
-   "date": "2026-08-25",
-   "category": "industry",
-   "level": "B"
-  },
-  {
-   "title": "微软 AI 智能体系统 Aion 曝光：以 Copilot 为核心、重塑桌面体验",
-   "link": "https://www.ithome.com/0/993/798.htm",
-   "summary": "IT之家 8 月 25 日消息，科技媒体 Windows Latest 昨日（8 月 24 日）发布博文，从 BetaWiki Discord 频道挖掘出更多线索，指出微软 Project Aion 主要面向企业用户，定位为没有开始菜单的 AI 系统。 IT之家曾于今年 7 月报道，微软曾于 2024 年启动开发 Project Aion 系统项目，内部名为 CopilotOS，围绕着 Copilot AI 构建，描述为用户表达、娱乐、学习和处理日常事务的主要入口。 Aion 被描述为“一款可以在运行 AOSP、Win3 甚至 Windows 11 的各种新型 AI 专用设备上运行的智能体 Copilot 操作系统”。 底层方面，该系统基于 Microsoft Edge 浏览器和 Web3 轻量化 Windows 代码库构建，是完全针对 AI 场景设计开发的系统，没有传统开始菜单和桌面图标，一切均基于 AI 交互实现。 Copilot OS 完整介绍。来源：微软 系统没有开始菜单、桌面图标和传统任务栏应用。用户点击 Copilot 按钮后，会看到以姓名开头的问候语，例如“Good afternoon, Nathan”，随后出现 3 张卡片：“Stay on Top”“Create something new”和“News of the day”。 Copilot OS 控制面板启动器。图源：微软 下方“My Stuff”区域提供 Edge、Teams、Outlook、OneDrive、Microsoft 365、Figma 和 Visual Studio Code 等应用入口。 用户在“Ask me anything”输入框中输入内容时，系统会提供自动补全建议。例如输入“techc”，系统会推荐 TechCrunch；按下回车后，页面会在普通 Edge 标签页中打开。 输入“to do”后，Microsoft To Do 会通过 Edge 的画中画模式，以浮动窗口形式出现。用户询问毛伊岛餐饮信息时，启动器会变成聊天窗口，并列出餐厅名称及 Tripadvisor 等旅行网站链接。 如果用户随后询问下周一的会议安排，系统会在旁边打开第 2 个独立聊天窗口。每段对话都会变成独立应用，拥有单独图标，并支持最小化和关闭。 任务栏会根据对话内容生成图标，例如用鸡尾酒杯代表毛伊岛餐饮对话，用日历代表会议对话。关闭聊天后，对话会保存为“My Stuff”中的卡片，用户可以从原位置重新打开。 Spaces（空间）是按目标组织任务的功能。泄露截图展示了名为“TURKEY TRIP”的空间，描述和目标卡片写着“Planning a trip to Turkey in September”。 页面还提供 Personal 主题、Creative 对话风格，以及 Edge、WhatsApp、YouTube、Word、Turkish Airlines、Expedia 和 Airbnb 等应用入口，并配有“一键起草行程”操作。 泄露演示显示，Aion 能够搜索 SharePoint 和电子邮件。用户询问“Scott Schenone 最近在做什么”时，Copilot 自动识别其为高级设计总监，并从内部文件中总结他参与的 Lanai 项目及近期工作。 在搜索框中输入斜杠，会触发微软内部称为 Context IQ 上下文智能的功能，从 Microsoft 365 调取同事和文件，并直接加入提示词。 用户要求起草邮件时，系统会在类似 Outlook 的编辑窗口中生成内容，并提供 Casual、Professional、Funny 和 Undead Pirate Captain 等语气选项。用户无需打开 Outlook 即可发送邮件。 相关阅读： 《 微软 Aion 系统曝光：基于 Edge 网页，没有开始菜单，主打 AI 交互 》",
-   "source": "IT之家",
-   "date": "2026-08-25",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
    "title": "研究团队调查发现超七成英语生物医学论文已使用 AI 辅助写作，呼吁业界建立完善监管机制",
    "link": "https://www.ithome.com/0/993/781.htm",
    "summary": "IT之家 8 月 25 日消息，据外媒 phys 报道，近期 Lena Holzwarth 带头的研究团队分析了来自 PubMed Central 平台的 119 万余篇英文生物医学论文，发现生成式 AI 正迅速融入学术论文写作。 研究人员通过分析论文中的“AI 高频用词”（例“delves”“exacerbating”和“invaluable”等）并建立数学模型估算论文中的 AI 使用比例， 其中 2025 年约 77% 的英语生物医学论文出现了 AI 辅助写作或编辑的明显特征 ，相比 2023 年的 19% 和 2024 年的 52% 大幅提升。 研究还发现，AI 辅助写作在论文不同部分的使用程度并不相同。2025 年，约 68% 的论文摘要、63% 的引言、58% 的结果部分以及 54% 的方法部分存在 AI 辅助写作迹象，而讨论部分的比例最高，达到约 78%。 从地区来看，韩国、中国等非英语母语地区的研究人员在 2025 年使用 AI 辅助写作的比例超过 80%，明显高于英国、美国等英语母语国家。研究人员认为，这与 AI 工具能够帮助非英语母语作者改善语法、措辞和论文表达有关。 不过，AI 大规模进入学术写作也带来了新的风险。大语言模型可能生成虚假事实和不存在的参考文献，而且往往会以非常肯定的语气呈现错误信息，进而影响科研成果的准确性。与此同时，一些作者没有按照现有规范披露 AI 的使用情况，也可能进一步削弱公众对科学研究的信任。 研究人员指出，与其试图彻底禁止 AI，不如建立更加完善的使用规范和监管机制，在允许 AI 辅助科研写作的同时，对事实核查、参考文献真实性以及 AI 使用披露等环节提出明确要求。研究结果表明，AI 辅助已经成为学术写作中的普遍现象，如何建立合理的使用边界可能比单纯禁止 AI 更为重要。",
@@ -26995,6 +26959,42 @@
    "title": "[新品] Pluddy - Polish B1 & ECL Exam Simulator: Polish B1 & ECL Exam Simulator & AI Coach",
    "link": "https://www.producthunt.com/products/pluddy-polish-b1-ecl-exam-simulator?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
    "summary": "Pluddy (pluddyonline.com) is an online Polish B1 State Certificate (NAWA) and ECL Polish B1 exam simulator and AI exam coach, available in English, Polish, Ukrainian, and Russian.",
+   "source": "Product Hunt",
+   "date": "2026-12-13",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "649 元：联想 L24-4r 显示器开售，23.8 英寸 1080P 165Hz IPS 面板、自带音箱",
+   "link": "https://www.ithome.com/1/041/244.htm",
+   "summary": "IT之家 12 月 13 日消息，联想近日推出 L24-4r 显示器，新品主打办公体验，采用 23.8 英寸 1080P 165Hz IPS 面板，自带扬声器， 售价 649 元 。 据介绍，这款显示器配备 23.8 英寸 IPS 硬屏，可视角度 178°，分辨率为 1920*1080，对比度 1500:1，采用窄边框设计。最高刷新率可达 165Hz，可让网页浏览、日常娱乐更流畅。 同时，该显示器通过德国莱茵 TUV 低蓝光护眼认证 + 不闪屏认证，覆盖 99% sRGB 色域，色深为 8bit（6bit+FRC），拥有 2 个 3W 内置音箱。 此外，该显示器自带快拆支架，无需工具即可安装，底座自带手机支架、理线器，配备 HDMI、VGA 接口，可连接新老电脑。 IT之家附该显示器详细参数如下： 目前该产品已在京东开售，售价 649 元。 京东 联想（Lenovo）23.8 英寸全高清显示器 L24-4r 649 元 直达链接",
+   "source": "IT之家",
+   "date": "2026-12-13",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "出货量近乎腰斩，日本相机在中国市场 10 月同比暴跌 49%",
+   "link": "https://www.ithome.com/1/041/243.htm",
+   "summary": "IT之家 12 月 13 日消息，据日本相机影像器材工业协会（CIPA）公布的 2026 年 10 月统计，全球数码相机出货 78.09 万台，同比下降 23%；其中对华出货 13.81 万台， 同比下降 49% 。 IT之家从 CIPA 统计获悉，10 月日本本土数码相机出货 10.61 万台，同比增长 0.7%；固定镜头相机出货 26.31 万台，同比下降 8.7%；可换镜头相机出货 51.78 万台，同比下降 28.7%。 10 月全球数码相机出货金额约 783.45 亿日元 （IT之家注：现汇率约合 32.51 亿元人民币） ，为上年同月的 81.6%；当月生产 68.10 万台，为上年同月的 93.5%。 1—10 月累计，全球数码相机出货 723.25 万台，为上年同期的 93.3%；对华累计出货 146.16 万台， 为上年同期的 74.3% 。",
+   "source": "IT之家",
+   "date": "2026-12-13",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "广汽丰田：铂智品牌智能驾驶辅助总里程超 1.5 亿公里",
+   "link": "https://www.ithome.com/1/041/238.htm",
+   "summary": "IT之家 12 月 13 日消息，广汽丰田宣布， 铂智品牌智能驾驶辅助总里程超 1.5 亿公里。 智能泊车辅助使用次数累计超 1122 万次 主动安全避免可能的碰撞次数累计超 2669 万次 其中，11 月全场景智能驾驶辅助里程超 1300 万公里。 据IT之家此前报道，广汽丰田在 2026 广州车展上公开了智能泊车辅助事故赔付数据， 铂智系列智能泊车辅助累计使用 1,064 万次，发生事故 485 起 ，事故发生率 0.005%。 广汽丰田汽车有限公司副总经理彭宝林表示，智能泊车辅助事故概率非常低，已逐案复盘，相关事故现已全部 100% 赔付，费用 100% 全包，最高赔付金额 60,679 元。 延伸阅读 铂智是广汽丰田旗下的纯电品牌，目前产品阵容包括铂智 3X、铂智 4X、铂智 7 等车型。 文中所指的智能驾驶辅助由智能驾驶算法公司 Momenta 提供。铂智 3X 率先搭载 Momenta 5.0 全场景智能驾驶辅助，采用一段式端到端大模型架构，可实现高速领航、城市领航及自动泊车。",
+   "source": "IT之家",
+   "date": "2026-12-13",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Minglo — Dating & Match: Free indie dating app with strict selfie verification",
+   "link": "https://www.producthunt.com/products/minglo-dating-match?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Minglo is a modern dating & match app built for real connections — discover people nearby, match, chat instantly, and talk face-to-face with audio & video calls. Whether you’re looking for friendship,",
    "source": "Product Hunt",
    "date": "2026-12-13",
    "category": "other",
