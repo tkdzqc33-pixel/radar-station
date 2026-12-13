@@ -2,67 +2,67 @@
  "tools_to_test": [
   {
    "name": "TapNow",
-   "what": "AI视频生成平台，支持HappyWan等模型，15秒视频成本约2元",
-   "why_today": "S级情报显示其成本极低，可直接拉低短剧制作成本，适合批量产短剧投TikTok测爆款",
-   "time_est": "1小时",
+   "what": "AI视频生成平台，支持Cinemap+HappyWan流程，15秒视频成本约2元",
+   "why_today": "情报显示新SOTA模型上线，TapNow可低成本批量产短剧投流测试，且建议开通会员实测",
+   "time_est": "1-2小时",
    "source": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」"
   },
   {
+   "name": "即梦短剧工作室",
+   "what": "即梦AI的短剧全流程生产工具，支持分镜与角色一致性",
+   "why_today": "情报建议立即测试其分镜与角色一致性功能，直击AI短剧降本增效",
+   "time_est": "1-2小时",
+   "source": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？"
+  },
+  {
+   "name": "Toonflow v2.0.12",
+   "what": "开源AI视频创作平台，集成剧本创作、短剧/漫剧制作全流程",
+   "why_today": "版本更新至v2.0.12，专为短剧设计，可测试新功能并对比旧版，降低制作门槛",
+   "time_est": "2-3小时",
+   "source": "[版本更新] Toonflow短剧工具 v2.0.12: Toonflow 2.0.12"
+  },
+  {
    "name": "GPT-6.3 Astra",
-   "what": "OpenAI最新模型，审美升级、额度翻三倍，支持原生音视频和长任务",
-   "why_today": "S级情报强调其审美提升和额度暴涨，可立即测试生成短剧分镜与配音，降本提速",
-   "time_est": "1.5小时",
+   "what": "OpenAI最新模型，审美与额度双升，利好短剧脚本与素材生成",
+   "why_today": "情报建议用Astra重测短剧分镜脚本与海报生成质量，额度翻三倍降本",
+   "time_est": "1小时",
    "source": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7"
   },
   {
-   "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作到成片的一站式短剧/漫剧制作工具",
-   "why_today": "S级情报推荐，2.4万星验证，可替代付费工具省订阅费，且v2.0.12版本更新，需实测新功能",
-   "time_est": "2小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
-  },
-  {
-   "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端AI视频制作脚本，打通分镜到剪映草稿",
-   "why_today": "S级情报指出37脚本直击短剧生产，可大幅压缩制作成本与周期，需克隆部署跑通全流程",
-   "time_est": "1.5小时",
-   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
-  },
-  {
-   "name": "Open-Generative-AI",
-   "what": "无审查多模型视频生成平台，支持Flux/Kling/Sora等",
-   "why_today": "S级情报建议部署测试，可低成本批量产短剧素材，自建无审查生产线",
+   "name": "video-watermark-remover",
+   "what": "开源视频去水印工具，AI无痕去水印、批量去水印",
+   "why_today": "专为短剧出海设计，去水印去硬字幕直接省成本，可二次包装成付费工具",
    "time_est": "1小时",
-   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停事件及迪士尼退出OpenAI合作",
-   "reason": "警示依赖单一AI工具的风险，需评估短剧生产链对Sora的依赖度并建立多工具备份方案"
+   "item": "Sora关停后续影响",
+   "reason": "Sora关停导致依赖它的短剧制作流程面临断裂风险，需关注替代工具（如Veo）的稳定性和生态变化"
   },
   {
-   "item": "字节架构调整对红果短剧和Seedance资源分配的影响",
-   "reason": "可能影响短剧生态和视频模型资源，需关注后续政策变化"
+   "item": "红果短剧团队重组后的内容采购与分账政策",
+   "reason": "字节告别APP工厂，红果短剧团队被重组，国内短剧供给端或生变，调整期内容缺口可切入"
   },
   {
-   "item": "AI视频模型竞争（字节Seedance2.5、阿里MAGI-2、Sand.ai HappyWan）",
-   "reason": "30-45秒长镜头生成能力直接影响短剧制作效率，需对比测试可用率"
+   "item": "中东阿语短剧付费率与CPA变化",
+   "reason": "沙特用户付费率不到1%，CPA涨到4.2美元，需持续跟踪本地化与选品策略效果"
   }
  ],
  "research_topics": [
   {
-   "topic": "TikTok Shop英国本土店VAT和广告投放成本核算",
-   "why": "其CPA上涨应对策略可迁移到短剧投流ROI模型，优化投放决策"
+   "topic": "中东短剧付费墙设计与题材偏好数据",
+   "why": "中东阿语短剧供给少，先跑通者有红利，需研究付费墙设计和本地化标准以提升付费率"
   },
   {
-   "topic": "日本手游预约期买量素材AB测试方法",
-   "why": "可复用到短剧预热投放，优化素材组合和放量节奏"
+   "topic": "GPT-6.3 Astra额度政策与接入成本",
+   "why": "额度翻三倍降本，但需查证具体政策，评估接入自家工具做SaaS插件的可行性"
   },
   {
-   "topic": "EvoMap的Agent省Token方法论",
-   "why": "可降低AI工具开发成本，优化Agent流程节省Token"
+   "topic": "MiniMax M Plan订阅的M4+Flash混合工作流成本效益",
+   "why": "比M4单独运行节省72-77%，可大幅降低短剧素材生成成本，需研究实际节省效果"
   }
  ],
- "daily_focus": "注册TapNow并测试HappyWan生成短剧片段的成本与质量，评估批量产短剧投TikTok的可行性"
+ "daily_focus": "开通TapNow会员并实测Cinemap+HappyWan流程，生成一条15秒短剧片段评估成本与质量"
 }
