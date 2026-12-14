@@ -2,67 +2,67 @@
  "tools_to_test": [
   {
    "name": "TapNow",
-   "what": "AI视频生成平台，支持Super Agent全流程出片，15秒视频成本约2元",
-   "why_today": "情报显示其低成本批量产片能力可快速测试题材跑爆款，且今天有S级机会信号",
-   "time_est": "1-2小时",
+   "what": "AI视频生成平台，支持HappyWan等模型，15秒视频成本仅1.96元",
+   "why_today": "情报显示TapNow能以极低成本生成短剧片段，直接降本，且新SOTA模型上线，今天注册测试可快速验证批量生产可行性",
+   "time_est": "1小时",
    "source": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」"
   },
   {
-   "name": "即梦短剧工作室",
-   "what": "字节旗下AI短剧全流程生产工具，支持分镜与角色一致性",
-   "why_today": "情报建议立即测试其分镜与角色一致性功能，直接服务短剧出海降本",
-   "time_est": "2-3小时",
-   "source": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？"
-  },
-  {
    "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程",
-   "why_today": "开源可替代付费工具，大幅降低制作成本，且今天有v2.0.12版本更新",
-   "time_est": "3-4小时（含部署）",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app 及 [版本更新] Toonflow短剧工具 v2.0.12"
-  },
-  {
-   "name": "GPT-6.3 Astra",
-   "what": "OpenAI最新模型，审美提升且额度暴涨三倍",
-   "why_today": "情报建议今天用Astra重测短剧脚本与分镜生成质量，额度翻倍直接降本",
-   "time_est": "1小时",
-   "source": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨"
+   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程，24k星",
+   "why_today": "开源短剧漫剧全流程工具，可替代付费管线，且v2.0.12版本更新，今天本地部署测试新功能，对比现有工作流",
+   "time_est": "2小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源视频去水印工具，支持AI无痕去水印和批量处理",
-   "why_today": "短剧出海刚需，处理搬运素材或二次创作提效，今天可快速部署测试",
+   "what": "开源AI视频去水印工具，支持批量去水印和硬字幕",
+   "why_today": "专为短剧出海设计，可集成进生产流水线省外包成本，今天部署测试批量去硬字幕效果，评估提效空间",
    "time_est": "1小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover"
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
+  },
+  {
+   "name": "your-best-AIGC-end-to-end-Director",
+   "what": "端到端竖屏短剧Agent流水线，含37个脚本",
+   "why_today": "直接对标核心业务，可改造为自有短剧量产系统，今天克隆部署跑通流水线并评估产出质量",
+   "time_est": "3小时",
+   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+  },
+  {
+   "name": "OiiOii 模型竞技场",
+   "what": "AI视频模型对比平台，类似“大众点评”",
+   "why_today": "情报显示AI视频模型太多不会选，OiiOii可快速选型省试错成本，今天上平台对比主流视频模型效果，指导短剧制作选型",
+   "time_est": "1小时",
+   "source": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停事件及Sora 2动态",
-   "reason": "Sora若关停需紧急迁移管线，同时Sora 2能力跃升可能带来新机会，需持续关注官方状态"
+   "item": "Sora关停后的替代工具迁移",
+   "reason": "Sora关停影响现有短剧管线，需紧急排查依赖并关注替代工具动态，迁移教程可做知识付费选题"
   },
   {
-   "item": "沙特阿语短剧CPA与完播率",
-   "reason": "CPA涨至4.2美元且完播率跌，需监控本地化素材效果以决定投放策略"
+   "item": "尼日利亚和越南短剧内容审核新规",
+   "reason": "审核收紧直接影响出海短剧下架风险与本地化成本，合规能力可成差异化壁垒，需持续跟踪细则"
   },
   {
-   "item": "红果短剧团队重组后的策略与分账政策",
-   "reason": "字节组织调整期可能带来新合作窗口，需跟踪后续政策变化"
+   "item": "豆包手机GUI Agent被应用生态封杀",
+   "reason": "避坑信号，避免做依赖操作第三方App的工具，需关注监管和生态变化"
   }
  ],
  "research_topics": [
   {
-   "topic": "沙特短剧付费墙设计与题材偏好",
-   "why": "沙特用户付费率不到1%，需研究本地化题材和付费模式以打开市场"
+   "topic": "尼日利亚短剧审核红线清单与台词前置自查SOP",
+   "why": "情报建议梳理审核红线，建立SOP可降低下架风险，形成合规本地化能力壁垒"
   },
   {
-   "topic": "2026全球主流AI大模型视频/图像能力与价格对比",
-   "why": "选对模型组合直接影响短剧制作成本与质量，需通读盘点找到性价比最高方案"
+   "topic": "TikTok Shop日本站投流CPA上涨案例拆解",
+   "why": "日本站投流成本翻倍，验证电商投流打法可复用到短剧投放，需研究素材衰退与出价策略"
   },
   {
-   "topic": "多平台批量发布自动化流程",
-   "why": "自动化分发放大短剧投放量，需研究automate-for-growth指南并落地"
+   "topic": "GPT-6.3 Astra短剧脚本生成效果对比",
+   "why": "新模型审美提升且额度翻三倍，可降本增效，需测试其生成短剧分镜脚本的质量"
   }
  ],
- "daily_focus": "今天用GPT-6.3 Astra重测短剧脚本与分镜生成质量，并注册TapNow测试Super Agent全流程出片，对比成本与效果。"
+ "daily_focus": "今天集中测试TapNow和Toonflow-app，验证低成本批量生成短剧片段的可行性，并部署video-watermark-remover测试去水印效果。"
 }
