@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "TapNow",
-   "what": "AI视频生成平台，支持HappyWan等模型，15秒视频成本仅1.96元",
-   "why_today": "情报显示TapNow能以极低成本生成短剧片段，直接降本，且新SOTA模型上线，今天注册测试可快速验证批量生产可行性",
+   "name": "可灵 4.5 Preview",
+   "what": "支持45秒长视频生成的AI视频模型",
+   "why_today": "S级情报显示其45秒成片能力可大幅提升短剧制作效率，且Sora关停后需尽快评估替代工具",
    "time_est": "1小时",
-   "source": "新 SOTA 模型上线，我用 TapNow 一元手搓了一个「西部世界」"
+   "source": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」"
   },
   {
    "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程，24k星",
-   "why_today": "开源短剧漫剧全流程工具，可替代付费管线，且v2.0.12版本更新，今天本地部署测试新功能，对比现有工作流",
+   "what": "开源一站式AI短剧创作平台，集成剧本创作与视频生成",
+   "why_today": "S级开源项目，可直接本地部署测试短剧全流程，降本提效，抓住开源工具红利",
    "time_est": "2小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源AI视频去水印工具，支持批量去水印和硬字幕",
-   "why_today": "专为短剧出海设计，可集成进生产流水线省外包成本，今天部署测试批量去硬字幕效果，评估提效空间",
+   "what": "开源AI视频去水印工具，支持批量处理",
+   "why_today": "S级情报，短剧出海去水印是刚需，可降低二次剪辑搬运成本，需测试批量效果与合规边界",
    "time_est": "1小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧Agent流水线，含37个脚本",
-   "why_today": "直接对标核心业务，可改造为自有短剧量产系统，今天克隆部署跑通流水线并评估产出质量",
-   "time_est": "3小时",
+   "what": "端到端AI竖屏短剧生产管线，含37个脚本",
+   "why_today": "S级情报，直接可用，可跑通全流程自动化，验证短剧生产全链路效率",
+   "time_est": "2小时",
    "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
   },
   {
-   "name": "OiiOii 模型竞技场",
-   "what": "AI视频模型对比平台，类似“大众点评”",
-   "why_today": "情报显示AI视频模型太多不会选，OiiOii可快速选型省试错成本，今天上平台对比主流视频模型效果，指导短剧制作选型",
-   "time_est": "1小时",
-   "source": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」"
+   "name": "GPT-6.3 Astra (SkyDive)",
+   "what": "多模态AI模型，具备视频理解与电脑操控能力",
+   "why_today": "S级情报指出其多模态能力极强，可探索视频分析SaaS工具和短剧审核插件，抢占早期机会",
+   "time_est": "1.5小时",
+   "source": "看了SkyDive，我发现人类对6.3 Astra的开发不足1%"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代工具迁移",
-   "reason": "Sora关停影响现有短剧管线，需紧急排查依赖并关注替代工具动态，迁移教程可做知识付费选题"
+   "item": "Sora关停后的替代工具迁移进展及迪士尼退出OpenAI的影响",
+   "reason": "Sora关停导致生产链真空，需持续跟踪Veo、可灵等替代工具的稳定性和生态变化，及时调整供应商策略"
   },
   {
-   "item": "尼日利亚和越南短剧内容审核新规",
-   "reason": "审核收紧直接影响出海短剧下架风险与本地化成本，合规能力可成差异化壁垒，需持续跟踪细则"
+   "item": "AI监管立法动态（美国联邦及国际AI监管机构提议）",
+   "reason": "监管趋严可能影响工具合规与内容政策，需提前评估风险并调整出海策略"
   },
   {
-   "item": "豆包手机GUI Agent被应用生态封杀",
-   "reason": "避坑信号，避免做依赖操作第三方App的工具，需关注监管和生态变化"
+   "item": "Gemini Live免费智能体功能更新",
+   "reason": "免费智能体能力提升可降本并催生自动化小工具机会，需关注其多任务并行和后台工作能力"
   }
  ],
  "research_topics": [
   {
-   "topic": "尼日利亚短剧审核红线清单与台词前置自查SOP",
-   "why": "情报建议梳理审核红线，建立SOP可降低下架风险，形成合规本地化能力壁垒"
+   "topic": "短剧出海素材本地化评估SOP及SKAdNetwork下先行指标",
+   "why": "ATT后素材本地化决定转化，需建立标准化流程以提升投流ROI"
   },
   {
-   "topic": "TikTok Shop日本站投流CPA上涨案例拆解",
-   "why": "日本站投流成本翻倍，验证电商投流打法可复用到短剧投放，需研究素材衰退与出价策略"
+   "topic": "中东市场订阅页本地化与拒付率关系",
+   "why": "沙特和阿联酋订阅页本地化后拒付率反升，需研究中东用户支付习惯与文化适配因素"
   },
   {
-   "topic": "GPT-6.3 Astra短剧脚本生成效果对比",
-   "why": "新模型审美提升且额度翻三倍，可降本增效，需测试其生成短剧分镜脚本的质量"
+   "topic": "AI二创版权风险与短剧出海合规边界",
+   "why": "《我爱我家》AI续集侵权下架事件警示，需排查素材版权风险，避免法律纠纷"
   }
  ],
- "daily_focus": "今天集中测试TapNow和Toonflow-app，验证低成本批量生成短剧片段的可行性，并部署video-watermark-remover测试去水印效果。"
+ "daily_focus": "立即下载并测试可灵4.5 Preview的45秒生成效果，同时盘点现有Sora依赖并制定迁移方案"
 }
