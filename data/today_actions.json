@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Seedance2.6",
-   "what": "最新发布的AI视频生成模型，支持更长时长和更高质量视频生成。",
-   "why_today": "S级情报，视频模型迭代直接影响短剧制作成本与质量，建议立即下载测试生成短剧片段，抢占爆款先机。",
+   "name": "Seedance 2.6",
+   "what": "最新视频生成模型，支持高质量短剧片段生成",
+   "why_today": "S级情报，模型迭代直接影响短剧制作成本与质量，且3.0已在路上，需抢先测试降本提效",
    "time_est": "1-2小时",
    "source": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上"
   },
   {
-   "name": "可灵4.5 Preview",
-   "what": "支持45秒长视频生成的AI视频模型，强调“真演技”和“大场面”。",
-   "why_today": "S级情报，AI视频进入成片时代，长时长可降低短剧制作成本，建议下载测试45秒生成效果。",
+   "name": "阿里 HappyWan 4K/4K HDR",
+   "what": "支持4K与4K HDR视频生成的模型，号称银幕级质感",
+   "why_today": "S级情报，4K直出可提升短剧画质与交付效率，用于高端短剧差异化竞争",
    "time_est": "1-2小时",
-   "source": "生成时长卷到 45 秒后，可灵 4.5 Preview 决定先拼「真演技」和「大场面」"
+   "source": "阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付"
   },
   {
    "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作、分镜到视频生成的全流程短剧/漫剧制作工具。",
-   "why_today": "S级情报，开源工具可替代付费方案降本，且版本更新至v2.0.12，建议本地部署测试完整流程。",
+   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程",
+   "why_today": "S级情报，开源短剧全流程工具可替代付费方案，直接降本增效，且刚更新v2.0.12",
    "time_est": "2-3小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源视频去水印工具，支持AI无痕去水印和批量去水印。",
-   "why_today": "S级情报，去水印是短剧出海搬运/二创核心刚需，建议下载测试批量去水印与硬字幕擦除效果。",
+   "what": "开源AI视频去水印工具，支持批量去水印和去硬字幕",
+   "why_today": "S级情报，专为短剧出海设计，快速处理海外素材提升制作效率",
    "time_est": "1小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧AI管线，覆盖分镜到剪映草稿全流程。",
-   "why_today": "S级情报，直接对标核心业务生产流程，建议克隆仓库跑通全流程，评估降本增效潜力。",
+   "what": "端到端AI竖屏短剧流水线，含剪映草稿生成与QC功能",
+   "why_today": "S级情报，直接对标核心业务，可大幅降低短剧制作成本，需立即研究测试",
    "time_est": "2-3小时",
    "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停的连锁影响",
-   "reason": "Sora关停导致依赖它的短剧生产管线断供，迪士尼撤资，需持续关注工具链替代方案和行业洗牌信号。"
+   "item": "Sora关停后续及替代工具迁移",
+   "reason": "S级情报，依赖Sora的短剧生产流程需紧急迁移，竞品空窗期可能带来流量机会，需持续关注官方公告和替代方案"
   },
   {
-   "item": "GPT-6.3 Astra 和 ChatGPT Skydive 的后续生态",
-   "reason": "新模型降低使用门槛，AI操控电脑可能自动化短剧投放与工具开发，需观察实际应用案例和插件生态。"
+   "item": "Seedance 3.0发布动态",
+   "reason": "情报提及3.0已在路上，模型迭代速度快，需跟踪发布时间以保持技术领先"
   },
   {
-   "item": "谷歌强制第三方智能体使用MCP服务器访问Gmail/Drive",
-   "reason": "AI工具接入谷歌服务规则收紧，可能影响现有插件开发，需跟踪合规调整和替代方案。"
+   "item": "AI内容合规与平台披露规则（如Suno含人量披露）",
+   "reason": "A级情报，平台开始要求披露AI含量，短剧出海可能面临同类规则，需提前布局合规"
   }
  ],
  "research_topics": [
   {
-   "topic": "韩国短剧平台分账回款周期与结算规则",
-   "why": "回款周期长影响现金流和渠道选择，需核对合同账期与实际到账差异，优化财务规划。"
+   "topic": "YouTube分成新规对AI生成短剧的影响",
+   "why": "Suno要求披露AI含量，YouTube可能跟进，需评估短剧AI内容合规风险与分成变化"
   },
   {
-   "topic": "AI二创商业化侵权风险与版权合规",
-   "why": "“奶龙”诉“奶蛙”案例提示AI生成内容可能涉及他人IP商业化使用，需排查风险并制定合规策略。"
+   "topic": "开源短剧流水线技术栈对比（Toonflow、flow-drama-studio、TOONOOT等）",
+   "why": "多个开源短剧工具涌现，需调研各自优劣以选择最适合的降本方案"
   },
   {
-   "topic": "AI电商工具的功能与定价（如Accio）",
-   "why": "AI电商工具需求真实存在，可参考开发电商AI素材生成小工具变现，寻找插件切入点。"
+   "topic": "AI视频模型成本效益分析（Seedance 2.6 vs HappyWan 4K vs Open-Sora）",
+   "why": "新模型密集发布，需量化对比生成成本与质量，指导生产决策"
   }
  ],
- "daily_focus": "立即下载并测试Seedance2.6生成短剧片段，评估其降本提效潜力并记录效果对比。"
+ "daily_focus": "立即测试Seedance 2.6生成短剧片段，并同步盘点Sora依赖环节准备迁移"
 }
