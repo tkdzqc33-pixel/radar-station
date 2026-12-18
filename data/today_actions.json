@@ -2,67 +2,67 @@
  "tools_to_test": [
   {
    "name": "Seedance 2.6",
-   "what": "最新视频生成模型，支持高质量短剧片段生成",
-   "why_today": "S级情报，模型迭代直接影响短剧制作成本与质量，且3.0已在路上，需抢先测试降本提效",
-   "time_est": "1-2小时",
+   "what": "最新视频生成模型，提升短剧制作效率与质量",
+   "why_today": "S级情报，模型迭代直接降本提效，且3.0已在路上，需尽快测试对比现有流程",
+   "time_est": "2小时",
    "source": "刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上"
   },
   {
-   "name": "阿里 HappyWan 4K/4K HDR",
-   "what": "支持4K与4K HDR视频生成的模型，号称银幕级质感",
-   "why_today": "S级情报，4K直出可提升短剧画质与交付效率，用于高端短剧差异化竞争",
-   "time_est": "1-2小时",
-   "source": "阿里 HappyWan 视频模型上线 4K 与 4K HDR 模式，号称实现银幕级质感成片交付"
-  },
-  {
-   "name": "Toonflow-app",
-   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程",
-   "why_today": "S级情报，开源短剧全流程工具可替代付费方案，直接降本增效，且刚更新v2.0.12",
-   "time_est": "2-3小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
+   "name": "Toonflow v2.1.0",
+   "what": "开源AI视频创作平台，集成剧本创作、分镜与视频生成",
+   "why_today": "S级情报，新版本发布，可替代付费管线省成本，抢占漫剧产能",
+   "time_est": "3小时",
+   "source": "[版本更新] Toonflow短剧工具 v2.1.0: Toonflow 2.1.0"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源AI视频去水印工具，支持批量去水印和去硬字幕",
-   "why_today": "S级情报，专为短剧出海设计，快速处理海外素材提升制作效率",
-   "time_est": "1小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印"
+   "what": "开源AI视频去水印工具，支持批量去水印和硬字幕",
+   "why_today": "S级情报，专为短剧出海设计，直接解决素材复用痛点，提升二次剪辑效率",
+   "time_est": "1.5小时",
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端AI竖屏短剧流水线，含剪映草稿生成与QC功能",
-   "why_today": "S级情报，直接对标核心业务，可大幅降低短剧制作成本，需立即研究测试",
-   "time_est": "2-3小时",
+   "what": "端到端AI竖屏短剧管线，含剪映草稿导出与质检",
+   "why_today": "S级情报，可批量生产短剧，降低单集制作成本，需跑通流程验证效果",
+   "time_est": "3小时",
    "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+  },
+  {
+   "name": "Muse Realtime Voice",
+   "what": "Meta低价实时语音模型，支持中文，每小时1.41美元",
+   "why_today": "A级情报，可降短剧多语配音成本，测试接入效果以优化配音环节",
+   "time_est": "1小时",
+   "source": "“性价比最高语音对语音模型”：Meta 发布 Muse Realtime Voice，支持中文、每小时 1.41 美元"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后续及替代工具迁移",
-   "reason": "S级情报，依赖Sora的短剧生产流程需紧急迁移，竞品空窗期可能带来流量机会，需持续关注官方公告和替代方案"
+   "item": "Sora关停后的替代方案（Runway/可灵/Pika）",
+   "reason": "Sora关停导致管线需紧急切换，需持续关注替代工具成熟度与迁移成本"
   },
   {
-   "item": "Seedance 3.0发布动态",
-   "reason": "情报提及3.0已在路上，模型迭代速度快，需跟踪发布时间以保持技术领先"
+   "item": "B站Toy互动玩法与发布规则",
+   "reason": "互动短剧小游戏插件可能成为新分发渠道，需跟踪平台规则与流量机制"
   },
   {
-   "item": "AI内容合规与平台披露规则（如Suno含人量披露）",
-   "reason": "A级情报，平台开始要求披露AI含量，短剧出海可能面临同类规则，需提前布局合规"
+   "item": "ChatGPT Skydive内测申请",
+   "reason": "AI操控电脑若开放，可自动化短剧投放与素材生产，需关注内测机会"
   }
  ],
  "research_topics": [
   {
-   "topic": "YouTube分成新规对AI生成短剧的影响",
-   "why": "Suno要求披露AI含量，YouTube可能跟进，需评估短剧AI内容合规风险与分成变化"
+   "topic": "拉美短剧素材本地化排期策略（砍语种/砍平台）",
+   "why": "S级情报指出产能瓶颈，研究其策略可优化自身素材排期，提升本地化效率"
   },
   {
-   "topic": "开源短剧流水线技术栈对比（Toonflow、flow-drama-studio、TOONOOT等）",
-   "why": "多个开源短剧工具涌现，需调研各自优劣以选择最适合的降本方案"
+   "topic": "API World Bench评测基准与视频模型选型",
+   "why": "A级情报提供物理因果评测基准，可用于对比测试现有视频模型，指导技术选型"
   },
   {
-   "topic": "AI视频模型成本效益分析（Seedance 2.6 vs HappyWan 4K vs Open-Sora）",
-   "why": "新模型密集发布，需量化对比生成成本与质量，指导生产决策"
+   "topic": "Agent自组织协作与精简提示词降本",
+   "why": "A级情报显示删减80%提示词后Agent更聪明，可借鉴用于短剧批量脚本生产降本"
   }
  ],
- "daily_focus": "立即测试Seedance 2.6生成短剧片段，并同步盘点Sora依赖环节准备迁移"
+ "daily_focus": "立即下载并测试Seedance 2.6，对比现有短剧制作流程，评估降本提效幅度并决定是否切换。"
 }
