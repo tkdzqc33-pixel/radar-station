@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Gemini Helium",
-   "what": "谷歌新推出的高性价比AI模型，性能追平Claude Opus 5.5，成本仅1/3",
-   "why_today": "情报显示其跑分追平顶级模型且成本大降，适合批量短剧脚本生成与视频提示词，可降本60%+，今天测试能快速验证成本效益",
-   "time_est": "1-2小时",
-   "source": "谷歌 Gemini Helium 跑分出炉：AI 性能追平 Claude Opus 5.5、成本只要 1/3 左右"
+   "name": "Toonflow-app v2.1.0",
+   "what": "开源短剧/漫剧全流程AI创作平台，集成剧本、分镜、视频生成",
+   "why_today": "S级开源工具且发布v2.1.0新版本，可直接替代付费SaaS降本，并测试新功能批量产漫剧抢首发流量",
+   "time_est": "2-3小时",
+   "source": "HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow；Toonflow短剧工具 v2.1.0"
   },
   {
-   "name": "Toonflow-app (v2.1.0)",
-   "what": "开源AI视频创作平台，集成剧本创作、分镜、角色一致性等短剧全流程",
-   "why_today": "今日发布v2.1.0新版本，且为开源短剧工具，可本地部署测试分镜与角色一致性，直接用于漫剧批量生产",
-   "time_est": "2-3小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
-  },
-  {
-   "name": "Open-Generative-AI",
-   "what": "无审查AI图像与视频生成平台，支持800+模型自托管",
-   "why_today": "可本地部署测试Flux/Kling/Sora等模型出图出片质量，低成本批量产短剧素材，规避内容审查风险",
-   "time_est": "2-3小时",
-   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
+   "name": "video-watermark-remover",
+   "what": "开源AI视频去水印/去硬字幕工具，支持批量处理",
+   "why_today": "S级工具，专为短剧出海素材清洗设计，可立即提效并实现多平台分发放大收益",
+   "time_est": "1小时",
+   "source": "xuliang2024/video-watermark-remover: 开源视频去水印工具"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧AI流水线，提升产能",
-   "why_today": "可直接克隆跑通流程，接入现有短剧制作，抢投放窗口，是S级机会中的产能工具",
-   "time_est": "1-2小时",
-   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+   "what": "端到端竖屏短剧Agent管线，含37个脚本的短剧生产流程",
+   "why_today": "S级现成管线，可低成本批量产短剧，直接克隆跑通验证效率",
+   "time_est": "2小时",
+   "source": "shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
   },
   {
-   "name": "GPT-Live-1.2",
-   "what": "OpenAI语音模型，支持全双工视频交互",
-   "why_today": "可测试AI互动短剧/数字人直播新形态，评估短剧互动场景，探索差异化内容",
+   "name": "StoryGen-Atelier",
+   "what": "基于Gemini+Veo的分镜视频生成流水线",
+   "why_today": "A级但可补短剧转场片段生成环节，低成本测试Veo转场效果，结合Sora关停背景评估替代方案",
+   "time_est": "1.5小时",
+   "source": "[GitHub] 0xsline/StoryGen-Atelier: AI-assisted storyboard and video ge"
+  },
+  {
+   "name": "ComfyUI v0.49.0",
+   "what": "节点式AI工作流工具，新版本新增音乐生成与无缝贴图",
+   "why_today": "版本更新直接丰富短剧素材管线，测试ACE Music节点可快速补充配乐能力",
    "time_est": "1小时",
-   "source": "OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频"
+   "source": "ComfyUI v0.49.0: v0.49.0"
   }
  ],
  "things_to_watch": [
   {
    "item": "Sora关停后的替代工具迁移进展",
-   "reason": "Sora关停影响现有短剧制作流程，需关注Veo/可灵等替代工具的稳定性和成本，但迁移需系统规划，不急于今天动手"
+   "reason": "Sora关停影响现有短剧生产链，需持续跟踪替代视频工具（如Veo、Open-Sora）的成熟度与迁移教程需求"
   },
   {
-   "item": "中东（沙特）短剧市场本地化素材接受度",
-   "reason": "中东是蓝海市场，但本地化标准不明，需持续跟踪素材测试结果和平台分成规则，再决定投放策略"
+   "item": "中东短剧市场起量窗口与合规政策",
+   "reason": "情报显示中东起量，但需关注当地内容合规与投放成本变化，暂不急于动手"
   },
   {
-   "item": "拉美买量回款周期与CPI平衡点",
-   "reason": "回款周期变长影响现金流，需持续测算净利平衡点，但需更多数据支撑决策"
+   "item": "ChatGPT语音功能升级及OpenAI硬件动向",
+   "reason": "语音交互可做短剧配音/口播工具，硬件可能成为新分发渠道，需持续观察生态变化"
   }
  ],
  "research_topics": [
   {
-   "topic": "北美短剧iOS订阅支付链路优化",
-   "why": "转化率暴跌至1.2%，支付链路问题直接卡住赚钱，优化可提升转化率2倍以上，需立即研究扣款流程缩短耗时"
+   "topic": "短剧发行渠道与筛选策略",
+   "why": "AI内容供给过剩，发行筛选能力成关键，研究可探索做短剧发行筛选服务的机会"
   },
   {
-   "topic": "海外短剧平台分发与推荐机制",
-   "why": "AI降低内容门槛后发行成为稀缺品，研究平台分发机制可做短剧发行筛选与投流服务，抓住新机会"
+   "topic": "Muse连接器模式与AI插件接入大平台方案",
+   "why": "罗宾汉智能体交易接入ChatGPT/Grok验证了插件变现路径，研究可探索垂直领域AI插件接入"
   },
   {
-   "topic": "Agent协作新范式（Harness精简提示词）",
-   "why": "Anthropic Harness显示删减80%提示词后Agent更聪明，可降低AI工具开发成本，提升自动化内容生产效率"
+   "topic": "Qwen4-Max视觉与长上下文能力在AI内容工具中的应用",
+   "why": "国产大模型升级可降低开发成本，评估其用于短剧素材生成的性价比"
   }
  ],
- "daily_focus": "立即排查北美短剧iOS订阅支付链路，优化扣款流程缩短耗时，以提升转化率。"
+ "daily_focus": "本地部署Toonflow v2.1.0并跑通一个短剧分镜到视频生成的完整流程，同时用video-watermark-remover批量清洗现有素材。"
 }
