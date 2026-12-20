@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app v2.1.0",
-   "what": "开源短剧/漫剧全流程AI创作平台，集成剧本、分镜、视频生成",
-   "why_today": "S级开源工具且发布v2.1.0新版本，可直接替代付费SaaS降本，并测试新功能批量产漫剧抢首发流量",
+   "name": "Toonflow-app",
+   "what": "开源AI视频创作平台，集成剧本创作到视频生成的全流程短剧制作工具",
+   "why_today": "今日发布v2.1.0版本更新，且为S级情报，直接降低短剧制作成本，建议本地部署测试全流程",
    "time_est": "2-3小时",
-   "source": "HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow；Toonflow短剧工具 v2.1.0"
+   "source": "[S] [GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源AI视频去水印/去硬字幕工具，支持批量处理",
-   "why_today": "S级工具，专为短剧出海素材清洗设计，可立即提效并实现多平台分发放大收益",
+   "what": "开源AI视频去水印工具，支持无痕去水印和批量处理，专为短剧出海设计",
+   "why_today": "S级情报，能提升短剧素材处理效率，建议立即下载测试并集成到短剧处理流程",
    "time_est": "1小时",
-   "source": "xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "source": "[S] [GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧Agent管线，含37个脚本的短剧生产流程",
-   "why_today": "S级现成管线，可低成本批量产短剧，直接克隆跑通验证效率",
-   "time_est": "2小时",
-   "source": "shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+   "what": "端到端AI短剧流水线，包含37个脚本，支持剪映草稿输出",
+   "why_today": "S级情报，可直接提升产能降成本，建议克隆仓库跑通脚本测试剪映草稿输出",
+   "time_est": "3-4小时",
+   "source": "[S] [GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
   },
   {
-   "name": "StoryGen-Atelier",
-   "what": "基于Gemini+Veo的分镜视频生成流水线",
-   "why_today": "A级但可补短剧转场片段生成环节，低成本测试Veo转场效果，结合Sora关停背景评估替代方案",
-   "time_est": "1.5小时",
-   "source": "[GitHub] 0xsline/StoryGen-Atelier: AI-assisted storyboard and video ge"
+   "name": "Sora 2",
+   "what": "OpenAI新一代AI视频生成模型，能力跃升，可低成本批量产短剧素材",
+   "why_today": "S级情报，Sora 2发布直接影响短剧制作成本与质量，建议观看演示视频并申请测试，评估替代现有流程",
+   "time_est": "1-2小时（含申请）",
+   "source": "[S] [HN] Sora 2"
   },
   {
-   "name": "ComfyUI v0.49.0",
-   "what": "节点式AI工作流工具，新版本新增音乐生成与无缝贴图",
-   "why_today": "版本更新直接丰富短剧素材管线，测试ACE Music节点可快速补充配乐能力",
+   "name": "Gemini新模型",
+   "what": "Google最新AI模型，性价比提升，可用于短剧脚本和画面生成",
+   "why_today": "A级情报，新模型可降低制作和工具开发成本，建议测试在短剧脚本和画面生成上的表现",
    "time_est": "1小时",
-   "source": "ComfyUI v0.49.0: v0.49.0"
+   "source": "[A] Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代工具迁移进展",
-   "reason": "Sora关停影响现有短剧生产链，需持续跟踪替代视频工具（如Veo、Open-Sora）的成熟度与迁移教程需求"
+   "item": "Sora关停及Disney退出OpenAI合作的影响",
+   "reason": "Sora关停导致依赖它的短剧生产管线需紧急迁移，需持续关注替代方案和竞品空窗机会"
   },
   {
-   "item": "中东短剧市场起量窗口与合规政策",
-   "reason": "情报显示中东起量，但需关注当地内容合规与投放成本变化，暂不急于动手"
+   "item": "中东短剧市场合规门槛与投放渠道",
+   "reason": "中东市场起量期，先入者有机会，但需关注斋月投放成本波动和TikTok佣金政策变化"
   },
   {
-   "item": "ChatGPT语音功能升级及OpenAI硬件动向",
-   "reason": "语音交互可做短剧配音/口播工具，硬件可能成为新分发渠道，需持续观察生态变化"
+   "item": "ChatGPT语音功能升级及OpenAI硬件生态",
+   "reason": "语音交互升级可能催生新工具形态，硬件生态值得关注，可能用于短剧配音或课程"
   }
  ],
  "research_topics": [
   {
-   "topic": "短剧发行渠道与筛选策略",
-   "why": "AI内容供给过剩，发行筛选能力成关键，研究可探索做短剧发行筛选服务的机会"
+   "topic": "Sora依赖环节盘点与替代模型评估",
+   "why": "Sora关停，需立即排查现有工作流对Sora的依赖，准备替代工具如Sora 2、Open-Sora等"
   },
   {
-   "topic": "Muse连接器模式与AI插件接入大平台方案",
-   "why": "罗宾汉智能体交易接入ChatGPT/Grok验证了插件变现路径，研究可探索垂直领域AI插件接入"
+   "topic": "中东短剧市场投放策略与合规要求",
+   "why": "中东市场起量期，但斋月CPA暴涨、TikTok佣金政策变化，需研究合规门槛和投放时段优化"
   },
   {
-   "topic": "Qwen4-Max视觉与长上下文能力在AI内容工具中的应用",
-   "why": "国产大模型升级可降低开发成本，评估其用于短剧素材生成的性价比"
+   "topic": "AI短剧发行筛选逻辑与渠道选择",
+   "why": "AI降低内容门槛后发行成稀缺，短剧出海面临分发竞争，需研究发行筛选服务和投放策略"
   }
  ],
- "daily_focus": "本地部署Toonflow v2.1.0并跑通一个短剧分镜到视频生成的完整流程，同时用video-watermark-remover批量清洗现有素材。"
+ "daily_focus": "立即盘点现有短剧工作流中对Sora的依赖环节，并测试Sora 2或Toonflow等替代方案，确保生产管线不断供。"
 }
