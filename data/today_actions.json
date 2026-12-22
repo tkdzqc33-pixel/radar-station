@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app (v2.1.0)",
-   "what": "开源短剧/漫剧全流程AI制作工具，集成剧本创作、分镜、视频生成",
-   "why_today": "S级项目且发布v2.1.0新版本，直接降低核心业务制作成本，可替代付费方案",
-   "time_est": "2-3小时",
-   "source": "HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow；Toonflow短剧工具 v2.1.0"
+   "name": "HappyWan",
+   "what": "45秒长视频生成工具，可直接用于短剧分镜生成",
+   "why_today": "S级情报实测稳定，长视频生成能直接提升短剧制作效率，降低制作成本",
+   "time_est": "1-2小时",
+   "source": "实测HappyWan：稳定，比惊艳更值钱 | 45秒长视频生成，直接提升短剧制作效率"
   },
   {
-   "name": "video-watermark-remover",
-   "what": "开源AI视频去水印工具，支持无痕批量去水印",
-   "why_today": "S级项目，短剧出海搬运/二创核心刚需，可提升素材处理产能",
-   "time_est": "1小时",
-   "source": "xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "name": "Toonflow-app",
+   "what": "开源AI视频创作平台，集成剧本创作与短剧、漫剧制作全流程",
+   "why_today": "S级开源项目，可替代付费SaaS省成本，且今日发布v2.1.0版本更新，值得测试新功能",
+   "time_est": "2-3小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端AI竖屏短剧流水线，含37个脚本，支持剪映草稿生成与QC",
-   "why_today": "S级项目，直接对标核心业务，可复用流水线提升短剧产能",
-   "time_est": "2小时",
-   "source": "shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+   "what": "端到端竖屏短剧Agent流水线，含37个脚本并支持剪映草稿输出",
+   "why_today": "S级情报，直接对标核心业务，可提升短剧产能数倍，需尽快跑通验证",
+   "time_est": "3-4小时",
+   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
   },
   {
-   "name": "Open-Generative-AI",
-   "what": "无审查自托管AI图像/视频生成平台，集成800+模型",
-   "why_today": "S级项目，可低成本批量生成短剧素材，自建无审查素材库降低投流成本",
-   "time_est": "2-3小时",
-   "source": "Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
-  },
-  {
-   "name": "DuplexCUA-Bench",
-   "what": "电脑操作Agent基准测试集，用于评估自动化工具能力边界",
-   "why_today": "A级情报，可评估基于CUA的自动化短剧发布工具可行性，探索自动化发布",
+   "name": "GPT-Ada",
+   "what": "OpenAI新发布的AI模型，据称能力非常强大",
+   "why_today": "A级但热度高，可能带来短剧脚本/画面生成新能力，第一时间测试可抢占先机",
    "time_est": "1-2小时",
-   "source": "实测 Skydive，CyboPal Lab发布DuplexCUA-Bench"
+   "source": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大"
+  },
+  {
+   "name": "Claude Opus 5.6",
+   "what": "Anthropic新模型，霸榜力压GPT-6.3 Astra",
+   "why_today": "A级但模型竞争加速，需对比测试与GPT-Ada在短剧制作上的表现，选最优",
+   "time_est": "1-2小时",
+   "source": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代视频生成工具链（如Open-Sora、Runway、Pika等）",
-   "reason": "Sora关停导致依赖它的短剧生产管线需紧急迁移，工具真空期可能出现机会，需持续关注替代方案成熟度"
+   "item": "Sora关停后的替代工具格局",
+   "reason": "Sora关停影响短剧制作管线，需盘点依赖环节并跟踪替代工具成熟度"
   },
   {
-   "item": "AI占星/情感陪伴类小工具在印度等市场的变现模式（如Astro99）",
-   "reason": "印度AI占星应用下载量爆发，验证了情感陪伴类小工具的变现潜力，可跟踪其功能与定价以评估复制可行性"
+   "item": "GPT-Ada开源进展与算力成本影响",
+   "reason": "若GPT-Ada绕过英伟达壁垒并开源，可能大幅降低AI工具开发成本"
   },
   {
-   "item": "实时语音AI成本下降趋势及GPT-Live-1.2定价",
-   "reason": "SaaStr创始人称不再投需要人类登录的软件，实时语音AI成本骤降，可能影响短剧配音/客服工具方向"
+   "item": "Claude安全限制扩大",
+   "reason": "限制增多可能影响现有AI工具开发边界，需评估依赖度并准备替代方案"
   }
  ],
  "research_topics": [
   {
-   "topic": "TikTok Shop各站点（印尼、巴西、韩国等）佣金与分账规则",
-   "why": "平台综合扣点近18%，短剧分账也需关注扣点，优化分佣结构提升毛利"
+   "topic": "TikTok Shop小团队直播运营SOP（日本/沙特案例）",
+   "why": "小团队直播痛点是知识付费素材，可提炼SOP用于课程或服务"
   },
   {
-   "topic": "日本市场二次元立绘与真人实拍素材的CPI/CTR差异",
-   "why": "日本二次元立绘CTR高但转化低，可复用至漫剧投放，需测试混合素材策略"
+   "topic": "小红书高客单陪驾模式获客与转化路径",
+   "why": "可借鉴到知识付费，探索高客单服务模式复制"
   },
   {
-   "topic": "短剧出海买量CPA上涨趋势与素材迭代方案",
-   "why": "泰国手游CPA从35泰铢涨到68泰铢，买量成本上涨，短剧投流需提前应对"
+   "topic": "平价模型替代方案清单（应对前沿模型贵族化）",
+   "why": "教普通人用平价模型做内容，是知识付费精准痛点，需梳理可用替代方案"
   }
  ],
- "daily_focus": "立即下载部署Toonflow v2.1.0，跑通剧本→分镜→视频全流程，评估其替代付费方案的降本效果。"
+ "daily_focus": "立即用HappyWan测试短剧分镜生成，并同步本地部署Toonflow v2.1.0验证开源替代付费SaaS的降本效果。"
 }
