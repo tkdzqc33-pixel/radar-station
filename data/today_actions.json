@@ -2,67 +2,67 @@
  "tools_to_test": [
   {
    "name": "Toonflow-app",
-   "what": "开源AI短剧/漫剧全流程创作平台，集成剧本、分镜、视频生成",
-   "why_today": "S级情报，且v2.1.0新版本发布，直接降低短剧制作成本与门槛，可本地部署测试分镜与视频生成质量",
+   "what": "开源AI视频创作平台，集成剧本创作到视频生成全流程",
+   "why_today": "2.5万星开源项目，可直接替代付费管线降本，且今日情报明确建议本地部署测试全流程",
    "time_est": "2-3小时",
-   "source": "HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源AI视频去水印工具，支持无痕去水印、批量去硬字幕",
-   "why_today": "S级情报，专为短剧出海设计，批量去水印去字幕可直接用于素材二次剪辑，省大量人工",
+   "what": "开源AI视频去水印工具，支持无痕去水印和批量去字幕",
+   "why_today": "专为短剧出海设计，解决素材本地化痛点，今日情报建议立即下载测试批量去字幕效果",
    "time_est": "1小时",
-   "source": "xuliang2024/video-watermark-remover: 开源视频去水印工具"
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端AI竖屏短剧流水线，含37个脚本，支持剪映草稿导出",
-   "why_today": "S级情报，直接服务核心业务，可批量产短剧投海外，需克隆仓库跑通流程",
-   "time_est": "3-4小时",
-   "source": "shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+   "what": "端到端竖屏短剧流水线，含37个脚本并支持剪映对接",
+   "why_today": "直接对标核心业务，可评估产能翻倍降本潜力，今日情报建议克隆仓库跑通脚本",
+   "time_est": "2-3小时",
+   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
   },
   {
-   "name": "Seedance 2.0",
-   "what": "火山引擎视频生成模型，已成短剧制作主力",
-   "why_today": "情报显示Seedance已成短剧制作主力，AI混制可省大量实景成本，需测试生成短剧场景评估替代实拍成本",
-   "time_est": "2小时",
-   "source": "火山引擎 FORCE 观察：从好莱坞片场到中国农场，AI 落地的几笔经济账"
+   "name": "clipturbo",
+   "what": "AI驱动的视频生成工具，一键生成高质量营销视频",
+   "why_today": "可用于短剧投流素材批量生产，降低获客成本，今日情报建议下载测试并评估接入投流流程",
+   "time_est": "1-2小时",
+   "source": "[GitHub] clipturbo/clipturbo: 小视频宝：AI 驱动的视频生成工具，一键生成高质量营销视频"
   },
   {
-   "name": "StoryGen-Atelier",
-   "what": "Gemini+Veo分镜生成流水线，AI辅助故事板和视频生成",
-   "why_today": "A级情报，可补充短剧制作方案，低成本生成短剧转场片段，测试Veo转场生成效果",
-   "time_est": "1.5小时",
-   "source": "0xsline/StoryGen-Atelier: AI-assisted storyboard and video ge"
+   "name": "腾讯混元Hy4.1 flash",
+   "what": "腾讯新发布的轻量级大模型，可能降低AI内容制作成本",
+   "why_today": "新模型发布，今日情报建议测试其在短剧脚本生成的效果，对比GLM-5.4",
+   "time_est": "1小时",
+   "source": "[A] 派早报：腾讯混元发布 Hy4.1 flash 模型等"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代工具迁移（Runway/Kling等）",
-   "reason": "Sora关停影响短剧制作管线，需盘点现有依赖并跟踪替代工具成熟度，迁移教程可做知识付费选题"
+   "item": "Sora关停后续影响及替代工具（Veo等）的成熟度",
+   "reason": "Sora关停导致依赖它的短剧生产链断供，需持续关注替代工具的质量和成本变化"
   },
   {
-   "item": "GPT-Ada发布后顶级AI低价时代结束的趋势",
-   "reason": "工具成本将上升，需持续关注定价变化，及时锁定低价年付方案"
+   "item": "美国短剧投流CPA上涨趋势及CCPA合规对归因的影响",
+   "reason": "CPA从12美元涨到31美元，且CCPA合规改造后CPA再涨35%，需跟踪是否持续恶化以调整投放策略"
   },
   {
-   "item": "欧洲GDPR跨境传输限制下买量CPA上涨40%",
-   "reason": "影响海外投放ROI，需跟踪合规方案和成本变化，预留合规预算"
+   "item": "韩国短剧本地化标准及网红投放性价比变化",
+   "reason": "韩语素材付费率跌四成，网红报价涨至800万韩元但CPA翻倍，需关注本地化优化和渠道替代方案"
   }
  ],
  "research_topics": [
   {
-   "topic": "腾讯云TokenHub联网搜索降价至4元/千次后的接入成本与效果",
-   "why": "搜索成本降低，可评估为AI工具添加搜索增强功能的ROI，开发低成本搜索增强型小工具"
+   "topic": "韩国短剧本地化标准（配音、字幕、文化适配）",
+   "why": "韩语素材付费率暴跌四成，研究本地化标准可避免重拍浪费，提升韩站转化"
   },
   {
-   "topic": "端侧AI（MiniCPM-o 5.5）部署可行性与变现路径",
-   "why": "面壁智能Tech Day显示端侧AI开始算商业账，端侧模型降本，小工具可本地化运行低成本变现"
+   "topic": "短剧游戏化出海（红果游戏玩法与融合形态）",
+   "why": "短剧+游戏融合可能成为出海新题材，需研究玩法以评估新赛道机会"
   },
   {
-   "topic": "词元经济与国产算力降价趋势对短剧生成成本的影响",
-   "why": "词元成本与算力格局影响AI短剧制作成本与工具选型，需评估短剧生成模型切换时机"
+   "topic": "CCPA授权弹窗对广告归因精度的影响及应对方案",
+   "why": "隐私合规导致CPA上涨35%，研究归因影响可优化投放ROI和合规成本"
   }
  ],
- "daily_focus": "本地部署Toonflow-app并跑通一个短剧分镜到视频生成的完整流程，评估其替代付费SaaS的可行性与质量。"
+ "daily_focus": "本地部署Toonflow并跑通剧本到视频全流程，评估其替代付费管线的降本效果。"
 }
