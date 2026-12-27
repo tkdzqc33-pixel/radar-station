@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app",
-   "what": "开源 AI 视频创作平台，集成剧本创作、分镜与视频生成的全流程短剧制作工具。",
-   "why_today": "情报显示其为开源短剧全流程工具，可降本并提升产能，且今日有 S 级信号建议本地部署测试分镜与视频生成。",
-   "time_est": "2-3 小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作"
+   "name": "Google Antigravity",
+   "what": "谷歌云端部署平台，可免费发布10个线上应用",
+   "why_today": "S级情报，零成本验证SaaS想法，可直接部署短剧工具MVP测试变现",
+   "time_est": "1-2小时",
+   "source": "谷歌 Antigravity 开放云端部署，所有用户可直接发布应用"
   },
   {
-   "name": "Open-Generative-AI",
-   "what": "无审查自托管的 AI 图像与视频生成平台，支持 Flux/Kling/Sora 等模型。",
-   "why_today": "S 级情报指出其可低成本批量生成短剧分镜素材，且建议本地部署测试出片质量，直接应对 Sora 关停后的素材生产需求。",
-   "time_est": "2-3 小时",
-   "source": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video G"
+   "name": "Toonflow-app",
+   "what": "开源AI短剧/漫剧全流程创作平台，集成剧本到视频",
+   "why_today": "S级情报，2.5万星，可直接降本增效，且今日有v2.1.0更新，需测试新功能",
+   "time_est": "2-3小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
   },
   {
    "name": "video-watermark-remover",
-   "what": "开源 AI 视频去水印工具，支持无痕去水印和批量处理。",
-   "why_today": "S 级情报强调其直接解决短剧出海去水印去字幕刚需，可省成本并二次封装成付费工具，建议下载部署测试批量效果。",
-   "time_est": "1-2 小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印"
+   "what": "开源AI视频去水印工具，支持批量处理",
+   "why_today": "S级情报，直接面向短剧出海去水印需求，能省成本，需立即下载测试批量功能",
+   "time_est": "1小时",
+   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧 AI 管线，覆盖从创意到成片的全流程。",
-   "why_today": "S 级情报指出其可直接提升产能，建议克隆仓库跑通全流程并接入现有制作，以抢爆款窗口。",
-   "time_est": "3-4 小时",
+   "what": "端到端短剧AI流水线，含37个脚本，支持剪映草稿导出",
+   "why_today": "S级情报，可批量产短剧降本，需克隆仓库跑通脚本测试导出效率",
+   "time_est": "3-4小时",
    "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
   },
   {
-   "name": "可灵 4.0",
-   "what": "快手推出的 AI 视频生成模型，4.0 版本在动作表现上有提升。",
-   "why_today": "A 级情报显示其动作表现提升但稳定性不足，建议测试生成短剧片段以评估稳定性，可能提升动作场景制作效率。",
-   "time_est": "1-2 小时",
+   "name": "可灵4.0",
+   "what": "AI视频生成工具，升级动作与时长，支持30秒生成",
+   "why_today": "A级情报，直接影响短剧制作效率，需测试30秒生成与动作表现以提升动作戏质量",
+   "time_est": "1-2小时",
    "source": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后的连锁反应及替代模型迁移",
-   "reason": "Sora 关停直接影响依赖它的短剧生产流程，需持续关注替代模型（如可灵、Open-Sora）的稳定性和生态变化，以及迪士尼退出 OpenAI deal 的后续影响。"
+   "item": "Sora关停后的替代工具迁移进展",
+   "reason": "Sora关停导致依赖它的短剧制作流程需紧急迁移，竞品工具替代窗口期，需持续关注替代方案成熟度"
   },
   {
-   "item": "海外短剧平台（ReelShort、TikTok 等）的 AI 内容分成规则调整",
-   "reason": "Meta 版权诉讼案解封显示 AI 平台截流内容方流量，预示海外平台可能收紧 AI 内容分账政策，需跟踪以提前布局私域流量。"
+   "item": "GPT-5.6退役时间表及影响",
+   "reason": "两款GPT-5.6即将退役，需跟踪现有AI工具是否依赖该模型并准备迁移"
   },
   {
-   "item": "日本短剧市场 CPA 暴涨后的付费模型与投放策略变化",
-   "reason": "日本短剧 CPA 涨到 1.8 万日元，直接影响投放预算和付费模型，需关注 40 岁以上女性向剧集等突破口是否有效。"
+   "item": "红果游戏互动短剧模式",
+   "reason": "短剧+游戏融合是新题材方向，可借鉴但需观察其用户留存与变现模式"
   }
  ],
  "research_topics": [
   {
-   "topic": "海外短剧 App 分成规则与 AI 剧投放策略",
-   "why": "S 级情报建议研究海外短剧 App 分成规则，评估 AI 剧投放策略，以抓住海外市场翻倍至 100 亿美元的机会。"
+   "topic": "日本手游素材本地化成本优化策略",
+   "why": "日本素材本地化成本涨40%，短剧出海日本可借鉴优先级优化，提升转化"
   },
   {
-   "topic": "日本短剧市场付费习惯与本地化素材优化",
-   "why": "日本 CPA 暴涨且本地化素材成本涨 40%，需研究日文配音 vs 字幕对 CPI 的影响，以及 40 岁以上女性向剧集的付费潜力。"
+   "topic": "北美冷启动素材本地化反效果原因",
+   "why": "北美本地化后转化反而下降，短剧出海北美需警惕并调整素材策略"
   },
   {
-   "topic": "AI 短剧现实细节题材的爆款打法",
-   "why": "A 级情报显示抖音 AI 短剧占 7 席且现实细节题材是流量密码，需拆解《莞城人生》等剧的题材与细节打法，复制到出海。"
+   "topic": "腾讯AI影视分层工程资产协议",
+   "why": "AI影视转向分层工程资产，短剧可借鉴结构化生产提升复用率降本"
   }
  ],
- "daily_focus": "立即盘点现有短剧生产流程中对 Sora 的依赖环节，并测试 Toonflow-app 或 Open-Generative-AI 作为替代方案，确保生产不中断。"
+ "daily_focus": "立即盘点现有短剧制作流程中对Sora的依赖环节，并测试至少一个替代视频生成工具（如可灵4.0或Open-Sora）完成迁移验证。"
 }
