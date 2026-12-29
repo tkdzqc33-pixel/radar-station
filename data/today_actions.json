@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app v2.1.0",
-   "what": "开源AI短剧/漫剧全流程创作平台，集成剧本到视频生成",
-   "why_today": "S级情报且今日发布v2.1.0新版本，开源替代付费工具可直接降本，并可作为教程引流素材",
-   "time_est": "2小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow + [版本更新] Toonflow短剧工具 v2.1.0"
+   "name": "Toonflow v2.1.0",
+   "what": "开源AI短剧/漫剧全流程创作平台，集成剧本、分镜、视频生成",
+   "why_today": "S级情报显示其刚发布v2.1.0，直接提升制作效率，且开源可本地部署降本，是今天最值得实测的短剧生产工具",
+   "time_est": "2-3小时",
+   "source": "[S] [GitHub] HBAI-Ltd/Toonflow-app 及 [S] [版本更新] Toonflow短剧工具 v2.1.0"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端AI竖屏短剧流水线，含37个脚本可接入剪映草稿",
-   "why_today": "S级情报，直接提升短剧产能，可跑通后作为课程核心案例，机会信号强",
-   "time_est": "3小时",
-   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+   "what": "端到端AI竖屏短剧流水线，支持分镜与剪映草稿生成",
+   "why_today": "S级情报，直接对标核心业务，可自动化短剧生产并降本，需克隆部署测试其分镜与剪映草稿生成能力",
+   "time_est": "2小时",
+   "source": "[S] [GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
   },
   {
-   "name": "video-watermark-remover",
-   "what": "开源AI视频去水印工具，支持批量无痕去水印",
-   "why_today": "S级情报，短剧出海素材去水印/去硬字幕是刚需，自用降本或封装付费小工具均可",
+   "name": "PineDrama",
+   "what": "字节旗下海外短剧平台，处于早期红利期",
+   "why_today": "S级情报指出字节集中资源攻海外短剧，PineDrama成重点，平台格局将变，需立即研究入驻规则和分账政策，评估投放优先级",
+   "time_est": "1-2小时",
+   "source": "[S] 字节番茄系版图再扩大，海内外短剧业务完成整合"
+  },
+  {
+   "name": "Claude Opus 5.6",
+   "what": "Anthropic最新模型，具备视频生成能力",
+   "why_today": "A级情报实测其视频生成能力，可能降低短剧制作成本，需测试效果并对比现有工具",
+   "time_est": "1小时",
+   "source": "[A] 一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频"
+  },
+  {
+   "name": "StoryGen-Atelier",
+   "what": "AI辅助分镜与视频生成流水线（Gemini+Veo）",
+   "why_today": "A级情报，可复用其分镜到成片拼接流程，自动化分镜生成短剧，值得测试",
    "time_est": "1.5小时",
-   "source": "[GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具"
-  },
-  {
-   "name": "Open-Sora",
-   "what": "开源视频生成模型，旨在 democratizing 高效视频创作",
-   "why_today": "S级情报，Sora关停后急需替代方案，开源模型可降低短剧制作成本并分散工具依赖",
-   "time_est": "2.5小时",
-   "source": "[GitHub] hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video + [HN] Goodbye to Sora"
-  },
-  {
-   "name": "腾讯混元Hy4.1 flash / GLM-5.4",
-   "what": "低成本AI模型，可用于漫剧生成与剧本分镜",
-   "why_today": "A级情报但直接关联成本优化，测试其漫剧生成效果可评估替代高价模型的可行性",
-   "time_est": "1.5小时",
-   "source": "[A] 派早报：腾讯混元发布 Hy4.1 flash 模型等"
+   "source": "[A] [GitHub] 0xsline/StoryGen-Atelier"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代工具生态（Runway/Kling等）稳定性与定价",
-   "reason": "Sora关停+迪士尼撤资是赛道洗牌信号，需评估合作平台稳定性并分散工具依赖，避免生产管线中断"
+   "item": "Sora关停及依赖迁移",
+   "reason": "S级情报显示Sora关停，依赖它的短剧管线会断，需立即排查并迁移到备选工具，持续关注替代方案"
   },
   {
-   "item": "韩国短剧平台付费新规及会员包月模式对ARPU的影响",
-   "reason": "S级情报直接影响短剧变现模型，需持续跟踪规则细节以重算韩文定价"
+   "item": "迪士尼与OpenAI合作及IP授权条款",
+   "reason": "大厂合作预示AI视频版权规则将变，提前布局合规IP短剧需跟踪合作细节与IP使用条款"
   },
   {
-   "item": "中东市场（沙特 vs 阿联酋）素材本地化差异与留存数据",
-   "reason": "同一短剧留存差40%，素材本地化直接影响投放ROI，需持续观察分市场测试结果"
+   "item": "Meta广告归因窗口调整",
+   "reason": "归因口径变化会影响短剧投流效果评估，需持续关注并统一用站内成交数据考核"
   }
  ],
  "research_topics": [
   {
-   "topic": "韩国短剧平台新规下的本地化定价与会员模式重算",
-   "why": "S级情报，付费规则变动直接影响变现模型，需研究新规细节并重算韩文定价策略"
+   "topic": "PineDrama入驻规则与分账政策",
+   "why": "S级机会，早期红利期，需明确入驻门槛、流量扶持和分账比例，以评估投放优先级"
   },
   {
-   "topic": "Sora关停后的短剧生产管线迁移方案与替代工具对比",
-   "why": "S级情报，依赖Sora的环节需紧急迁移，研究Runway/Kling/Open-Sora等替代方案的迁移成本与效果"
+   "topic": "斋月期间中东短剧投放节奏与成本变化",
+   "why": "A级情报显示斋月CPA翻倍，需研究提前压量时机和晚间投放策略，避免成本暴涨"
   },
   {
-   "topic": "短剧+互动游戏（红果游戏模式）的剧情钩子与付费点设计",
-   "why": "A级情报验证短剧化游戏模式，可迁移到海外短剧题材，需拆解其互动叙事结构与付费机制"
+   "topic": "AI视频生成Token成本核算与优化",
+   "why": "A级情报指出Token成本影响短剧制作，需核算自身AI工具和短剧的Token消耗，寻找降本空间"
   }
  ],
- "daily_focus": "本地部署Toonflow v2.1.0并跑通一个短剧从剧本到视频的全流程，记录耗时与成本，评估其替代现有付费工具的可行性。"
+ "daily_focus": "立即本地部署Toonflow v2.1.0并跑通一个短剧分镜到视频的完整流程，同时研究PineDrama入驻规则。"
 }
