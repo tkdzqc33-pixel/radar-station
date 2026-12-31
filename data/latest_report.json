@@ -1,80 +1,12 @@
 {
- "date": "2026-12-30 04:20",
- "report_text": "📡 情报雷达 · 每日简报 2026-12-30\n今日情报 73 条 | 🚨S级 4 | 🔶A级 24\n==============================\n\n🚨 【S级 · 立刻行动】\n\n▎🎬 短剧出海 | Seedance2.6 测评｜完整版比Flash贵160%，但我们实测发现文戏根本不用花这笔钱\n   💡 文戏短剧用Flash可省60%成本，直接降本\n   👉 用Flash实测15秒家庭剧对比完整版效果\n   💰 机会: 文戏短剧成本降60%提升利润率\n   ⚠️ 风险: Flash切镜头问题需验证\n   📎 36氪\n   🔗 https://36kr.com/p/4133103957550852?f=rss\n\n▎🎬 短剧出海 | [GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent \n   💡 开源短剧漫剧全流程工具，直接降本提效\n   👉 本地部署Toonflow，测试剧本到视频全流程\n   💰 机会: 用开源工具替代付费方案，降制作成本\n   ⚠️ 风险: 开源工具稳定性与商用授权需核实\n   📎 GitHub开源\n   🔗 https://github.com/HBAI-Ltd/Toonflow-app\n\n▎🎬 短剧出海 | [GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 P\n   💡 端到端AI竖屏短剧流水线，直接提升短剧产能\n   👉 克隆仓库跑通37脚本流水线并测试出片\n   💰 机会: 用该流水线批量产短剧投海外\n   ⚠️ 风险: 需验证生成质量与平台合规\n   📎 GitHub开源\n   🔗 https://github.com/shiz81463/your-best-AIGC-end-to-end-Director\n\n▎🎬 短剧出海 | [HN] Goodbye to Sora\n   💡 Sora关停，依赖它的短剧制作流程需紧急迁移\n   👉 立即盘点Sora依赖环节，切换Runway/Kling等替代工具\n   💰 机会: 替代工具迁移教程可做知识付费选题\n   ⚠️ 风险: 制作管线断裂，在制项目延期\n   📎 Hacker News\n   🔗 https://twitter.com/soraofficialapp/status/2036532795984715896\n\n🔶 【A级 · 今天处理】\n\n▎🎬 短剧出海 | 阿里发布新一代语音模型Qwen-Audio-4\n   💡 实时语音+TTS+ASR三合一，可降短剧配音成本\n   👉 测试Qwen-Audio-4 TTS做短剧多语配音\n   💰 机会: 低成本批量生成多语种短剧配音\n   📎 36氪 - 快讯\n   🔗 https://www.36kr.com/newsflashes/4134180590593543\n\n▎🛠️ AI工具 | 玩家不按剧本走，AI游戏怎么接招？\n   💡 WorldOS年化千万美元，AI互动叙事变现模式可借鉴\n   👉 研究WorldOS分成规则与AI推演玩法\n   💰 机会: AI互动短剧/漫剧可套用其模式\n   📎 36氪\n   🔗 https://36kr.com/p/4133022027245058?f=rss\n\n▎🛠️ AI工具 | 建议连夜卸载 Claude，这才叫 AI 安全\n   💡 Claude内置设备检测引发隐私争议，影响AI工具选型与客户信任\n   👉 核查自己AI工具链是否依赖Claude，评估替代方案\n   💰 机会: 可做AI隐私安全科普内容引流知识付费\n   ⚠️ 风险: 客户可能因隐私顾虑抵触含Claude的工具\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🎬 短剧出海 | 一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频\n   💡 Opus 5.6视频生成能力实测，关系短剧AI制作工具迭代\n   👉 测试Opus 5.6视频生成质量，对比现有制作流程\n   💰 机会: 新模型可降本提效，做差异化AI味短剧\n   ⚠️ 风险: AI味过重可能降低海外观众完播率\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🎬 短剧出海 | 当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」\n   💡 AI视频模型按需调度平台出现，可能降低短剧制作成本\n   👉 研究筷子科技模式，评估接入其模型调度服务\n   💰 机会: 多模型按需调用可降本增效\n   ⚠️ 风险: 平台依赖风险，需保留自建能力\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🎬 短剧出海 | 日本 App Store 买量起量后，ASO 与投放排期怎么排才不打架？\n   💡 日本市场买量与ASO排期冲突案例，可借鉴到短剧App投放\n   👉 研究其ASO与投放排期方案，优化自己投放节奏\n   💰 机会: 可整理成投放方法论用于知识付费课程\n   ⚠️ 风险: ASO迭代滞后会拖累自然量占比\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639763\n\n▎🎬 短剧出海 | 印度买量CPI从0.12美元涨到0.31美元，是继续追还是换渠道？\n   💡 印度买量CPI暴涨留存下滑，警示短剧投放成本风险\n   👉 复盘自己投放渠道CPI与留存，设止损阈值\n   ⚠️ 风险: 盲目追量导致ROI恶化，留存下滑是危险信号\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639762\n\n▎🎬 短剧出海 | 英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？\n   💡 TikTok佣金上涨与本地化素材转化下降，直接影响投放\n   👉 研究英国站佣金新规，测试本地化脚本与投流节奏\n   💰 机会: 本地化素材差异化可提升GPM\n   ⚠️ 风险: 佣金上涨压缩利润，素材本地化失败\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639757\n\n▎🛠️ AI工具 | 实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发\n   💡 Kimi开放权重与专业套件，可做垂直AI工具参考\n   👉 测试Kimi套件，评估垂直领域AI工具机会\n   💰 机会: 垂直行业AI套件可复制到内容创作\n   📎 IT之家\n   🔗 https://www.ithome.com/1/049/575.htm\n\n▎🛠️ AI工具 | 25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码\n   💡 AI编程瓦解软件护城河，独立开发者需转向品味与受众\n   👉 用AI代理加速小工具开发，聚焦细分需求\n   💰 机会: AI降低开发门槛，可快速做插件变现\n   ⚠️ 风险: 功能型软件易被复制，护城河消失\n   📎 IT之家\n   🔗 https://www.ithome.com/1/049/498.htm\n\n▎🛠️ AI工具 | 微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案\n   💡 多智能体自组织可降本43%，提升AI内容生产效率\n   👉 研究SMAT框架，评估接入短剧制作工作流\n   💰 机会: 用多智能体团队批量生产短剧剧本/分镜\n   ⚠️ 风险: 技术尚在论文阶段，落地有门槛\n   📎 IT之家\n   🔗 https://www.ithome.com/1/049/480.htm\n\n▎🎬 短剧出海 | [GitHub] 0xsline/StoryGen-Atelier: AI-assisted storyboard and video generation tool. Uses Gemini for generating sto\n   💡 开源分镜+Veo转场+ffmpeg成片，可降短剧制作成本\n   👉 克隆仓库跑通流程，评估接入现有短剧管线\n   💰 机会: 低成本批量产短剧素材\n   ⚠️ 风险: 依赖Gemini/Veo额度，成本需核算\n   📎 GitHub开源\n   🔗 https://github.com/0xsline/StoryGen-Atelier\n\n▎🎬 短剧出海 | [GitHub] Cauchy-heji/flow-drama-studio: End-to-end AI 2D animated short-drama production pipeline for Google Flow, Whisp\n   💡 端到端2D动画短剧管线，含配音与Remotion合成\n   👉 研究其Whisper+CosyVoice配音与Remotion合成方案\n   💰 机会: 复用管线做漫剧批量生产\n   ⚠️ 风险: 依赖Google Flow，稳定性待验证\n   📎 GitHub开源\n   🔗 https://github.com/Cauchy-heji/flow-drama-studio\n\n▎🎬 短剧出海 | [GitHub] winsentrobot008/TOONOOT: TOONOOT开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本\n   💡 小说转动画短剧全流程开源，直接对标核心业务\n   👉 下载部署测试小说转短剧效果\n   💰 机会: 低成本批量产漫剧投海外\n   ⚠️ 风险: 星少，需验证生成质量\n   📎 GitHub开源\n   🔗 https://github.com/winsentrobot008/TOONOOT\n\n▎🎬 短剧出海 | [GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video Generator — Free AI image & video generation studio \n   💡 聚合1000+模型无过滤生成，素材生产利器\n   👉 自托管测试Flux/Kling/Sora出图出片质量\n   💰 机会: 低成本产海外短剧素材\n   ⚠️ 风险: 无过滤内容需合规审查，避免平台封号\n   📎 GitHub开源\n   🔗 https://github.com/Anil-matcha/Open-Generative-AI\n\n▎🛠️ AI工具 | [GitHub] pydantic/pydantic-ai: How Python does AI. Agents, realtime voice, image generation, embeddings. Every \n   💡 Python AI Agent框架，可加速短剧自动化工具开发\n   👉 克隆仓库，评估用其搭建短剧批量生成Agent\n   💰 机会: 开发短剧自动化生产SaaS\n   ⚠️ 风险: 框架较新，生产环境稳定性待验证\n   📎 GitHub开源\n   🔗 https://github.com/pydantic/pydantic-ai\n\n▎🎬 短剧出海 | [GitHub] YouMind-OpenLab/awesome-nano-banana-pro-prompts: 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with \n   💡 万条图像提示词库，可直接用于漫剧素材生成\n   👉 下载提示词库，筛选适合漫剧风格的模板\n   💰 机会: 用现成提示词快速产出漫剧素材\n   📎 GitHub开源\n   🔗 https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts\n\n▎🎬 短剧出海 | [GitHub] hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video Production for All\n   💡 开源视频生成模型，可降低短剧制作成本\n   👉 部署测试Open-Sora生成短剧片段的质量\n   💰 机会: 自建视频生成管线省API费用\n   ⚠️ 风险: 算力成本与生成质量需实测\n   📎 GitHub开源\n   🔗 https://github.com/hpcaitech/Open-Sora\n\n▎🎬 短剧出海 | [GitHub] D-Ogi/WatermarkRemover-AI: AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from i\n   💡 去水印工具，处理AI生成素材的版权标识\n   👉 下载测试，评估对短剧素材的清理效果\n   ⚠️ 风险: 去水印可能涉及平台合规风险\n   📎 GitHub开源\n   🔗 https://github.com/D-Ogi/WatermarkRemover-AI\n\n▎🎬 短剧出海 | [GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Waterm\n   💡 去水印/去硬字幕直接服务短剧素材二次加工，省成本\n   👉 下载测试批量去水印与去硬字幕效果\n   💰 机会: 批量处理素材，提升短剧出海效率\n   ⚠️ 风险: 版权与平台合规风险，需注意素材来源\n   📎 GitHub开源\n   🔗 https://github.com/xuliang2024/video-watermark-remover\n\n▎🛠️ AI工具 | [GitHub] SamurAIGPT/Vibe-Workflow: Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFau\n   💡 开源节点式AI工作流，可替代付费工具降本\n   👉 部署测试节点工作流，评估替代付费工具\n   💰 机会: 基于开源工作流做插件/模板售卖\n   📎 GitHub开源\n   🔗 https://github.com/SamurAIGPT/Vibe-Workflow\n\n▎🎬 短剧出海 | [GitHub] weshopai/awesome-Seedance-2.0-prompt: A curated library of high-quality Seedance 2.0 prompts, tools, and workflows. Le\n   💡 Seedance 2.0高质量提示词库，直接用于短剧生成\n   👉 收藏提示词库并测试电影感/动漫场景提示词\n   💰 机会: 用提示词库提升短剧画面质量\n   📎 GitHub开源\n   🔗 https://github.com/weshopai/awesome-Seedance-2.0-prompt\n\n▎🎬 短剧出海 | [版本更新] Toonflow短剧工具 v2.1.0: Toonflow 2.1.0\n   💡 短剧制作工具迭代，可能提升AI漫剧产能与质量\n   👉 下载v2.1.0测试新功能，对比现有工作流\n   💰 机会: 用新版本提效，批量产漫剧\n   ⚠️ 风险: 新版本可能有稳定性问题\n   📎 GitHub版本\n   🔗 https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0\n\n▎🎬 短剧出海 | [版本更新] MoneyPrinter v1.3.14: v1.3.14\n   💡 新增HotAPI统一脚本与视频生成，降低批量制作门槛\n   👉 测试HotAPI接入，评估批量短视频产出效率\n   💰 机会: 低成本批量产短视频投流测试\n   ⚠️ 风险: API质量不稳定影响成片\n   📎 GitHub版本\n   🔗 https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14\n\n🔹 【B级 · 了解即可】\n\n▎📡 行业动态 | 中兴通讯董事长方榕：牢牢掌握6G等方向未来竞争主动权\n   💡 6G与算力布局属长期背景，与当前业务无直接关联\n   📎 36氪 - 快讯\n   🔗 https://www.36kr.com/newsflashes/4134154636273412\n\n▎📡 行业动态 | 甲骨文拟借款近160亿美元，用于采购OpenAI的“Jalapeño”芯片\n   💡 巨头算力军备竞赛，间接影响AI工具成本走势\n   📎 36氪 - 快讯\n   🔗 https://www.36kr.com/newsflashes/4134123694548738\n\n▎📡 行业动态 | 专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么\n   💡 国产算力成熟利好国内AI工具生态，但非直接机会\n   📎 36氪\n   🔗 https://36kr.com/p/4133201263732232?f=rss\n\n▎📄 其他 | 神舞科技跨地域群体同步脑电超扫描系统正式发售\n   💡 脑科学硬件与短剧/AI工具/知识付费均无关\n   📎 36氪\n   🔗 https://36kr.com/p/4133140513679111?f=rss\n\n▎📡 行业动态 | 真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾\n   💡 标题党信息量低，但AI模型安全事件值得留意\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎📄 其他 | 早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体\n   💡 与三大业务无直接关联，仅作行业背景了解\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🛠️ AI工具 | 强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI\n   💡 ChatGPT新功能可提升内容创作效率，属工具迭代参考\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎📡 行业动态 | 早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密\n   💡 AI日均Token调用破1200万亿，说明AI应用爆发但无直接行动点\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎📡 行业动态 | 美国站DTC独立站靠Meta复购，CPA涨到$38还值不值得继续投？\n   💡 投流成本上涨与复购模型，可借鉴到短剧投放\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639759\n\n▎🛠️ AI工具 | 北美B2B SaaS冷启动，先备货还是先跑付费线索？\n   💡 SaaS冷启动漏斗与硬件搭售教训，可避坑\n   ⚠️ 风险: 硬件备货退货率18%拖累毛利\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639758\n\n▎📡 行业动态 | 甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño\n   💡 AI推理芯片投资加码，长期降低AI内容成本\n   📎 IT之家\n   🔗 https://www.ithome.com/1/049/591.htm\n\n▎📡 行业动态 | 中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击\n   💡 AI攻击财务系统，一人公司需注意资金安全\n   ⚠️ 风险: 企业账户可能被AI攻击盗划\n   📎 IT之家\n   🔗 https://www.ithome.com/1/049/579.htm\n\n▎📄 其他 | 技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD\n   💡 硬件新品与AI内容创作无直接关系\n   📎 IT之家\n   🔗 https://www.ithome.com/1/049/518.htm\n\n▎📡 行业动态 | 派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等\n   💡 Claude客户端隐私变动，影响AI工具使用信任\n   ⚠️ 风险: 若属实，用Claude做工具需注意数据隐私\n   📎 少数派\n   🔗 https://sspai.com/post/121835\n\n▎📄 其他 | 教育的新目标，绝不是换套题来做\n   💡 教育理念讨论，与知识付费选题间接相关\n   📎 少数派\n   🔗 https://sspai.com/post/121710\n\n▎🎬 短剧出海 | 单手零食，火了\n   💡 短剧用户日均151分钟，验证海外短剧用户粘性\n   💰 机会: 短剧场景植入单手零食品牌广告\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918333.html\n\n▎📄 其他 | 节日让我们怀念的，究竟是过去，还是过去的自己？\n   💡 怀旧情绪研究，可作短剧题材参考\n   💰 机会: 怀旧题材短剧/漫剧选题\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918322.html\n\n▎📄 其他 | 我走访匈牙利和中国后，发现西方对“和谐”的警惕是一种偏见\n   💡 文化差异讨论，与业务无直接关联\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918320.html\n\n▎🛠️ AI工具 | [GitHub] szczyglis-dev/py-gpt: Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Per\n   💡 多模型桌面助手，可作AI工具开发参考\n   📎 GitHub开源\n   🔗 https://github.com/szczyglis-dev/py-gpt\n\n▎🛠️ AI工具 | [GitHub] clipturbo/clipturbo: 小视频宝：AI 驱动的视频生成工具，一键生成高质量营销视频 AI-powered video generation tool for creating high\n   💡 营销视频生成竞品，可参考其功能与变现\n   💰 机会: 可做垂直行业营销视频插件\n   ⚠️ 风险: 同质化竞争激烈\n   📎 GitHub开源\n   🔗 https://github.com/clipturbo/clipturbo\n\n▎🎬 短剧出海 | [GitHub] TorresLi608/SceneFlow: 一个Ai 工作台，支持智能对话，ai生图/视频，ai短剧/ai漫剧等功能。以及一系列的管理后台An AI workbench supporting intell\n   💡 含短剧/漫剧工作台，可参考产品形态\n   ⚠️ 风险: 星少，成熟度低\n   📎 GitHub开源\n   🔗 https://github.com/TorresLi608/SceneFlow\n\n▎🎬 短剧出海 | [GitHub] dingai2046/Toonflow-app-20260617: Toonflow 是开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者\n   💡 Toonflow镜像仓库，与上条同源\n   ⚠️ 风险: 镜像仓库可能停更\n   📎 GitHub开源\n   🔗 https://github.com/dingai2046/Toonflow-app-20260617\n\n▎🛠️ AI工具 | [GitHub] LibreChat-AI/LibreChat: The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi\n   💡 自托管多模型平台，可做内部工具底座\n   ⚠️ 风险: 运维成本高\n   📎 GitHub开源\n   🔗 https://github.com/LibreChat-AI/LibreChat\n\n▎🎬 短剧出海 | [GitHub] jamez-bondos/awesome-gpt4o-images: Awesome curated collection of images and prompts generated by GPT-4o and gpt-ima\n   💡 GPT-4o图像提示词参考，辅助漫剧视觉风格设计\n   📎 GitHub开源\n   🔗 https://github.com/jamez-bondos/awesome-gpt4o-images\n\n▎🛠️ AI工具 | [GitHub] SoraWebui/SoraWebui: SoraWebui is an open-source Sora web client, enabling users to easily create vid\n   💡 Sora开源客户端，可参考做自己的视频生成工具\n   📎 GitHub开源\n   🔗 https://github.com/SoraWebui/SoraWebui\n\n▎🎬 短剧出海 | [GitHub] lichao-sun/Mora: Mora: More like Sora for Generalist Video Generation\n   💡 通用视频生成研究项目，关注技术演进\n   📎 GitHub开源\n   🔗 https://github.com/lichao-sun/Mora\n\n▎🛠️ AI工具 | [GitHub] all-in-aigc/sorafm: Sora AI Video Generator by Sora.FM\n   💡 Sora视频生成Web工具，可参考产品形态\n   📎 GitHub开源\n   🔗 https://github.com/all-in-aigc/sorafm\n\n▎🛠️ AI工具 | [GitHub] cporter202/automate-for-growth: Complete guide to automating content for growth: Sora 2 video generation, brand \n   💡 自动化内容增长指南，可参考Sora2与多平台发布流程\n   💰 机会: 搭建多平台自动发布SaaS小工具\n   📎 GitHub开源\n   🔗 https://github.com/cporter202/automate-for-growth\n\n▎🛠️ AI工具 | [GitHub] mazsola2k/ai-video-editor: AI Video Editor Pipeline with Vision LLM Models\n   💡 视觉LLM视频编辑管线，可作剪辑自动化参考\n   📎 GitHub开源\n   🔗 https://github.com/mazsola2k/ai-video-editor\n\n▎🛠️ AI工具 | [GitHub] PrivateInverter/ComfyUI: Node-based GUI, API and backend for diffusion models. Build image, video and aud\n   💡 本地ComfyUI节点管线，可低成本跑图视频生成\n   📎 GitHub开源\n   🔗 https://github.com/PrivateInverter/ComfyUI\n\n▎📡 行业动态 | [版本更新] Open-Sora v1.3: Open-Sora V1.3 Release\n   💡 开源视频生成模型更新，了解技术迭代背景\n   📎 GitHub版本\n   🔗 https://github.com/hpcaitech/Open-Sora/releases/tag/v1.3\n\n▎🛠️ AI工具 | [版本更新] ComfyUI v0.50.0: v0.50.0\n   💡 底层推理优化，间接影响AI视频生成成本\n   ⚠️ 风险: 升级可能破坏现有工作流插件\n   📎 GitHub版本\n   🔗 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0\n\n▎🛠️ AI工具 | [HN] Show HN: A different kind of AI Video generation\n   💡 新AI视频生成思路，可能带来差异化工具机会\n   📎 Hacker News\n   🔗 https://news.ycombinator.com/item?id=44383086\n\n▎📡 行业动态 | [HN] Show HN: Text-to-video model from scratch (2 brothers, 2 years, 2B params)\n   💡 小团队自研视频模型，说明技术门槛在降低\n   📎 Hacker News\n   🔗 https://huggingface.co/collections/Linum-AI/linum-v2-2b-text-to-video\n\n▎📡 行业动态 | [HN] Meta’s new text-to-video AI generator is like DALL-E for video\n   💡 旧闻，大厂视频模型布局背景信息\n   📎 Hacker News\n   🔗 https://www.theverge.com/2022/9/29/23378210/meta-text-to-video-ai-generation-make-a-video-model-dall-e\n\n▎📡 行业动态 | [HN] Google announces Veo, their Sora competing text/image-to-video model\n   💡 大厂视频模型竞争，影响工具选型与成本\n   📎 Hacker News\n   🔗 https://aitestkitchen.withgoogle.com/tools/video-fx\n\n▎📡 行业动态 | [HN] Sora: Creating video from text\n   💡 旧闻，Sora发布背景，已被后续迭代覆盖\n   📎 Hacker News\n   🔗 https://openai.com/sora\n\n▎🎬 短剧出海 | [HN] Sora is here\n   💡 Sora初代发布是AI视频起点，现已过时\n   📎 Hacker News\n   🔗 https://openai.com/index/sora-is-here/\n\n▎🎬 短剧出海 | [HN] Sora 2\n   💡 Sora 2曾是最强视频模型，但已随Sora关停\n   📎 Hacker News\n   🔗 https://openai.com/index/sora-2/\n\n▎📡 行业动态 | [HN] Disney making $1B investment in OpenAI, will allow characters on Sora AI\n   💡 迪士尼入局说明大厂看好AI视频，但合作已终止\n   📎 Hacker News\n   🔗 https://www.cnbc.com/2025/12/11/disney-openai-sora-characters-video.html\n\n▎📡 行业动态 | [HN] The Walt Disney Company and OpenAI Partner on Sora\n   💡 IP+AI视频合作模式值得研究，但已失效\n   📎 Hacker News\n   🔗 https://openai.com/index/disney-sora-agreement/\n\n▎🛠️ AI工具 | [HN] Disney Exits OpenAI Deal After AI Giant Shutters Sora\n   💡 账号交易市场存在，但合规风险高\n   ⚠️ 风险: 账号交易涉平台封禁与法律风险\n   📎 Hacker News\n   🔗 https://www.hollywoodreporter.com/business/digital/openai-shutting-down-sora-ai-video-app-1236546187/\n\n▎🛠️ AI工具 | [新品] Acc.forsale: Digital accounts & AI subscriptions, delivered instantly\n   💡 AI能耗监控是细分需求，与当前业务关联弱\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/acc-forsale?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n▎📄 其他 | [新品] 8DoTs DoL8: Profile energy use in code and AI workloads\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/8dots-dol8?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n▎🛠️ AI工具 | [新品] PhotoRescue: Find unmatched originals after a Google Photos migration\n   💡 照片迁移工具与AI内容变现关联弱，仅作工具灵感参考\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/photorescue-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+ "date": "2026-12-31 04:32",
+ "report_text": "📡 情报雷达 · 每日简报 2026-12-31\n今日情报 67 条 | 🚨S级 5 | 🔶A级 24\n==============================\n\n🚨 【S级 · 立刻行动】\n\n▎🎬 短剧出海 | 拉美短剧付费转化卡在2%，本地化素材到底该怎么改？\n   💡 拉美短剧本地化与付费转化实战数据，直接可复用\n   👉 拆解其A/B测试数据，优化自身拉美投放素材与付费墙\n   💰 机会: 拉美市场本地化素材+支付优化可提转化\n   ⚠️ 风险: 本地实拍成本高但转化反降，需先测支付方式\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639788\n\n▎🎬 短剧出海 | 印尼短剧上线后完播率掉四成，本地化内容合规该怎么定标准？\n   💡 印尼内容合规风险直接导致限流和完播率下降\n   👉 研究印尼平台审核规则，建立内容合规前置清单\n   💰 机会: 合规本地化内容可获平台流量倾斜\n   ⚠️ 风险: 文化敏感点导致限流，制作成本上升\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639781\n\n▎🎬 短剧出海 | [GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent \n   💡 开源短剧漫剧全流程工具，直接降本提效\n   👉 本地部署Toonflow，测试剧本到视频全流程\n   💰 机会: 用开源工具替代付费制作管线\n   ⚠️ 风险: 开源工具稳定性待验证\n   📎 GitHub开源\n   🔗 https://github.com/HBAI-Ltd/Toonflow-app\n\n▎🎬 短剧出海 | [GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 P\n   💡 端到端竖屏短剧流水线，直接对标核心业务产能\n   👉 克隆仓库，测试分镜+剪映草稿+帧级QC全流程\n   💰 机会: 用其批量产短剧投海外\n   ⚠️ 风险: 脚本质量需人工校验\n   📎 GitHub开源\n   🔗 https://github.com/shiz81463/your-best-AIGC-end-to-end-Director\n\n▎🎬 短剧出海 | [HN] Goodbye to Sora\n   💡 Sora关停，AI视频工具格局剧变，需紧急切换制作管线\n   👉 盘点现有Sora依赖环节，测试可替代视频生成工具\n   💰 机会: 竞品空窗期，抢先布局替代工具内容\n   ⚠️ 风险: 依赖单一工具，平台停服即断产\n   📎 Hacker News\n   🔗 https://twitter.com/soraofficialapp/status/2036532795984715896\n\n🔶 【A级 · 今天处理】\n\n▎🎬 短剧出海 | 背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发\n   💡 AI互动影游成新赛道，Steam变现路径可借鉴\n   👉 研究《幸存者笔记》玩法与Steam发行策略\n   💰 机会: AI互动影游低成本高留存变现\n   ⚠️ 风险: Steam流量逻辑与短剧平台不同，照搬会失败\n   📎 36氪\n   🔗 https://36kr.com/p/4127139571833353?f=rss\n\n▎🛠️ AI工具 | 建议连夜卸载 Claude，这才叫 AI 安全\n   💡 Claude内置设备检测，涉及数据隐私风险\n   👉 检查团队Claude使用场景，评估数据泄露风险\n   ⚠️ 风险: 用Claude处理敏感素材可能泄露\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🎬 短剧出海 | 一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频\n   💡 Opus 5.6视频生成能力实测，影响AI短剧制作\n   👉 测试Opus 5.6生成短剧素材的质量与成本\n   💰 机会: 新模型可降低短剧制作成本\n   ⚠️ 风险: AI味过重可能影响海外用户接受度\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🛠️ AI工具 | 腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动\n   💡 免费大模型额度可降低AI短剧制作成本\n   👉 注册WorkBuddy测试限免模型，评估用于短剧制作\n   💰 机会: 利用免费额度降低AI内容生产成本\n   ⚠️ 风险: 限免期后可能恢复收费\n   📎 IT之家\n   🔗 https://www.ithome.com/1/050/193.htm\n\n▎🛠️ AI工具 | 当消费者不再逛电商平台\n   💡 AI购物助手成新流量入口，工具类产品可借势\n   👉 研究AI购物助手接入模式，评估小工具分发渠道\n   💰 机会: 开发AI购物推荐类插件\n   ⚠️ 风险: 平台可能收紧第三方AI接入\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918724.html\n\n▎📡 行业动态 | AI黑客攻破银企直连“大门”，千万级损失敲响警钟\n   💡 AI攻击升级，一人公司财务安全需排查\n   👉 检查公司网银U盾管理，关闭非必要银企直连\n   ⚠️ 风险: 公司账户被盗风险\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918723.html\n\n▎🎬 短剧出海 | [GitHub] 0xsline/StoryGen-Atelier: AI-assisted storyboard and video generation tool. Uses Gemini for generating sto\n   💡 Gemini+Veo分镜视频生成，可补充短剧制作管线\n   👉 测试StoryGen-Atelier分镜生成效果\n   💰 机会: 低成本生成短剧分镜素材\n   ⚠️ 风险: Veo生成成本需核算\n   📎 GitHub开源\n   🔗 https://github.com/0xsline/StoryGen-Atelier\n\n▎🛠️ AI工具 | [GitHub] clipturbo/clipturbo: 小视频宝：AI 驱动的视频生成工具，一键生成高质量营销视频 AI-powered video generation tool for creating high\n   💡 853星营销视频工具，可降短剧投流素材制作成本\n   👉 下载测试clipturbo，评估批量生成投流素材效果\n   💰 机会: 用它批量产出短剧投流广告素材\n   ⚠️ 风险: 开源项目维护不稳定，需评估长期可用性\n   📎 GitHub开源\n   🔗 https://github.com/clipturbo/clipturbo\n\n▎🎬 短剧出海 | [GitHub] Cauchy-heji/flow-drama-studio: End-to-end AI 2D animated short-drama production pipeline for Google Flow, Whisp\n   💡 端到端2D漫剧流水线，可参考技术栈降本\n   👉 研究其Google Flow+Remotion管线，评估复用\n   💰 机会: 复用管线降低漫剧制作成本\n   ⚠️ 风险: 0星项目，代码质量与维护存疑\n   📎 GitHub开源\n   🔗 https://github.com/Cauchy-heji/flow-drama-studio\n\n▎🎬 短剧出海 | [GitHub] winsentrobot008/TOONOOT: TOONOOT开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本\n   💡 小说转动画短剧开源工具，可对比自研流程\n   👉 下载TOONOOT测试小说转短剧效果\n   💰 机会: 低成本批量产出漫剧内容\n   ⚠️ 风险: 0星项目，功能完整度待验证\n   📎 GitHub开源\n   🔗 https://github.com/winsentrobot008/TOONOOT\n\n▎🛠️ AI工具 | [GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video Generator — Free AI image & video generation studio \n   💡 4万星无审查生图生视频，题材自由度对短剧有价值\n   👉 自托管测试，评估生成短剧素材的合规边界\n   💰 机会: 解锁受限题材短剧素材生产\n   ⚠️ 风险: 无审查内容可能违反海外平台政策被封\n   📎 GitHub开源\n   🔗 https://github.com/Anil-matcha/Open-Generative-AI\n\n▎🎬 短剧出海 | [GitHub] YouMind-OpenLab/awesome-nano-banana-pro-prompts: 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with \n   💡 万条提示词库可直接提升AI出图效率与质量\n   👉 下载提示词库，筛选适合漫剧的提示词\n   💰 机会: 用提示词库批量生成漫剧素材\n   📎 GitHub开源\n   🔗 https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts\n\n▎🎬 短剧出海 | [GitHub] hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video Production for All\n   💡 开源视频生成可降低短剧制作成本\n   👉 部署测试Open-Sora生成短剧片段\n   💰 机会: 自建视频生成管线省成本\n   ⚠️ 风险: 开源模型质量不稳定\n   📎 GitHub开源\n   🔗 https://github.com/hpcaitech/Open-Sora\n\n▎🎬 短剧出海 | [GitHub] D-Ogi/WatermarkRemover-AI: AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from i\n   💡 去水印工具可处理素材，但需注意合规\n   👉 测试工具效果，评估短剧素材处理场景\n   ⚠️ 风险: 去水印可能侵犯版权\n   📎 GitHub开源\n   🔗 https://github.com/D-Ogi/WatermarkRemover-AI\n\n▎🎬 短剧出海 | [GitHub] xuliang2024/video-watermark-remover: 开源视频去水印工具：AI 无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海 | AI Video Waterm\n   💡 专为短剧出海设计，可批量处理素材\n   👉 下载测试批量去水印与去字幕功能\n   💰 机会: 提升短剧素材处理效率\n   ⚠️ 风险: 去水印可能违反平台规则\n   📎 GitHub开源\n   🔗 https://github.com/xuliang2024/video-watermark-remover\n\n▎🎬 短剧出海 | [GitHub] cporter202/automate-for-growth: Complete guide to automating content for growth: Sora 2 video generation, brand \n   💡 Sora 2批量生成+多平台分发，直接提效短剧产能\n   👉 克隆仓库，跑通Sora 2视频生成与多平台发布流程\n   💰 机会: 批量产短剧素材投TikTok\n   ⚠️ 风险: Sora 2 API成本与合规风险\n   📎 GitHub开源\n   🔗 https://github.com/cporter202/automate-for-growth\n\n▎🛠️ AI工具 | [GitHub] SamurAIGPT/Vibe-Workflow: Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFau\n   💡 开源节点式AI工作流，可替代付费工具省订阅费\n   👉 部署测试节点工作流，对比现有付费工具成本\n   💰 机会: 封装成SaaS插件出售\n   ⚠️ 风险: 开源项目维护不稳定\n   📎 GitHub开源\n   🔗 https://github.com/SamurAIGPT/Vibe-Workflow\n\n▎🎬 短剧出海 | [GitHub] weshopai/awesome-Seedance-2.0-prompt: A curated library of high-quality Seedance 2.0 prompts, tools, and workflows. Le\n   💡 Seedance 2.0高质量提示词库，直接提升短剧画面质量\n   👉 收藏提示词库，测试电影感/动漫场景生成\n   💰 机会: 用提示词做爆款题材短剧\n   📎 GitHub开源\n   🔗 https://github.com/weshopai/awesome-Seedance-2.0-prompt\n\n▎🎬 短剧出海 | [版本更新] Toonflow短剧工具 v2.1.0: Toonflow 2.1.0\n   💡 短剧专用工具更新，可能提升漫剧制作效率\n   👉 下载Windows版测试新功能与导出质量\n   💰 机会: 用其提效漫剧出海\n   ⚠️ 风险: 新版本稳定性待验证\n   📎 GitHub版本\n   🔗 https://github.com/HBAI-Ltd/Toonflow-app/releases/tag/v2.1.0\n\n▎🛠️ AI工具 | [版本更新] MoneyPrinter v1.3.14: v1.3.14\n   💡 开源自动生成视频工具，可低成本批量产短剧素材\n   👉 部署MoneyPrinter测试HotAPI批量出片流程\n   💰 机会: 用开源工具批量产短剧素材降本\n   📎 GitHub版本\n   🔗 https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.14\n\n▎📡 行业动态 | [HN] Show HN: Text-to-video model from scratch (2 brothers, 2 years, 2B params)\n   💡 小团队自研2B文生视频模型，验证低成本自研可行性\n   👉 阅读Linum v2技术文章，评估自研或微调路线\n   💰 机会: 小团队自研视频模型可做差异化内容\n   📎 Hacker News\n   🔗 https://huggingface.co/collections/Linum-AI/linum-v2-2b-text-to-video\n\n▎🎬 短剧出海 | [HN] Disney Exits OpenAI Deal After AI Giant Shutters Sora\n   💡 迪士尼撤资印证Sora关停，AI视频赛道洗牌信号\n   👉 评估合作方工具稳定性，分散供应商风险\n   ⚠️ 风险: 大厂撤退或致AI视频生态萎缩\n   📎 Hacker News\n   🔗 https://www.hollywoodreporter.com/business/digital/openai-shutting-down-sora-ai-video-app-1236546187/\n\n▎🛠️ AI工具 | [新品] Video Compressor: Compress a video in your browser. Nothing is uploaded.\n   💡 浏览器端视频压缩，短剧出海素材处理刚需\n   👉 测试该工具压缩质量与速度，评估自建插件\n   💰 机会: 短剧素材批量压缩工具可做成付费插件\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/video-compressor-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n▎🎬 短剧出海 | [新品] ChillScript: Save & transcribe TikToks, Reels, YouTube & Podcasts\n   💡 一键转写TikTok/Reels，可拆解爆款短剧脚本\n   👉 下载测试，用它批量转写竞品爆款视频\n   💰 机会: 批量拆解爆款脚本提效\n   ⚠️ 风险: 免费额度可能有限\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/chillscript?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n🔹 【B级 · 了解即可】\n\n▎📄 其他 | 200元/盒的国产流感新药，比想象中降价更快\n   💡 医药行业动态，与三大业务无关\n   📎 36氪\n   🔗 https://36kr.com/p/4134576327943681?f=rss\n\n▎📡 行业动态 | 早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可\n   💡 AI安全支出增速45%+，工具生态有变化\n   💰 机会: AI安全合规工具需求增长\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎🛠️ AI工具 | 真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾\n   💡 Gemini被滥用，影响工具选型与成本\n   ⚠️ 风险: 依赖Gemini的工具有被封风险\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎📡 行业动态 | 早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体\n   💡 硬件补贴与显卡迭代，影响AI制作成本\n   📎 爱范儿\n   🔗 https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign\n\n▎📡 行业动态 | DSA 卖家义务上线后，德国站广告 CPA 涨了 40%，是合规成本转嫁吗？\n   💡 欧洲合规成本上升，投流成本可能被推高\n   ⚠️ 风险: 欧洲投流成本上升，利润被压缩\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639785\n\n▎🎬 短剧出海 | 沙特 TikTok 直播每天播4小时，阿语主播和运营怎么排班才不崩？\n   💡 中东直播运营经验可参考，但非核心业务\n   📎 白鲸出海\n   🔗 https://www.baijing.cn/question/639780\n\n▎📡 行业动态 | 曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线\n   💡 AI人才流动动态，与业务无直接关联\n   📎 IT之家\n   🔗 https://www.ithome.com/1/050/217.htm\n\n▎📡 行业动态 | AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备\n   💡 AI算力成本长期可能上升，间接影响工具成本\n   ⚠️ 风险: AI工具成本可能因电力紧张上涨\n   📎 IT之家\n   🔗 https://www.ithome.com/1/050/154.htm\n\n▎🛠️ AI工具 | 派早报：阿里巴巴推出 Qwen 系列新款模型等\n   💡 新模型发布，可能带来工具迭代机会\n   📎 少数派\n   🔗 https://sspai.com/post/121983\n\n▎📡 行业动态 | Anthropic岁末大乱斗：Amodei年终宣言“废如话”，开发者困境明年继续\n   💡 AI平台政策不稳定，依赖单一工具风险高\n   ⚠️ 风险: AI工具平台政策变动可能影响业务连续性\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918740.html\n\n▎📄 其他 | 古巴学者：我想对美国侵略者说，古巴走自己的路，难道也是“罪”吗？\n   💡 地缘政治新闻，与AI内容出海业务无直接关联\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918734.html\n\n▎📄 其他 | 在大时代里反“大时代叙事”\n   💡 泛文化评论，不涉及具体业务决策\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918729.html\n\n▎📡 行业动态 | 关于AI文学创作的“创”与“作”\n   💡 AI写作方法论，可启发短剧剧本创作思路\n   📎 虎嗅资讯-全部\n   🔗 https://www.huxiu.com/article/4918718.html\n\n▎🛠️ AI工具 | [GitHub] szczyglis-dev/py-gpt: Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Per\n   💡 多模型桌面助手，可作日常效率工具参考\n   📎 GitHub开源\n   🔗 https://github.com/szczyglis-dev/py-gpt\n\n▎🎬 短剧出海 | [GitHub] TorresLi608/SceneFlow: 一个Ai 工作台，支持智能对话，ai生图/视频，ai短剧/ai漫剧等功能。以及一系列的管理后台An AI workbench supporting intell\n   💡 同类AI短剧工作台，仅4星参考价值有限\n   📎 GitHub开源\n   🔗 https://github.com/TorresLi608/SceneFlow\n\n▎🎬 短剧出海 | [GitHub] dingai2046/Toonflow-app-20260617: Toonflow 是开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者\n   💡 Toonflow镜像仓库，与上条重复无需重复投入\n   📎 GitHub开源\n   🔗 https://github.com/dingai2046/Toonflow-app-20260617\n\n▎🛠️ AI工具 | [GitHub] LibreChat-AI/LibreChat: The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi\n   💡 4.8万星自托管AI平台，可作内部工具底座\n   📎 GitHub开源\n   🔗 https://github.com/LibreChat-AI/LibreChat\n\n▎🛠️ AI工具 | [GitHub] pydantic/pydantic-ai: How Python does AI. Agents, realtime voice, image generation, embeddings. Every \n   💡 2.2万星Python AI框架，开发插件SaaS可用\n   📎 GitHub开源\n   🔗 https://github.com/pydantic/pydantic-ai\n\n▎🎬 短剧出海 | [GitHub] jamez-bondos/awesome-gpt4o-images: Awesome curated collection of images and prompts generated by GPT-4o and gpt-ima\n   💡 GPT-4o图像提示词可参考用于漫剧分镜\n   📎 GitHub开源\n   🔗 https://github.com/jamez-bondos/awesome-gpt4o-images\n\n▎🛠️ AI工具 | [GitHub] SoraWebui/SoraWebui: SoraWebui is an open-source Sora web client, enabling users to easily create vid\n   💡 开源Sora客户端可参考做工具产品\n   💰 机会: 封装视频生成工具上架\n   📎 GitHub开源\n   🔗 https://github.com/SoraWebui/SoraWebui\n\n▎🎬 短剧出海 | [GitHub] lichao-sun/Mora: Mora: More like Sora for Generalist Video Generation\n   💡 通用视频生成研究，了解技术趋势\n   📎 GitHub开源\n   🔗 https://github.com/lichao-sun/Mora\n\n▎🛠️ AI工具 | [GitHub] all-in-aigc/sorafm: Sora AI Video Generator by Sora.FM\n   💡 Sora生成器竞品参考，了解变现模式\n   📎 GitHub开源\n   🔗 https://github.com/all-in-aigc/sorafm\n\n▎🛠️ AI工具 | [GitHub] mazsola2k/ai-video-editor: AI Video Editor Pipeline with Vision LLM Models\n   💡 视觉LLM剪辑管线，可作短剧后期自动化参考\n   📎 GitHub开源\n   🔗 https://github.com/mazsola2k/ai-video-editor\n\n▎🛠️ AI工具 | [GitHub] PrivateInverter/ComfyUI: Node-based GUI, API and backend for diffusion models. Build image, video and aud\n   💡 本地ComfyUI分支，可降算力成本但非新机会\n   📎 GitHub开源\n   🔗 https://github.com/PrivateInverter/ComfyUI\n\n▎📡 行业动态 | [版本更新] Open-Sora v1.3: Open-Sora V1.3 Release\n   💡 开源视频模型更新，属背景信息非直接机会\n   📎 GitHub版本\n   🔗 https://github.com/hpcaitech/Open-Sora/releases/tag/v1.3\n\n▎🛠️ AI工具 | [版本更新] ComfyUI v0.50.0: v0.50.0\n   💡 量化权重优化可提升本地出片速度，间接降低算力成本\n   📎 GitHub版本\n   🔗 https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.50.0\n\n▎📡 行业动态 | [HN] Show HN: A different kind of AI Video generation\n   💡 剪辑向AI视频新思路，可参考差异化玩法\n   📎 Hacker News\n   🔗 https://news.ycombinator.com/item?id=44383086\n\n▎📡 行业动态 | [HN] Meta’s new text-to-video AI generator is like DALL-E for video\n   💡 旧闻，仅作行业背景参考\n   📎 Hacker News\n   🔗 https://www.theverge.com/2022/9/29/23378210/meta-text-to-video-ai-generation-make-a-video-model-dall-e\n\n▎📡 行业动态 | [HN] Google announces Veo, their Sora competing text/image-to-video model\n   💡 旧闻，Veo已是常规工具选项\n   📎 Hacker News\n   🔗 https://aitestkitchen.withgoogle.com/tools/video-fx\n\n▎📡 行业动态 | [HN] Sora: Creating video from text\n   💡 旧闻，Sora发布背景信息\n   📎 Hacker News\n   🔗 https://openai.com/sora\n\n▎📡 行业动态 | [HN] Sora is here\n   💡 旧闻，Sora正式上线背景信息\n   📎 Hacker News\n   🔗 https://openai.com/index/sora-is-here/\n\n▎🎬 短剧出海 | [HN] Sora 2\n   💡 Sora 2曾为视频生成标杆，了解其能力边界作对比\n   📎 Hacker News\n   🔗 https://openai.com/index/sora-2/\n\n▎📡 行业动态 | [HN] Disney making $1B investment in OpenAI, will allow characters on Sora AI\n   💡 迪士尼入局Sora，说明IP+AI视频是资本方向\n   📎 Hacker News\n   🔗 https://www.cnbc.com/2025/12/11/disney-openai-sora-characters-video.html\n\n▎📡 行业动态 | [HN] The Walt Disney Company and OpenAI Partner on Sora\n   💡 大厂IP合作案例，参考短剧IP化路径\n   📎 Hacker News\n   🔗 https://openai.com/index/disney-sora-agreement/\n\n▎🛠️ AI工具 | [新品] ApplyHunt: The AI agent that auto-applies the jobs for you\n   💡 AI Agent自动求职，可借鉴其自动化变现思路\n   💰 机会: 垂直场景AI Agent订阅制可复制\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/applyhunt?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n▎🛠️ AI工具 | [新品] ExpoCue: Turn trade show business cards into follow-ups on iPhone\n   💡 名片扫描+跟进工具，细分场景SaaS参考\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/expocue?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n▎🛠️ AI工具 | [新品] MINDEXA: \"Command Your World, Just by Speaking.\"\n   💡 通用语音助手，与短剧出海和知识付费关联弱\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/mindexa?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29\n\n▎🛠️ AI工具 | [新品] Perplz: Show the expertise behind your work with AI\n   💡 记录AI决策生成职业报告，可作知识付费素材\n   💰 机会: 可做AI工作流教学案例\n   📎 Product Hunt\n   🔗 https://www.producthunt.com/products/perplz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
  "items": [
   {
-   "title": "阿里发布新一代语音模型Qwen-Audio-4",
-   "link": "https://www.36kr.com/newsflashes/4134180590593543",
-   "summary": "阿里发布全新一代语音模型Qwen-Audio-4系列，包括实时交互(Live)、语音合成(TTS)及语音识别(ASR)三款专项模型。据了解，Qwen-Audio-4部分后训练在阿里自研的平头哥真武AI芯片上完成。（证券时报）",
-   "published": "Wed, 30 Dec 2026 03:45:58 GMT",
-   "source": "36氪 - 快讯",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "short_drama",
-   "level": "A",
-   "why": "实时语音+TTS+ASR三合一，可降短剧配音成本",
-   "action": "测试Qwen-Audio-4 TTS做短剧多语配音",
-   "opportunity": "低成本批量生成多语种短剧配音",
-   "risk": "无"
-  },
-  {
-   "title": "中兴通讯董事长方榕：牢牢掌握6G等方向未来竞争主动权",
-   "link": "https://www.36kr.com/newsflashes/4134154636273412",
-   "summary": "中兴通讯董事长方榕发布新年致辞表示，展望未来，核心能力进化，是着眼长远的奠基之石。连接领域，中兴通讯将围绕6G网络、全光底座等核心方向，加强技术攻坚与前瞻布局，牢牢掌握未来竞争的主动权。算力领域，夯实自研芯片体系，依托OEX架构、光互联以及算电热协同等创新，深化与头部芯片企业、算力服务商的合作，铸就差异化竞争优势，并积极探索产品与服务相结合的新模式。终端领域持续引领智能体手机创新，抓住AI终端格局重塑的窗口期。（证券时报）",
-   "published": "Wed, 30 Dec 2026 03:41:24 GMT",
-   "source": "36氪 - 快讯",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "industry",
-   "level": "B",
-   "why": "6G与算力布局属长期背景，与当前业务无直接关联",
-   "action": "无需行动，仅作行业背景了解",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "甲骨文拟借款近160亿美元，用于采购OpenAI的“Jalapeño”芯片",
-   "link": "https://www.36kr.com/newsflashes/4134123694548738",
-   "summary": "据报道，两位知情人士透露，甲骨文已达成一项近160亿美元的融资安排，用于采购人工智能开发商OpenAI自主设计的数据中心芯片。这是OpenAI首次达成此类融资协议。知情人士称，这笔贷款由博通提供，博通是OpenAI研发这款名为“Jalapeño”人工智能芯片的合作伙伴。在提交给监管机构的文件中，博通和甲骨文已分别披露了该贷款的部分细节：贷款总额最高可达157亿美元，并可在未来数年内分期发放。不过，两家公司均未在文件中说明这笔资金将具体用于采购哪款芯片。（新浪财经）",
-   "published": "Wed, 30 Dec 2026 03:00:02 GMT",
-   "source": "36氪 - 快讯",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "industry",
-   "level": "B",
-   "why": "巨头算力军备竞赛，间接影响AI工具成本走势",
-   "action": "关注后续AI视频/语音API价格是否下降",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么",
-   "link": "https://36kr.com/p/4133201263732232?f=rss",
-   "summary": "&nbsp; 访谈｜杨轩 李炤锋 文｜李炤锋 编辑｜张雨忻 2023 年选择用国产 AI 芯片训练大模型时，美团 LongCat 大模型负责人蔡勋梁和团队算过一笔账：训练一个100B（千亿）参数级的大模型，需要几千张卡，“几千张卡其实直接用英伟达就行”，但要把模型训到万亿参数，所需的卡量会增加到几万张。 当时，海外高端GPU的供应限制日趋严格，要凑齐几万张同型号的卡，LongCat团队没有把握。“我们当时不是不能用英伟达的卡，但长远来看，将来要是拿不到足够的卡，训练规模就可能上不去。”蔡勋梁说。 三年前就决定用国产卡训练大模型，注定要面临很多挑战。当时，国产卡的单卡算力不及海外高端 GPU，要赶上同样的训练进度，往往得用更多的卡。而国产算力在大规模集群组网、卡间通信和训练稳定性等方面，尚处于探索阶段。据媒体报道，国内首个国产万卡集群直到2023年 10 月才跑通。 但美团还是早早做了这个选择。蔡勋梁说：“当时觉得国产算力能提供确定性。”从试用到最终选定国产卡，美团花了大半年——这期间的每一次关键讨论，CEO王兴都在场。当时也有其他公司在做国产卡的试点，但用蔡勋梁的话说：“我们是最坚定的那一个，而且是一直走到今天的那一个。” 这种“早”有更长的伏笔。蔡勋梁回忆，在ChatGPT出现之前，美团就已经做过几十亿到百亿级别模型的训练，GPT、GPT-2、GPT-3都有跟进——2023年立项做大模型时，团队的第一个目标就已经是训练千亿模型。 这个选择的代价也很明确：慢。 要用国产卡训练，得先花时间改造训练系统。一位LongCat团队成员此前表示，开发同一个算子（模型反复调用的一项具体计算），在成熟的软件平台上可能只需一两周，但早期在国产卡上却要花一个多月。 在当时，国内的大厂和大模型公司都在快马加鞭地追赶 GPT。为了趟出一条用国产算力训练大模型的路，美团选择眼下慢一步，值不值得？蔡勋梁说，王兴希望团队“不要那么在意短期进展”，让他们“先把模型能力做上来”，再考虑具体的业务应用。 试训期间，LongCat团队考察了包括华为在内的多家国产芯片厂商。从预训练到后训练，工程师们逐项比对跑在国产卡和英伟达GPU上的实验结果。 2024年2月4日，离除夕还有五天。一轮新的试训提前结束了，值守的同事就把结果发到了工作群里。这是LongCat团队第一次在国产卡上跑完一轮较长的训练。蔡勋梁赶紧和同事们仔细核对训练过程中的各项指标和模型最终的评测成绩——结果几乎全部好于团队事先定下的合格线。 “我们当时就觉得，可以用国产卡正式训练了。”蔡勋梁说。 仅七个月后，团队就训出了一个总参数量为450B的MoE（混合专家）模型。据《财经》报道，这次训练用了1.6万张国产卡。 值得注意的是，当时MoE在行业内还不是共识——这版模型训出来时，市场上同期发布的开源模型Llama 3.1 提供的还是70B和405B两个Dense（稠密）版本。据蔡勋梁回忆，这版450B MoE的能力恰好在Llama 3.1这两个版本之间。 “2024 年，我们的进展是很快的。”蔡勋梁说。那是他非常骄傲、也非常自信的一段日子。 这版模型刚训完，LongCat团队就打算把下一版的参数量一口气提高到2.7T，相当于上一版的六倍。 2024年底，团队开始试训2.7T模型。“不出意外地，出了意外。”蔡勋梁回忆，训练一度“崩了”。这次试训几乎占满了整个集群，排查故障花的时间越长，留给其他实验的时间就越少。 后来，他看了OpenAI发布的一场访谈。工程师Amin Tootoonchian回忆，训练GPT-4.5时，几起看似无关的故障都出在同一段求和代码上。 “连最前沿的团队也会遇到这样的问题，”蔡勋梁说，“我们找到了一点心理安慰。”经历这次并不顺利的训练后，LongCat团队复盘并修复了训练过程中发现的问题，建立了训练中的“内科指标观测”机制，完善了稳定性工具。这些成为了后来训练LongCat-2.0万亿模型时的基础。 由于国产卡在单卡算力上还赶不上海外高端 GPU，同等模型规模下，LongCat 团队必须得用更多的卡完成训练。但卡越多，集群越容易出故障，也越考验Infra团队。 好在，早在训练千亿参数模型时，LongCat的工程师就已经在想办法让上万张卡高效协作，及时发现并排查计算错误。“到了训更大参数模型的时候，这些积累都成了团队的基本功。”蔡勋梁说。 到LongCat-2.0开训时，团队已经建起一套实时监测和故障恢复系统。即便上万张卡里只有一张偶尔算错却没报错，工程师也有办法把它找出来。 “过去一年，确保GPU供应充足一直是我们的首要任务之一。”2025年3月，王兴在业绩会上说。彼时，美团已在GPU资源上投入数十亿元，计划当年再追加投资。 今年6月，LongCat-2.0发布——LongCat团队在五万张国产卡组成的集群上，完成了这款1.6T参数模型的预训练和后训练。这也是截至目前唯一在国产算力上完成全流程训练和推理的万亿参数级别的大模型。 蔡勋梁说，这轮训练的有效训练时长占比超过90%。发布后，美团将LongCat-2.0用于软件开发、运维和客服等工作。 11月，美团又推出了LongCat-2.5，重点提升了模型的视觉理解和自主编程能力。新版模型依然全程使用国产算力训练。此前，王兴曾在今年二季度业绩会上表示，长期用国产算力训练和推理，既能降低成本，也能更自主地管理算力基础设施。 近日，《智能涌现》专访了美团 LongCat 大模型负责人蔡勋梁。聊到近期海外高端GPU供应收紧，他说，美团早有预料，LongCat团队受影响很小。“我现在倒有点担心，往后国产算力可能也得靠抢了。”蔡勋梁半开玩笑地说。 以下是《智能涌现》与蔡勋梁的对话，经编辑整理。 01 用上万张国产卡训模型，难在哪 智能涌现： 决定要用国产卡从头训练千亿参数的模型时，团队是什么反应？ 蔡勋梁： 很多人的第一反应是“真的吗？”做Infra的同学还挺兴奋，觉得有挑战。做算法的同学更担心的是，我的实验结果可不可信？这个问题也会引申到另一个新问题：训练出了不符合预期的结果，到底是不是硬件的问题？ 新问题可以用工程方式推演出答案：硬件的正确性可以校验，软件可以做严格的精度对齐。所以，我们很早就做到了这一点：算法同学做完实验，如果结果不符合预期，第一反应是怀疑自己的算法或者数据，基本上不会去怀疑硬件——大家不再把国产算力当作首先怀疑的变量时，我们认为这个问题就解决了。 智能涌现： 如果真是芯片算错了，能比较快排查出来吗？ 蔡勋梁： 大家可能会先重置硬件，或者调换一些卡，看看是哪个环节出了问题。麻烦的是，有些错误是偶发的，等你想复现的时候，可能又碰不上了。很多时候，大家跳过一段数据，重启一下，训练就能接着跑了，但大家不知道原因到底是什么。 智能涌现： 上万张卡一起训练，怎么查出是哪张卡算错了？ 蔡勋梁： 最早是值守的同学发现，训练时的loss（衡量模型预测偏差的指标）偏离了正常水平。我们从训练数据查起，一项项排除其他可能，才怀疑是硬件出了错。 这里最关键的是确定性计算。我们把训练框架里的随机性消掉，同一批数据不管跑几次，loss都应该一样。有了这个参照，就可以用二分法来查。 我们把同一批数据交给不同组的卡去算，比对各组的loss和中间指标。每查一次，范围就缩小一半。几轮下来，我们锁定了一小组卡。再往下查，发现其中一张卡在计算时发生了比特翻转（二进制数中的某一位从0变成1，或从1变成0）。 智能涌现： 模型从千亿参数做到万亿参数，国产卡计算精度的挑战大吗？ 蔡勋梁： 大模型训练说到底是个精度的游戏。模型大了，要累加的数更多。原来用FP8甚至FP4（8位、4位浮点数）就能算的地方，现在未必行，得一层一层重新验证。 早期用国产卡，我们更关心怎么把训练规模做上去，同时尽量避免精度损失。现在预训练做得比较熟练了，我们开始尝试在一些计算环节降低精度，进一步提高训练效率。大家通常担心的国产卡精度不够的问题，其实不是问题——国产芯片累加位宽的分布不同，精度可能还会更好一点，至少不会明显变差。 智能涌现： LongCat-2.0开训前，你们做了哪些准备？ 蔡勋梁： 开训前，我们把整个集群的硬件筛查了一遍，逐一验证每个算子算得对不对。以前踩过坑的地方，我们都检查了一遍。 智能涌现： 这三年，你们和国产芯片厂商是怎么合作的？LongCat的训练经验，会反过来影响他们的软件生态和下一代芯片设计吗？ 蔡勋梁： 我觉得，国模和国芯可以建立非常深入的合作，这是使用国产算力的一个很重要的优势。国产芯片厂商有工程师在我们这里驻场，两边的专家随时就可以坐下来讨论。早期我们发现一些算子有bug，就一起把它修掉，后面的人再用，就不用重复踩这个坑了。其中有些工程师从2023年下半年起就一直在美团，比我们团队里很多人的加入时间都早。 训LongCat-2.5的时候，我们在CANN（华为昇腾芯片的计算软件平台）上优化了不少算子。训练结束后，我们把这些算子都开放给了华为，他们也会把它们集成到CANN的主线版本里。 我们还多次���与国产芯片厂商下一代产品的设计研讨，把我们对模型架构演进的判断，以及未来模型训练对芯片性能的需求反馈给他们。其中不少建议已经被采纳，进入了下一代产品的设计方案。 02 国产卡训练，能打几分 智能涌现： 如果英伟达的卡加上CUDA（英伟达的并行计算平台）算100分，美团的国产算力方案能打几分？ 蔡勋梁： 论可用性，我觉得能打90分。论硬件可靠性，持平或是略好。现在我们内部做算法的同学，基本不用区分自己用的是国产卡还是英伟达的卡，也不需要因为用的是国产卡，就额外做一些适配工作。 论训练效率，我可能给上一代国产卡打七八十分。我们已经做了很多优化，但看看业内优秀的团队能把各种卡的性能发挥到什么程度，我觉得我们还有很大的提升空间。 智能涌现： 目前，一些国产芯片厂商选择兼容英伟达的CUDA生态，还有一些企业，比如华为，则在建设自己的CANN生态。你怎么看这两条技术路线的适配性？ 蔡勋梁： 我们也在少量使用类CUDA的国产芯片。比如一些长尾场景，单个场景的规模不大，各个场景的模型结构、运行环境又不一样，挨个做深度优化不划算。这时候，能快速迁移和适配就很有价值，原有的程序可以更快地在新卡上跑起来。随着 AI Coding 的普及，是否兼容 CUDA 生态变得越来越不重要了。 但做超大规模预训练，不管走哪条技术路线，厂商提供的方案拿过来，我们都得做很深的优化，尽量把卡的性能用足。这时候，兼不兼容CUDA就不是决定性因素了。 智能涌现： 有的模型厂商用英伟达的卡，新模型一版接一版地发。用国产卡，买卡的成本可能低一些，时间成本会高多少？ 蔡勋梁： 单看价格，国产卡在很长一段时间里确实更便宜。至于多花了多少时间，光看发版速度很难判断。同一家公司在不同时期，发版速度也会变。 我们多花的时间主要在训练开始前——每换一代卡，都得针对要训的模型专门优化算子。早期这件事比较耽误时间，现在对进度的影响已经小多了。 智能涌现： LongCat团队的主力训练集群里，用得最多的是华为昇腾吗？ 蔡勋梁： 是的。我们做一次大规模预训练，通常只用一种型号的卡。做后训练和推理时，会用其他厂商的国产卡。如果能用英伟达最先进的卡做实验，肯定也不错？ 智能涌现： 把不同型号的卡放在一起用，为什么预训练比后训练难？ 蔡勋梁： 每种卡都有配套的软件，得分别适配。做同步训练时，每一步都得等所有卡算完才能往下走。卡有快有慢，任务怎么分、网络怎么组，都会受限制。 后训练相对容易，是因为单个后训练任务用的算力比一次预训练用的算力少得多，万一出了问题，重来的成本更容易接受。 智能涌现： 一直用英伟达的卡做训练的团队，今天转用国产算力有多难？ 蔡勋梁： 会比我们当初容易不少。今天，国产算力软件栈的成熟度比几年前有了大幅提高，还出现了一个非常关键的变量——AI coding。因为 AI coding 能力的飞速发展，现在在国产算力上做算子适配，上手门槛大幅降低，开发效率大幅提高。这是实质性的提升：过去，优化一个算子是“一人周”级别的工作，现在可能是“一人天”级别。 不过，换卡之后，还是得拿原来的实验结果作对照，验证新卡算得对不对。另外有一些具体的问题，挑战比较大，比如，怎么设计模型结构，才能发挥这款芯片的长处？这得靠算法和工程团队一起想。遇到跟芯片本身有关的问题，模型团队直接和厂商一起解决，能省很多时间。 智能涌现： 你觉得国内模型公司最终都会转向国产算力吗？ 蔡勋梁： 我们最大的集群用的就是国产卡，所以会沿着这条路走下去。各家手里的卡有多少、是什么型号，情况不一样，有些公司还有海外业务，很难一概而论。 智能涌现： 现在国产卡也不好买，美团会提前囤一批吗？ 蔡勋梁： 我们没有大规模囤卡，现在想囤也很难。每一代先进的国产卡，我们都会引进一些。这些年跟厂商合作积累下来的信任，对拿到货会有些帮助。 智能涌现： 下一代卡如果更贵，训下一代LongCat增加的投入会是什么数量级？ 蔡勋梁： 得看我们手里有多少算力，也得看下一代模型怎么训。当初国产卡还没这么抢手，我们就建起了一个比较大的集群，用相对低的成本扩大了预训练规模。 现在卡的供应和价格都在变，我们也得考虑给后训练留多少算力。扩大预训练规模，模型一次就答对的概率可能更高。但强化学习需要反复试错，每次作答的成本越高，在有限的算力下，模型能试的次数就越少，迭代速度也会受到影响。 把预训练和后训练放在一起看，模型可能有一个最合适的尺寸区间。下一代LongCat，我们可以在1.6T的基��上继续增加参数，也可以保持现有规模，把更多算力用在后训练上，让模型更快地完成实际任务，成功率也更高。 智能涌现： 这轮需求增长，哪些国产AI芯片厂商更有机会？ 蔡勋梁： 训练机会的话，可能属于少数几家。大模型训练选卡，一是看有没有人用它训出过模型，二是看厂商能不能供得上货。不过，训练和推理、云端和终端的需求各不相同，各家都还有机会。 智能涌现： 作为已经走通的人，你们希望这条路上出现更多同行者吗？ 蔡勋梁： 我们希望越快越好——下一个全程使用国产算力训练的团队出现得越快，就会给行业更多的信心，也有助于这个生态的完善。而且超大规模训练里那些稳定性、通信、精度的问题，不管用什么卡，迟早都会遇到，区别只在于你在哪个阶段遇到它们。我们当时的感受是，早解决的成本比晚解决的成本更低。 至于我们踩过的坑，我们把在CANN上优化的那些算子开放给华为，让他们集成到主线版本里，就是想让后面的人不用再踩一遍。 03 慢即是快 智能涌现： 过去三年，团队有过低谷吗？ 蔡勋梁： 最明显的还是2026年的三、四月。Coding在国内快速进入大众市场，有些团队做得非常不错，也很快；我们当时还处在公司主业的外卖大战的泥潭里；同时，春节后是人才流动的高峰，各种真真假假的消息在人群里传，形成一个内外的势能差——外面看起来非常风光，虽然各家都有各家的问题。那个时期确实挺难的。 LongCat-2.0的发布，成了建立信心的一个很重要的时机。在此基础上，LongCat-2.5又有了全面提升。这两个节点让团队回到一个相对有自信的阶段。 智能涌现： 但是到年底这个时间点看，LongCat 以及其他国产大模型和海外头部模型的差距好像比年初更大了。 蔡勋梁： 对，但它是不同的压力。 年初的时候，我们面临的是多方面的压力；现在，算力基础、人才基础、自信心、目标战略都回到了比较稳健的状态，面临的就只有能力差距的问题——这是一个很客观的、可以做技术分解的、可以设定方案一步一步往前走的问题。 差距看起来确实很大，但它不是我们今天才遇到的。很长时间里，我们都处在看到前沿模型有很多好的进展、去追赶它的过程里。这种焦虑客观存在，但团队是能承受的，无非是化压力为动力。 而且获得智能的方式没那么神奇——在一定水平之上、起点也差不多的团队之间，短期不会形成显著的差别。市场上A家领先、B家领先、C家领先，不断更替，这完全符合我们的预期：短期的快一点、慢一点，很多时候是方向切换带来的变化，也有时是团队的基础能力厚积薄发后追上来的变化。今天还是一个快速分享认知、开源的时代，各家轮流领先一阵子，再正常不过。 从更长的尺度看，一旦掌握了获取智能的方式，这个门就关不上——前沿的公司会领先，但不代表它会压住别人的上限。 智能涌现： 过去三年，行业热点换了一轮又一轮，团队靠什么保持方向？ 蔡勋梁： 最主要的还是我们有一个大的共识：在这样一个剧烈发展变化的时代，模型能力是核心中的核心。ChatGPT 出现以来，整个 AI 领域虽然发展变化很快，但推动这一切的核心力量始终是智能主线的发展。所以我们始终关注智能主线，始终关注我们跟智能主线最前沿的核心差距在哪儿。 外界会做很多开放研究。在这件事情上，我们相对是比较聚焦的——这种聚焦本身也会带来资源效率上的提升。在这个基础上，我们优先考虑美团业务生态内那些重要的场景，在真实的问题里检验模型、锤炼模型。 智能涌现： 你当时真的相信用国产卡训练这条路一定能走通吗？ 蔡勋梁： 坦白讲，我们从一开始就没有认为这条路不通。这背后是技术判断——大模型训练虽然复杂，但它是一项比较明确的、工程属性比较强的技术工作，方方面面都是讲逻辑的，我们不认为代码之下还有什么是黑盒的、看不见的。 行业里认为不可能的事，我们反而觉得是我们的机会——把大家认为不可能的事做出来，就有新的机会。智能本身很神奇，每迈过一条水平线，都会让人惊讶；但获得智能的方式没那么神奇——它还挺工程的，既有科学（包括实验科学），也有工程，得踏踏实实地做。包括我自己在内，我们都是工程师。 智能涌现： 在坚持这条路的过程中，王兴发挥了作用吗？ 蔡勋梁： 当然。用国产卡训练，我们知道适配要花时间，会影响短期进展。这个问题，我们和包括王兴在内的管理层很慎重地讨论过，他们都是给了支持和信任的，这很重要。 王兴在AI上也花了不少时间。我觉得企业负责人不一定要成为AI专家，但需要知道自己想要什么。比如我们想缩小跟GPT的差距，就得看要做到那个水平，眼下最缺什么，先解决什么。 智能涌现： 管理层愿意给团队时间适配国产卡，会因此放宽对模型能力的要求吗？ 蔡勋梁： 那当然不应该。有一段时间，我们在编程上落后于国内前沿模型，就得讲清楚，具体差在哪儿，预计多久能补回来。 智能涌现： 技术路线上有分歧的时候，你们内部怎么做决定？ 蔡勋梁： 2024年准备做MoE时，我们已经训过千亿参数级的Dense（稠密）模型。做MoE得有一批新同学加入，但原来做Dense的工作也不能全停下来，这时候大家就有分歧。 我们做决定时以目标为先。当时主要的目标是做Scaling。手里就这么多算力，要把模型做大，是不是得让它每次只用一部分参数？大家都觉得是。那好，接下来的问题就是：现在就能开始做MoE吗？还有哪些问题没解决？ 当时业内对做MoE还没有共识。尤其是在国产卡集群上训这么大的MoE模型，我们没有任何经验可以参考。 智能涌现： 大家谈技术决策时常用一个“赌”字，毕竟押上的是算力和时间。 蔡勋梁： 我们内部叫“风险决策”。有些事，从共同的目标出发，就能推导出该怎么做。有时候，选A意味着什么，选B意味着什么，大家都清楚，但偏偏哪个方案都没有压倒性的优势。这时候就得有人做决定、承担风险，不然团队没法往前走。 很多时候，慢就是快。预训练时代我们的进展其实很快，因为有很多东西我们做得非常扎实、非常系统——有同学去跟行业交流，说在很长时间里，我们其实没有遇到过loss spike，直到开始训万亿参数的模型，训练才崩了。 智能涌现： 接下来提高模型的智能水平，你们最看好什么？ 蔡勋梁： 当下大家比较能达成共识的还是 RL scaling，这个是我们相信的，我们也在做。Loop 这类做法是模型效率层面的选择，不是智能发展的关键胜负手。 RSI 很关键，但它是另外一个维度的东西——如何用更先进和高效的方法提升模型能力，并且在每一次提升中，都努力加快下一次提升的速度。它可能是决定下一个阶段模型能力差距的关键要素。而且用模型来做 AI 研发的数据和环境，本身就是稀缺的。它们就在做模型训练的团队里面——我们应该迅速把自己的这些数据用好，回馈到自己的模型训练里，建立自己的反馈链路。 但要真正把它作为团队的重要工作，就不能只是在概念上说做了 RSI，要找到里面最本质、最重要的那个环节。 04 美团做大模型在押注什么 智能涌现： 美团在模型上怎么判断哪些方向值得跟进？ 蔡勋梁： 我们看两点。一是能不能提升模型的通用能力，比如编程，在数字世界里做很多事都用得；二是这件事对美团的业务有多重要。 我们得跟上智能主线的发展。将来美团的核心业务里有了新应用，或是有机会大幅提高效率时，我们希望自己的模型就能发挥关键作用。要是模型能力落后了一代，这个目标就很难实现。 智能涌现： LongCat主要服务美团自己的业务，场景比较垂直，为什么还要从头自己训一个通用大模型？ 蔡勋梁： 2024年我们就意识到，通用模型的能力每上一个台阶，就会出现很多新用法。太早把自己限定在一个垂直领域，偏离了智能主线，可能连美团自己的业务都服务不好。 智能涌现： 就拿客服来说，为什么不直接接入第三方模型？ 蔡勋梁： 比如有个用户打电话进来，说：“我的餐少了，怎么给我处理？”客服得在美团内部的业务系统里做一系列操作。一个模型不了解我们的业务，也没针对这些系统做过训练，很难一接进来就知道怎么操作。用户还会跟客服聊到住址、账号。出于隐私考虑，LongCat也得单独部署。 早期做客服，有些用户一听对面是AI，聊法就变了。他会想：“你是个AI，那我有对付AI的聊天方式。”我们就挑出人工客服处理得好的案例做后训练，再到线上反复检验。（注：2025年3月，王兴在业绩会上披露，美团业务的大模型接口调用量中，LongCat的占比已从2024年初的10%升至68%。） 智能涌现： 你们希望LongCat来帮助美团的消费者和商户完成哪些有价值的任务？ 蔡勋梁： 商户的经营系统有很大的革新空间。通过LongCat和妙手向商户提供的经营帮手Agent，与操作复杂的传统软件相比，更简单，也更智能，可以让商户把经营做得更好，让小微商户分享AI技术发展的红利。 在用户侧，我们希望LongCat能帮助用户完成繁琐的、消耗注意力的日常事项，未来能够成为用户长期信赖的生活助手。比如用户要安排一次聚餐或一次出游，我们希望LongCat忠实于用户意图，感知物理世界的实时状态，一步步自动完成搜信息、看评论、比价格、咨询服务、下订单等操作。这样，用户就可以将注意力释放出来，去关注那些带来美好体验的环节。 未来在商户和用户的A2A网络中，LongCat可以很好地支持并连接两端，在经营和消费领域提供专家支持，为供需提供最优匹配，成为两端都信任和依赖的忠实助手。 智能涌现： LongCat会一直开源吗？ 蔡勋梁： 只要条件允许，我们会尽量开源。我们从社区得到了很多帮助，分享模型和Infra方面的进展，也能收到专业反馈。 智能涌现： 往更远处看，你相信模型能力的上限在哪里？ 蔡勋梁： 很多团队说要触摸智能的上限，但我个人认为，智能是没有上限的——只有我们的理解能力有上限。到今天，我们没有看到这个发展速度变慢的任何迹象。 智能涌现： 那这条用国产算力训练的路呢？ 蔡勋梁： 我们期望下一个走通的团队出现得越快越好——这会给行业更多的信心。",
-   "published": "2026-12-29 19:24:46  +0800",
-   "source": "36氪",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "industry",
-   "level": "B",
-   "why": "国产算力成熟利好国内AI工具生态，但非直接机会",
-   "action": "无需行动，了解国产模型能力进展即可",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "神舞科技跨地域群体同步脑电超扫描系统正式发售",
-   "link": "https://36kr.com/p/4133140513679111?f=rss",
-   "summary": "当一场艺术演出被全国22个地区的参与者共同观看，当不同地域的脑电信号能够被同步采集，并与实验中的视听内容关联起来，一场跨越空间的群体脑科学实验便有了实现的可能。 2026年11月14日，在清华大学第三届艺术·心理·脑科学暨神经美学大会上，一场名为「天涯共此时」的大型跨地域超扫描脑电实验开展。 实验覆盖全国22个地区。会场内50余位参与者与全国各地的参与者佩戴神舞科技脑电采集设备，共同观看舞剧《妈祖》等视听材料。 神舞科技 跨地域群体同步脑电超扫描系统 将来自全国不同地域参与者的脑电数据、屏幕画面和现场音视频汇入同一时间轴，那些人与人之间肉眼看不见的神经反应，由此有了跨域空间、彼此连接的全新表达。 这意味着，研究者不仅能够在不同地域同步组织群体脑电实验，还能够将参与者的脑电活动与共同经历的视听内容建立时间关联，为后续研究保留更加丰富的实验数据。 针对多人、多站点、跨地域的群体脑电实验需求， 神舞科技推出的跨地域群体同步脑电超扫描系统 ，以 脑电采集硬件 、 跨地域同步技术 和 NeuroAI跨模态数据平台 为核心，为科研团队提供从信号采集、时间同步到数据积累、管理与分析的一体化解决方案。 01 完整系统方案：从脑电采集到跨模态分析，构建完成系统方案 群体脑电实验不仅需要采集多名参与者的脑电信号，还需要解决不同设备、不同地点之间的数据同步，以及脑电与视频、音频、实验事件等多模态数据的关联问题。 神舞科技 跨地域群体同步脑电超扫描系统 由三个核心部分协同组成： CORE 01 脑电采集硬件 提供 ND2、ND8 Pro、ND8 Ultra、ND32、ND64（更高通道支持定制） 多种脑电采集设备配置，同时支持 凝胶电极贴、凝胶电极空顶帽、干电极空顶帽、凝胶电极发带、自由配置电极线、多通道脑电帽（其他佩戴形式可支持定制） 等多种佩戴方式。科研团队可根据研究目的、实验规模与采集需求，灵活选择设备配置与部署方式。 支持多种脑电采集设备配置 CORE 02 跨地域同步技术 通过多设备无线同步、统一时间基准与网络数据回传，实现不同参与者、不同采集站点之间的同步采集。支持跨城市、跨省份部署，在遵从数据管理规范，生理数据不跨境传输的前提下，可实现全球部署，全球部署的数据本地采集本地保存。 跨地域同步技术实力 CORE 03 NeuroAI 跨模态数据平台 面向脑电及其他实验相关数据，提供数据积累、数据管理与数据分析能力。平台支持多来源、多类型数据的组织与关联，帮助科研团队持续沉淀实验数据资源，并开展进一步的数据分析与研究。 NeuroAI 跨模态数据平台 三个部分共同构成从 信号采集、跨地域同步，到跨模态数据积累与分析 的完整链路，提供一套能够支持群体实验开展与数据持续积累的系统解决方案。 结合线上连线与跨地域多站点采集能力，系统可适应 实验室集中采集 、 现场互动实验 以及 跨地域协同采 集等不同场景，支持科研团队根据实验条件灵活组织参与者。 02 真实项目验证：从千人级采集到跨地域科研，真实项目验证系统能力 一套系统的价值，最终要在真实场景中体现。从千人级群体脑电采集，到大型公众活动中的多人互动，再到全国多地协同开展的科研实验，神舞科技持续将群体脑电同步采集技术应用于不同规模和类型的实践项目。 案例一：神舞科技2026新品发布会——千人级群体脑电同步实测 2026 年 7 月 22 日，神舞科技以“千人群体脑电，共创 NeuroAI”为主题举办新品发布会。 活动联动北京主会场与中山、杭州、山东等多地分会场，线上线下共计约&nbsp;1000 名参与者参与。不同地域的参与者佩戴神舞科技脑电采集设备，在同一活动中开展群体脑电采集。 各地采集数据实时汇聚至北京主会场，并在统一时间基准下完成毫秒级同步。现场还将采集到的脑波数据转化为原创脑波音乐《神之舞》，让群体脑电信号以另一种形式呈现出来。 这次真实场景实践，验证了系统在千人级规模、多地域站点协同、设备组织与数据汇聚方面的综合能力。在此之前，全球同类群体脑电实验的最大规模不足50人；这一次，规模被扩大了20倍以上。 神舞科技2026年度新品发布会现场 案例二：B站超级科学晚——500人多人脑电互动实验 2026 年 10 月 31 日，神舞科技受邀登上 B站&nbsp;2026超级科学晚现场舞台，展示群体同步脑电超扫描技术。 晚会现场，500 名观众佩戴神舞科技脑机设备，参与睁眼-闭眼脑电对照、观看不同风格的 B 站视频、脑控打地鼠游戏对抗等互动实验。 现场大屏实时显示Delta、Theta、Alpha、Beta等频段的相对功率走势与群体平均活跃度，通过实时脑电展示了不同情境下的群体趋势与个体差异，把「记录—同步—分析」的整个过程摊开给观众看。 现场屏幕上还有一句话：一个人的脑电只是一个样本，一群人的脑电才是模型。对一场面向年轻人的科普晚会来说，这句话或许比任何参数都更直接地解释了群体神经数据为什么值得被采集。 2026年B站超级科学晚现场 案例三：清华神经美学大会——全国22地跨地域超扫描实验 2026 年 11 月 14 日清华神经美学大会上，由清华大学神经工程实验室组织的「天涯共此时」大型跨地域超扫描脑电实验开展。 实验覆盖全国&nbsp;22 个地区。会场内 50 余位参与者与全国各地的参与者佩戴神舞科技脑电采集设备，共同观看舞剧《妈祖》等视听材料。 神舞科技超扫描系统将群体脑电数据、屏幕画面和现场音视频汇入同一时间轴，支持实验过程实时打标、高光时刻捕捉与NeuroAI深度解析，并可导出打标数据、采集报告与 BDF 文件。 这次清华神经工程实验室组织的实验，对方案是一次来自科研一线的真实检验，同时也为探索群体审美体验、情绪响应及脑间同步现象提供了真实的数据基础。 清华神经美学大会现场 从千人级跨地域采集，到500人现场互动，再到全国22地协同开展的科研实验，三个项目从不同侧面验证了系统在大规模设备组织、跨地域同步采集与多模态数据应用方面的能力。 03 研究应用方向：从个体到群体，从同地到异地 当研究对象从单个个体扩展到多人，当实验范围从同一实验室扩展到不同城市，研究者能够探索的问题也随之拓展。 这些研究方向各有不同的实验设计和数据需求，但都可能从高质量、多参与者、可同步关联的实验数据中获得新的研究视角。 04：连接你、我、Ta 共探群体神经活动更多可能 从单人脑电到群体脑电，从单一信号采集到跨模态数据积累与分析， 神舞科技正以跨地域群体同步脑电超扫描系统和NeuroAI跨模态数据平台，拓展群体脑电研究的技术边界 ，让大规模、多地域、多模态的神经科学实验真正落地，让每一次实验产生的数据都成为持续积累的科研资源。 欢迎交流与合作 如果您的研究涉及 脑电超扫描、多人脑电同步采集、跨地域实验、多模态生理信号采集 ，或 正在探索群体神经数据的积累与分析 ，欢迎与神舞科技交流，共同探索群体脑科学研究的新方向。",
-   "published": "2026-12-29 19:07:11  +0800",
+   "title": "200元/盒的国产流感新药，比想象中降价更快",
+   "link": "https://36kr.com/p/4134576327943681?f=rss",
+   "summary": "文丨 刘凌果 胡香赟 编辑丨 海若镜 国产流感新药，集体降价了。 这个流感季，不少流感患者和提前备药的用户都注意到，济川药业的玛硒洛沙韦片（“济可舒”）、众生药业的昂拉地韦片（“安睿威”）、青峰医药的玛舒拉沙韦片（“伊速达”）3款去年才上市的国产流感特效药，迎来价格“大跳水”。原本300元以上的初始定价，如今在电商上最低130元就能到手。 而它们对标的罗氏进口“流感神药”玛巴洛沙韦（下称“速福达”），即便进医保后，往年也要卖到200多元一片，还曾频频断货，今年在部分电商渠道的售价也已降至160多元。 这批新型流感特效药，多数以全病程只吃一次，且起效速度快为最大卖点，不需要连续服用一周、缓慢康复。对于饱受高烧折磨的患者而言，这颇具吸引力。 定价策略上，创新药以高价上市，再通过医保目录谈判准入，伴随市场扩容主动降价，本是合理操作，奥司他韦也经历过类似路径。但新品仅上市一年就打起“价格战”，即便部分从业者也感到惊讶，“我本以为会在3、5年后”。 不过，降价尚未给国产流感特效药的销售额带来大幅增长。36氪从知情药企人士处了解，今年流感季，部分国产流感特效药的销售表现虽有起色，但整体不尽如人意。 11月底，健康元证券部工作人员也曾向媒体表示，旗下流感特效药玛帕西沙韦“壹立康”尚未实现大规模销售。 “提升节奏是渐进式的，国产新药尚处在市场培育期。”众生药业表示。 “价格战”，为何短期收益有限 今年的流感季不似往年来势凶猛，或也是影响国产流感特效药放量的因素之一。据中国疾控中心12月24日最新披露数据，南方省份流感病毒检测阳性率仍在上升，北方省份已呈现下降趋势。 从市场维度，如今，市面上的特效药选项非常丰富，新药、老药并存。凭借着效果优势，新药的市场渗透率持续增长。据征祥医药招股书，2023年至2025年间，“速福达”等新药在抗流感病毒治疗及预防药物市场的销售额比重由不足7%提升至约24%。 这种情况下，比“速福达”便宜、比奥司他韦方便，是国产流感特效药试图占据的生态位。但“速福达”已上市5年，医患用药习惯养成、品牌培育、临床口碑等都非一日之功。降价，是国产新药短期内能打出的最直接的一张牌。 以院外零售渠道为例，在平台补贴、优惠券等加持下，流感特效药在线上电商平台的售价通常整体低于线下药房的价格体系。36氪统计发现，今年，国产流感特效药在线下药店零售价虽保持在170-200元的区间，但电商渠道的到手价已能低至130元左右。 某电商平台国产流感新药销售页面（图源：36氪截图） 同时，令人意外的是，罗氏的“速福达”也开始降价。36氪注意到，目前，虽然药店定价还维持在230元左右的高位，与往年无异，但在部分电商渠道上已经能买到169元的“速福达”。 两者的最小价差仅剩30多元。这种情况下，国产新药“价格牌”的分量也显著降低。 所以，在部分电商平台热卖榜上，同类产品对比，卖得最好的仍然是“速福达”。例如，过去一个月，“速福达”在京东流感用药热卖榜上依旧位居首位。另据京东买药秒送数据，12月上半月，国产流感特效药成交额环比增长32倍，但考虑到历史基数较小，这尚不能说明已稳定放量。 如果国内厂商进一步拉开价差，“以价换量”的空间又将如何？ 北京中医药大学卫生健康法治研究与创新转化中心主任邓勇认为，流感药物作为季节性急用药，“疗程短，又是单次用药，不像慢病药可以靠患者长期、反复购药来拉动销量，降价的弹性会有限。” 况且，当年，奥司他韦的价格也是在大批仿制药上市、历经多轮集采后，才降至如今十几元一盒的水平。对于尚处于市场培育期的国产创新药而言，药企得兼顾研发投入的回报，在销量增长尚不确定的情况下，短期内大幅降价的动力并不强烈。 降价之外，如何突围 随着“一次用药”市场的扩容，在价格攻势外，国内流感药企也尝试从渠道拓展、适应证扩围等方向寻找增量。 首先，进入医保带来的院内放量是一大看点。 2025年底，众生药业的“安睿威”、青峰医药的“伊速达”两款产品同时进入医保，在院内市场取得一年左右的领先优势。 今年的医保谈判后，健康元的“壹立康”、济川药业的“济可舒”也被纳入医保。至此，国产流感特效药的主要竞争者基本全员进入“医保模式”，后续院端放量值得期待。 国产抗流感创新药获批及医保进展 与此同时，近年来，流感药更大的销售阵地也在向院外零售端转移。随着互联网医疗兴起，居家检测、线上问诊、即时配送等服务也正成为医药电商平台的“标配”。据中康CHIS数据，今年上半年“速福达”在院外渠道销售额占比已升至83.1%。 于新药而言，患者青睐院外购药渠道，这有利于其借助电商更快打开市场，面向全国铺货；同时，流感治疗即时用药的特点，更考验药企在线下药店端的铺货能力。 “现在比以前好多了，很多人知道流感要早诊、早治。”首都医科大学附属北京佑安医院呼吸与感染性疾病科主任医师李侗曾提到。随着患者意识的提升，相较于快递隔日达，半小时送药上门，一定程度上更契合患者的购药需求。 为此，多家国产药企表示没少在线下铺货上下功夫。多家国产药企人士分别表示，过去一年，所在企业开展了大量店员培训工作；对已铺货门店提供动销支持。 据前述人士观察，今年在北京等流感较早起势的城市，公司相关产品院外销量增长较快。不过，由于留给药店的毛利空间不大等因素，目前一些连锁药店引进新品的意愿仍不强。这也是许多药店还不见国产新药踪影的原因之一。 近期，36氪在北京市朝阳、海淀区随机走访了金象大药房、海王星辰健康药房等八家连锁、单体药店。其中，仅三家药店有“伊速达”在售，另有一家有“济可舒”在售。 渠道之外，从服务环节入手也是一种思路。 李侗曾提到，目前仍有不少患者未能及时接受抗病毒治疗，主要是因为不确定自己是否“中招”。“核酸是首选，但很多社区医院没有，无法就近检测，去大医院又麻烦。”而自行购买抗原试剂检测，可能因假阴性而耽误治疗。 由此，部分药企选择从更早一步的流感检测环节切入。今年7月，青峰医药旗下科睿药业与圣湘生物签约，计划在基层诊所、药房等推广流感核酸快检，相关设备最快12分钟出具结果，耗时与居家抗原检测相当。 更进一步的增量，来自适应证拓宽。 眼下，去年上市的四款国产新药，尚无一款获批用于12岁以下儿童。而儿童是流感高发人群，对用药便利性的需求也更为突出。目前，奥司他韦是儿童抗流感治疗的一线用药，但长期服用的方式对小朋友并不友好。李侗曾也提到，儿童用药尤其讲究服用方便，剂型最好是颗粒剂、混悬剂，“尤其是水果味儿的”。 在这方面，“速福达”又已抢先一步。今年3月“速福达”全程一次的草莓味干混悬剂，适用年龄已从5岁下探至1岁。 国产玩家也在加速追赶中。瞄准2至11岁儿童，青峰医药、征祥医药开发的干混悬剂均已申报上市，众生药业的昂拉地韦颗粒已进入优先审评。照此进度，若能赶在明年流感季前获批上市，儿童剂型也可能为国产新药带来一波增量。 竞争仍在持续，从价格、渠道到适应证，新入局的国产药企们，还在找各自的位置。谁能率先将产品优势转化为实打实的业绩，后续才有机会在这个百亿市场中真正站稳脚跟。这仍有待检验。",
+   "published": "2026-12-31 11:43:32  +0800",
    "source": "36氪",
    "biz_tags": [
     "industry",
@@ -82,43 +14,43 @@
    ],
    "category": "other",
    "level": "B",
-   "why": "脑科学硬件与短剧/AI工具/知识付费均无关",
-   "action": "忽略，不投入时间",
+   "why": "医药行业动态，与三大业务无关",
+   "action": "无需行动，直接忽略",
    "opportunity": "无",
    "risk": "无"
   },
   {
-   "title": "Seedance2.6 测评｜完整版比Flash贵160%，但我们实测发现文戏根本不用花这笔钱",
-   "link": "https://36kr.com/p/4133103957550852?f=rss",
-   "summary": "引言｜AI视频越来越能打了，钱包还撑得住吗？ 两个人物凌空跃起，在高速移动中完成近身搏斗，镜头跟随着人物翻转、推进，拳头落下的瞬间，衣物、头发甚至空气中的尘土都随之发生变化。 这样的画面，放在一年前，可能还需要创作者反复生成、逐帧筛选，再通过后期剪辑勉强拼凑出来。如今，它已经成为各家AI视频模型发布时的保留节目。 视频来源：即梦AI官网https://jimeng.jianying.com/tools/jimeng-seedance-2-6? 最近，字节跳动带着新一代视频生成模型Seedance 2.6和轻量版Flash同时登场，在高动态表现、画面美感和指令遵循上进一步升级，也给创作者出了一道选择题： 贵了160%的完整版，到底值不值得买单？ 36氪AI测评独家梳理了抖音、B站和小红书三个平台的4,258条公开评论， 发现近四成评论直接提及2.6的评论同时提到了上一代2.5或老对手可灵，价格与积分相关的讨论量更是画质的近两倍。 显然，当各家AI视频模型都能拿出几支惊艳的电影级样片，普通用户也开始关心，每多花一块钱，究竟能换来多少肉眼可见的进步？ 这一次，我们想把Seedance 2.6和它的Flash版本放在同一张考卷上，看看完整版究竟贵在哪里，又有哪些钱，普通人其实可以省下来。 近四成核心评论都在比 2.5 和可灵：老用户最关心的不是新卖点，而是值不值得迁 一款新模型发布后，用户最关心的是什么？ 是画面更高清了，人物更逼真了，还是终于能拍出一场像模像样的动作戏了？ 翻完这次Seedance 2.6的评论区，我们发现，很多人上来就问了一个更加直接的问题。 「和2.5比，到底强在哪儿？」 在AI模型竞争分外激烈的今天，每一款新产品都需要在某方面明显强化来确认自己的产品地位。 这次，36氪AI测评共整理了抖音、B站和小红书三个平台的4,258条公开主评论，其中抖音2,608条，B站1,448条，小红书202条。考虑到部分评论仅针对视频剧情、创作者本人或其他AI产品展开讨论，我们进一步结合原帖标题与评论正文进行筛选，剔除重复文本及部分明显的推广信息，最终得到230条直接提及2.6版本的核心讨论样本。 在230条核心评论中，有50条同时提到了2.5版本，占21.7%；44条提到了可灵，占19.1%。换句话说，在这批直接讨论Seedance 2.6的评论中，平均每五条就有接近两条提到了上一代产品或主要竞品可灵。 在B站的评论区，一位用户提到，自己重新使用了此前在2.5上测试过的提示词，却发现2.6的生成结果出现了人物形态异常；也有用户对升级给出了超高评价，认为2.6对情绪描述的理解更加细腻，甚至可以直接通过类似小说的文字描写，引导画面中的人物完成从平静到情绪崩溃的表演。 这组反馈背后，有一个值得关注的变化。 对于已经使用过多款视频模型的创作者来说，他们手里往往有一套经过反复调试的提示词、一批熟悉的人物参考素材，甚至已经形成了相对固定的创作流程。 新模型想让他们迁移过来，除了拿出更加惊艳的官方样片，还需要证明一件事： 把我昨天交给2.5的工作，今天交给2.6，它能完成得更好吗？ 46.7% 聊Flash 的人都在算账：实测 15 秒家庭剧，便宜版本反而会切镜头 “只做家庭剧是不是用Flash版本够了，都没啥大动作？” 在整理Seedance 2.6的用户评论时，一位抖音网友提出了这样一个问题。 这或许也是不少AI视频创作者的共同困惑。平时拍的霸总短剧、家庭伦理剧，最激烈的动作可能就是男女主角吵架时摔个杯子，真的有必要为模型的高动态表现多花一笔钱吗？ 36氪AI测评对三平台4,258条公开评论进行筛选后发现，在230条直接提及2.6版本的核心讨论中，有37条涉及价格、积分与性价比，占16.1%。而在15条明确提到Flash的评论中，有7条同时讨论了使用成本，占46.7%。 虽然Flash相关样本量还比较小，但用户的需求已经相当具体。大家想知道，价格降下来了，AI的演技会不会也跟着打折？ 为了看看两个版本的演技究竟差了多少，36氪AI测评团队给它们安排了一场相当有中国特色的家庭戏。 这场戏的难点在于，怎么让AI演出一个明明有很多话想说，却什么都没说出口的中国妈妈。 两条视频都是15秒，但看完之后，最让我们意外的反而是Flash。 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Seedance2.6完整版生成 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Seedance2.6 Flash生成 先看2.6完整版。 整个15秒，镜头基本固定在餐桌侧面，母女二人始终同时出现在画面中。听到女儿的决定后，母亲手中的筷子停在半空，短暂对视后又低下头，继续给女儿夹菜。整个过程自然又克制，嘴上说不出口的关心，最后还是落在了筷子上。 再看Flash。它居然主动给这场戏加了一组反应镜头。 通过双人镜头与母亲近景的切换，放大了母亲欲言又止的神情，反而更有短剧的戏剧张力。镜头从母女同框切换至母亲的正面近景，将她抬眼、停顿、垂下视线的细微表情一一放大，随后再切回双人镜头。短短15秒，Flash通过三段镜头的切换，让母亲欲言又止的情绪更具感染力。不过，Flash在切镜后也暴露出一些问题，母亲夹菜的动作衔接略显生硬，手部和餐桌上的道具出现轻微形变。 但如果只看人物有没有把这场戏演明白，Flash交出的答卷已经相当不错。甚至对于习惯刷短剧的观众来说，Flash主动切换到母亲近景的处理，更容易让人迅速进入剧情。 所以，回到那位抖音网友最初的问题，只做家庭剧，Flash够用吗？ 就这轮实测而言，我们的答案是，够用。 如果你平时主要制作双人对话、家庭短剧、情感故事或者剧情类自媒体视频，完全可以先从Flash开始。它已经能够完成基本的人物互动和情绪表达，甚至还能顺手替你做一部分分镜设计。 动作戏逐帧拆解：Flash靠氛围出片，2.6完整版贵在动作逻辑不穿帮 如果说上一场家庭戏，Flash还能和2.6完整版打得有来有回，那么当我们把餐桌换成雨夜街头，把夹菜换成高速追逐，两个版本的差距就开始显现了。 在36氪AI测评筛选出的230条核心评论中，有19条涉及打斗、动作、物理表现与运镜，占8.3%；另有20条涉及画质、清晰度与分辨率，占8.7%。 一位B站用户在体验Flash后提出了这样的疑问：“我怎么感觉我用2.6的Flash版本跑的好模糊啊，尤其是奔跑中的画面。” 为此，36氪AI测评给两个版本安排了一场10秒钟的雨夜追逐戏。 一名身穿黑色外套的女性在暴雨中的夜市奔跑，身后有两名追赶者。她需要侧身避开迎面驶来的摩托车，翻越水果摊附近的障碍物，撞倒一排塑料筐，最后踩过地面的积水继续逃跑。 先说结论，Flash给这场追逐营造了氛围感和电影感。但如果落在女主的行动轨迹和动态表现上，2.6完整版的优势就明显多了。 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Seedance2.6 Flash生成 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Seedance2.6完整版生成 先看Flash。 低机位、车灯逆光、背景虚化、慢动作水花，几个最容易出片的元素一个都没落下。但开头近3秒的腿部特写，占掉了整条视频近三分之一的时间，追赶者的位置和距离始终交代不清。女主角翻越障碍的动作虽然漂亮，落地后的碰撞和塑料筐翻倒的过程却相对模糊。 完整版的优势，在第3—6秒尤为明显。 女主角侧身躲过摩托车，翻越水果摊旁的障碍物，黄色塑料筐随之倾斜、翻倒。镜头转向正面时，身后的追赶者再次入画。短短几秒，人物的行动轨迹、物体的受力反馈以及追逐双方的位置关系都交代得十分清楚。 我们可以看出来，在这组测评中，两个版本最明显的差异，出现在它们对动作戏的处理思路上。 Flash很擅长挑出最有视觉冲击力的几个瞬间，2.6完整版则更愿意把动作发生的前因后果交代清楚。 单秒 2.6 元，比Flash贵 160%：一套混用方案，1 分钟短片直接省下 46.2% 拍完两场戏，我们决定算算账了。 现在用AI拍一条视频，到底有多贵？ 以此次36氪AI测评原创实测的15秒家庭剧为例，同样是720P分辨率，Seedance 2.6完整版消耗390积分，Flash消耗150积分。按照1元人民币兑换10积分计算，分别需要39元和15元。 换句话说，完整版每生成一秒视频就要花掉2.6元，价格是Flash的2.6倍。 Note：统一采用720P分辨率下15秒视频的消费端生成价格，未计入额外会员折扣及重复生成成本。 如果把老对手可灵4.0也拉进来，这笔账就更有意思了。 36氪AI测评对比了两家平台在相同分辨率、相同生成时长下的价格后发现，用Seedance 2.6 Flash的钱，已经可以用上可灵4.0的完整版了。尤其是对于需要频繁试错、批量生产素材的AI短剧和自媒体创作者来说，每秒一两元的差价，乘以几十个分镜、几轮重复生成，最终可能就是几百甚至上千元的制作成本 结合前面两组实测，我们更推荐普通用户采用混合创作的方式。日常对话、情绪表达、分镜试拍交给Flash，涉及复杂动作、多人交互和物理碰撞的关键镜头，再切换到2.6完整版。 假设一分钟的短片中，45秒文戏使用Flash，15秒动作戏使用完整版，一次生成的总成本就能从156元降至84元，直接省下46.2%。 毕竟，拍电影讲究把钱花在刀刃上。到了AI时代，这条经验依然适用。 结语｜Seedance 2.6最大的惊喜，居然是便宜的Flash 如果在这次测评之前，让我们猜猜Seedance 2.6和Flash的差距，我们大概会觉得，一个负责出精品，一个负责打草稿。 但拍完两场戏，我们对Flash有点刮目相看了。 15秒的家庭剧里，它知道什么时候该给母亲一个特写；10秒的雨夜追逐中，它也知道怎么利用车灯、雨水和低机位。 Seedance 2.6 Flash已经具备独立完成部分短视频创作的能力，而完整版的核心竞争力，则在于处理复杂动作、空间关系和物理反馈。只不过，160%的价格溢价，并没有在每一场戏里都体现出相应的优势。 那么，谁值得为这次升级买单？ 对于刚入门的AI玩家、剧情类自媒体博主，以及以日常对话为主的短剧创作者，Flash已经值得作为主力工具尝试。它在镜头设计和情绪表达上的表现，甚至超出了我们对轻量版的预期。 对于动作短剧、影视预演和复杂广告片的创作者，完整版更值得投入预算。尤其是当一个镜头里同时出现多人追逐、障碍物碰撞和连续运镜时，它对动作逻辑的把控更有优势。 至于已经用惯了Seedance 2.5或可灵4.0，手里也有一套成熟创作流程的用户，我们建议再等等，没必要急着换主力模型。 以目前每秒2.6元的价格，完整版还需要用更高的成片可用率和更少的返工次数，证明自己的溢价合理。 这或许也是今天AI视频模型竞争中一个越来越值得注意的变化。当各家模型都能拍出让人眼前一亮的电影级画面，用户也开始从围观技术进步，转向认真计算自己的创作成本。 &nbsp;",
-   "published": "2026-12-29 18:20:43  +0800",
+   "title": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+   "link": "https://36kr.com/p/4127139571833353?f=rss",
+   "summary": "文｜兰杰 编辑｜乔芊 36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。 据创始人刘亦周介绍，此轮融资主要用于拉升产能。二者的合作体现为，阅文提供IP与移动端发行渠道，背后工作室负责内容制作与Steam平台的发行、运营。 对于阅文来讲，选中背后工作室，是因为后者的游戏基因，以及在互动影游30多款不同类型的项目积累。 一个判断是，强用户留存和高付费，需要更贴近传统游戏的交互形式撑起来，只是在影视内容中插入一些二选一的选择，并不能有效拉升留存和付费，甚至可能反过来影响观看体验。 背后工作室创始人刘亦周2008年进入游戏行业，曾在老牌游戏公司第九城市任职，2014年开始创业做手游，曾作为制作人产出过《仙境传说》《我叫MT》等多款流水过亿的手游项目，&nbsp;2023年底转向互动影游赛道。公司现有正职员工10人，预计年底开始进行团队扩充，吸纳更多既懂游戏又懂AI的人才。 春节期间Seedance2.0的出现，几乎在当月就颠覆了短剧行业。但在互动影游从业者的视野里，直到快年中的时候，AI互动影游作品才开始起量，其中多是短剧公司在做。期间许多公司将互动影游视为另一种形式的短剧，走低成本以量取胜的路径，这类产出大多被粗暴地填充进Steam里，然后淹没在海量游戏中——红果上行得通的方法，在流量逻辑完全不同的Steam上难以复刻。 在这种错位中，背后工作室率先突围。 今年9月，背后工作室出品的AI互动影游《幸存者笔记》在Steam平台上线，随后的两个月中，这款影游用户平均游戏时间超过11小时，流水超150万元，回本并盈利。 在此之前，公司已有恐怖题材《背后》系列、悬疑题材《天平游戏》系列两大真人互动影游作品。目前两个系列的最新作品也已经在筹备中。 对于公司来讲，AI确实提升了效率与产量，但刘亦周并不认可只用AI降本的逻辑——“重要的是你要做一个怎样的项目，给到怎样的用户，而不是单纯降本。”AI带来的惊喜是让刘亦周可以尝试更多的题材，譬如此次与阅文合作、改编的首个IP，就是包含机甲元素的奇幻题材作品，区别于Steam上海量的男频内容。 机甲元素的游戏，在Steam上已被验证过。无论是《高达》系列还是《泰坦陨落》系列等游戏。只是机甲元素在视觉上的呈现，在传统游戏研发中，是一项非常艰巨的工作，“机甲模型的面数动辄数百万面，还要做到多单位同屏”刘亦周介绍，“做出来手机上也跑不动。” 而AI的出现，让这一题材的潜力得以进一步释放。 押注差异化且有商业潜力的赛道，一直是背后工作室能留在牌桌上的重要原因之一。 另一个原因是，背后工作室始终坚持“小步快跑”的策略——控制单部作品的成本在百万元以内，同时维持上新速度。 真人时代，背后工作室靠6个人，就可以做到每月上新一部内容。迈入AI时代，在人员规模不变的情况下，截至12月，公司已经上新了16部AI影游作品，5部真人影游作品。 与之相对应，背后工作室今年的收入实现翻倍。 获得阅文的IP以及资金加持之后，刘亦周透露将在2027年上半年，上线2款IP作品。 一款是已经提到的，机甲IP，核心玩法是ARPG的大型AI互动影游。 另一款则是目前没人尝试过的MMORPG玩法的半开放世界大型AI互动影游。 如今几乎所有互联网大厂都在AI互动影游赛道上有动作。前不久的2026火山引擎FORCE原动力大会上曾分享过一个信息，2026年国内市场有望突破十亿级。 字节的番茄系已经划分出一个小团队负责相关业务，并在番茄小说、红果短剧的信息流里上线少部分AI互动剧试水。今年10月，抖音集团短剧版权中心还发布了《互动剧与互动影游合作意向征集》。腾讯旗下的光子工作室群，在11月24日推出“造化工坊”平台，截至12月1日已上线661款互动影游作品，覆盖恋爱、悬疑、科幻、古风等题材。他们希望AI时代的互动影游爆款，可以出现在自家平台。 前AI时代，真人互动影游《盛世天下》是国内赛道的“天花板”，全系列累计销量已突破600万套，一度登顶中国大陆及港澳台、韩国、新加坡等6个地区App Store付费榜。 爆款的出现，往往代表着赛道的爆发。在刘亦周的预测中，这一时间节点会在2027年下半年。 刘亦周 认为AI时代游戏的终极形态，是电影《头号玩家》中描绘的景象， 这也是背后工作室的最终目标。此前，早在2017年的时候，刘亦周就出品过类似开放世界的项目《Block》。在那之前，背后工作室希望能在2027年先打造出&nbsp;“AI时代的《盛世天下》”。",
+   "published": "2026-12-30 14:50:50  +0800",
    "source": "36氪",
    "biz_tags": [
     "industry",
     "ai_tools"
    ],
    "category": "short_drama",
-   "level": "S",
-   "why": "文戏短剧用Flash可省60%成本，直接降本",
-   "action": "用Flash实测15秒家庭剧对比完整版效果",
-   "opportunity": "文戏短剧成本降60%提升利润率",
-   "risk": "Flash切镜头问题需验证"
+   "level": "A",
+   "why": "AI互动影游成新赛道，Steam变现路径可借鉴",
+   "action": "研究《幸存者笔记》玩法与Steam发行策略",
+   "opportunity": "AI互动影游低成本高留存变现",
+   "risk": "Steam流量逻辑与短剧平台不同，照搬会失败"
   },
   {
-   "title": "玩家不按剧本走，AI游戏怎么接招？",
-   "link": "https://36kr.com/p/4133022027245058?f=rss",
-   "summary": "最近，美国和日本的Google Play「图书与工具书」分类畅销榜上，出现了一款有点难归类的应用。用户点进去，可以带兵打仗、上恋爱综艺，还可以当一回CEO，追着客户讨货款。 这款应用叫「WorldOS」，背后的开发商是美国创业公司Entropia。WorldOS把每部作品称为一个「世界」，创作者设定人物和规则，玩家说出自己想做什么，AI负责推演后果。 据SensorTower等平台数据推算，仅上线数个月，WorldOS年化营收便已经达到了千万美元水平。其中，日本是WorldOS表现最为突出的市场之一。 有意思的是，在不少AI娱乐产品还围绕着虚拟角色和情感陪伴做文章时，WorldOS已经把经营模拟、历史推演、恋爱综艺等看似没什么关联的内容，装进了同一个App里。 01. 预算不够，我去催了笔货款 打开WorldOS，首页的「Worlds」栏目里有恋爱、历史、战争、策略、奇幻、桌游等各类题材。挑一个世界，选好身份，就能开局。 我选了《经营模拟》，当了回CEO。刚上任就碰上研发项目超支，财务总监不肯再追加投资，运营总监又催着修设备。秘书提醒我，钱只够救一头。 《经营模拟》开局时，玩家可以选择公司所在的行业。图源：WorldOS 试玩截图 我跳过系统给出的四个备选方案，给拖欠了三个月货款的客户开了个条件：本周结清，让利两个点；经AI推演，三天后，钱到账了。我拿这笔钱先修设备，余款留给研发部门搭一条试验线。 玩完《经营模拟》，我又在「最多回合」榜上翻到了《换乘恋爱模拟器》。四对分了手的恋人住进同一套公寓，白天要装作初次见面，晚上可以给心动对象发匿名短信。 《换乘恋爱模拟器》里，嘉宾们得装作不认识自己的前任。图源：WorldOS 试玩截图 我给女嘉宾取名林夏，替她选了个秘密——和前任还在联系。进门前，节目组问她，要不要剪断象征旧情的红线？我可以直接点选，也能自己写一段回答。此外，进公寓后还能用虚拟手机找嘉宾私聊，流程过程中的自由度很高。 玩家可以为角色选一个秘密，也可以自己写。图源：WorldOS 试玩截图 我本来打算多试几款，结果一款玩下来，几个小时就过去了。 管预算、发短信，十几年前的游戏就能做。换成AI，有什么稀奇？ 对我来说，差别就在那笔货款上。游戏让我在修设备和保研发之间做取舍，我却能跳出选项，先去催款。反过来，没主意时，我也可以跟着提示往下玩，不必每个回合都自己找话题。 当然，让AI接一句话容易，指望它记住一笔旧账就难多了。拨款时，我和研发部门约好下个季度验收，次品率降不下来就停掉项目。到时候，游戏还记得这个约定吗？ WorldOS允许作者把重要设定写进世界规则，等剧情里出现关键词时，再把相关条目发给模型。玩家临时定下的规矩能管多久，光看开局还很难判断。 02. 玩家多玩一轮，作者能赚多少？ 之前在WorldOS上挑选作品试玩时，我习惯先看看「最多回合」榜，原因很简单：大家愿意花时间玩的作品，大概率差不了。 不过在体验过后，我又翻了翻WorldOS的创作者分成规则，发现「玩家多玩一个回合」，还关系到「创作者能赚多少钱」。 按平台的分成规则，玩家用「电量」支付每一回合的费用。付费玩家消耗的电量，有一部分会计入创作收益。遇到几经改编的作品，除了当前版本的作者，之前的改编者和原作者也能分到钱。 玩过几款作品后，我也想试试自己创作。「创建世界」页面列出了空白世界、架空历史、跑团等模板。往下翻，刚刚玩过的那档恋综也在其中，可以直接拿来改编。 可以从空白世界起步，也可以选用现成模板。图源：WorldOS 创建世界页面 要是从头做一个呢？ 我试着在纸上写了个叫《末班车》的故事。 末班车就要开了，两个人来认领同一把黑伞，一个站在失物招领处的窗口，一个打来电话。只有失主知道，伞套里藏着两张旧车票。 写到这儿，我发现得单独给免提键加条规则。万一值班员开了免提，电话那头的人说出车票的事，窗口的人也就知道了答案。再问一句「伞套里有什么」，可就分不出谁是失主了。 搁在一篇小说里，作者大可以让值班员老老实实接完这通电话。换成玩家坐在窗口后面，谁知道他会按哪个键？ 作者得换着法子试玩，才能发现这些漏洞。作者自己玩过多少回合，甚至也列入了WorldOS的作品评价标准。想拿到代表制作投入的「匠心」标记，作者本人得先玩够规定的回合数，作品再热门也不例外。 相比之下，给《末班车》加个倒计时就简单多了。 在WorldOS的App市场里，时钟、聊天窗口、角色状态和任务面板都可以单独安装。36氪体验时，「时间」和「聊天」这两个模块各有数万个世界在用。&nbsp; 同一套时钟、聊天和角色状态组件，可以装进不同的互动世界。图源：WorldOS App 市场 同一套时钟模块，装进恋综模拟器可以用来安排约会，装进策略游戏可以用来推算行军要花几天。这便是平台设定的巧妙之处：尽可能让模块以最容易理解的形态，面向创作者和玩家。 据36氪了解，WorldOS社区已经积累了数千个可复用模块和数万张原创地图。对业余作者来说，这些现成的东西能给下一部作品省下多少工夫，直接影响这门副业划不划算。 在TikTok上，有人分享了自己靠搭建互动世界赚取分成的经历。据了解，部分世界创作者的月兼职收入已经达到数千美金。 比起个别作者的账单，收入中位数更能反映普通创作者的处境。当然，对于上线不久且处于高速增长阶段的WorldOS来说，一切才刚刚开始，但仍然可以从过往的UGC平台中看出其发展潜力。 以Roblox披露的数据为例，截至2025年6月底的一年里，数万名创作者通过开发者兑换计划拿到了超过10亿美元，个人收入中位数为一千多美元。 据36氪观察，相比老牌平台，以AI Native身份异军突起的WorldOS，有着自己独特的护城河，而这条护城河很可能就藏在其创作者社区里。同行可以做出相似的编辑器，但要让一批作者愿意把自己的作品交给别人改，改完还能一起获得收益，就得靠一部部作品慢慢积累了。 目前还很难判断，有多少作者能在WorldOS上获得一份稳定的副业收入。对平台来说，按回合分成还有个微妙之处：付费玩家多玩一轮，作者多一笔收益，平台也多一笔成本。 03. 从「下一回合」到「无限娱乐」 一部网文写到大结局，之后再有多少读者付费，作者都不用重写最后一章。可在WorldOS里，哪怕所有人从同一个开头玩起，几轮之后，平台就得根据每个人的选择分别生成回复。 据36氪了解，WorldOS的核心玩家平均每天在平台上花数小时。其间需要调用多少次模型、每次要带上多少前情，都会影响平台的推理成本。 在WorldOS上体验不同内容，同样点一次「下一回合」，跟一个角色聊天，通常要比推演一场多方参与的战争便宜。选定世界和模型后，每回合扣除固定电量，平台根据实际推理成本每天更新价格。除了按月订阅，玩家也可以单买电量包，少数重度玩家单月在平台上的花费可达数千美元。 按回合收费，平台和玩家都好算自己的账。比如在恋综里，我只是好奇另一位嘉宾怎么看林夏。单为问这一句，值得再花一回合的电量吗？ 可有时，随口多问的那一句，恰好能让故事拐个弯，这也是所有剧情类玩法最有趣的部分。 要让玩家实现「想问就问」，平台得先把每一回合的成本降下来。据了解，Entropia两位创始人分别是Sophia He和Hank Zhao，其中Sophia He多次参与AI领域项目研究，在斯坦福大学期间师从Michael Bernstein教授。几年前，Bernstein教授参与的「斯坦福小镇」研究，就曾实现让25个AI角色在一座虚拟小镇里生活、交往；Hank Zhao本科毕业于滑铁卢大学数学系，曾在高盛投资银行部工作，也是一位技术驱动型创始人。所以早在产品上线前，WorldOS团队就开始自研小模型，最终目标是在保证可玩性的前提下，让免费用户也能不限次数地玩。 当然，推理成本降下来，还意味着另一种玩法有了落地的可能。联合创始人Sophia He曾在X上谈到：大语言模型的调用成本在下��，叙事能力也在增强。随着智能体式编程（agentic coding）能力的提升，AI还能自主编写、运行和调试代码。按照团队的设想，未来AI可以根据玩家的操作实时改写游戏代码，让一段对话变成一个可玩的3D世界。 假如我在《经营模拟》里开的是一家汽车公司，研发部门拿来了一款新车的设计方案，但我怎么看都觉得不满意，干脆决定自己动手改。 这时，AI能不能现场生成一套汽车设计工具，让我调整车身造型、更换发动机，甚至开着刚刚设计好的车去赛道上跑两圈——原本我只是经营一家汽车公司，最后却在里面玩起了赛车游戏。 这种「让AI跟着玩家的每一步操作实时写代码」的操作，目前还只是设想。WorldOS扩充玩法的第一步很务实，先把独立开发者做好的游戏引进来。平台新开了Games专区，独立开发者可以通过MCP向WorldOS的Games专区提交网页游戏，使用平台提供的存档、排行榜和成就系统。 那么当AI能够不断拓展一个世界的玩法时，WorldOS所能承载的娱乐内容，又会有怎样的边界？ 在深度体验游玩和创作过程，并研究了平台收费模式后，我们发现WorldOS想做的或许是「无限娱乐」。这里的「无限」，既可以理解为同一个世界中不断生长的剧情和玩法，也可以理解为创作者基于同一套工具，持续创造出不同形态的娱乐内容。 从互动叙事到经营模拟，到如今引入的各种独立游戏玩法，WorldOS正在尝试将更多娱乐形态纳入同一个平台。对WorldOS而言，接下来值得观察的，或许是其积累的创作工具、可复用模块和创作者社区，还能孕育出多少种此前未曾出现过的娱乐体验。",
-   "published": "2026-12-29 17:45:00  +0800",
-   "source": "36氪",
+   "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+   "link": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
+   "summary": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50% #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "published": "Thu, 31 Dec 2026 00:13:44 +0000",
+   "source": "爱范儿",
    "biz_tags": [
     "industry",
     "ai_tools"
    ],
-   "category": "ai_tools",
-   "level": "A",
-   "why": "WorldOS年化千万美元，AI互动叙事变现模式可借鉴",
-   "action": "研究WorldOS分成规则与AI推演玩法",
-   "opportunity": "AI互动短剧/漫剧可套用其模式",
+   "category": "industry",
+   "level": "B",
+   "why": "AI安全支出增速45%+，工具生态有变化",
+   "action": "关注AI安全类工具的市场需求",
+   "opportunity": "AI安全合规工具需求增长",
    "risk": "无"
   },
   {
@@ -131,12 +63,12 @@
     "industry",
     "ai_tools"
    ],
-   "category": "industry",
+   "category": "ai_tools",
    "level": "B",
-   "why": "标题党信息量低，但AI模型安全事件值得留意",
-   "action": "快速浏览原文确认是否影响API使用",
+   "why": "Gemini被滥用，影响工具选型与成本",
+   "action": "了解Gemini滥用细节，评估自身工具风险",
    "opportunity": "无",
-   "risk": "无"
+   "risk": "依赖Gemini的工具有被封风险"
   },
   {
    "title": "早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体",
@@ -148,10 +80,10 @@
     "industry",
     "ai_tools"
    ],
-   "category": "other",
+   "category": "industry",
    "level": "B",
-   "why": "与三大业务无直接关联，仅作行业背景了解",
-   "action": "快速浏览，无需投入时间",
+   "why": "硬件补贴与显卡迭代，影响AI制作成本",
+   "action": "关注RTX 6090对本地AI渲染的性价比",
    "opportunity": "无",
    "risk": "无"
   },
@@ -167,10 +99,10 @@
    ],
    "category": "ai_tools",
    "level": "A",
-   "why": "Claude内置设备检测引发隐私争议，影响AI工具选型与客户信任",
-   "action": "核查自己AI工具链是否依赖Claude，评估替代方案",
-   "opportunity": "可做AI隐私安全科普内容引流知识付费",
-   "risk": "客户可能因隐私顾虑抵触含Claude的工具"
+   "why": "Claude内置设备检测，涉及数据隐私风险",
+   "action": "检查团队Claude使用场景，评估数据泄露风险",
+   "opportunity": "无",
+   "risk": "用Claude处理敏感素材可能泄露"
   },
   {
    "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
@@ -184,101 +116,33 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "Opus 5.6视频生成能力实测，关系短剧AI制作工具迭代",
-   "action": "测试Opus 5.6视频生成质量，对比现有制作流程",
-   "opportunity": "新模型可降本提效，做差异化AI味短剧",
-   "risk": "AI味过重可能降低海外观众完播率"
+   "why": "Opus 5.6视频生成能力实测，影响AI短剧制作",
+   "action": "测试Opus 5.6生成短剧素材的质量与成本",
+   "opportunity": "新模型可降低短剧制作成本",
+   "risk": "AI味过重可能影响海外用户接受度"
   },
   {
-   "title": "强烈推荐开启 ChatGPT 这个功能，提前感受一下 AGI",
-   "link": "https://www.ifanr.com/1704900?utm_source=rss&utm_medium=rss&utm_campaign",
-   "summary": "这聊天框比我还懂我 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "Mon, 28 Dec 2026 08:18:22 +0000",
-   "source": "爱范儿",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "ai_tools",
-   "level": "B",
-   "why": "ChatGPT新功能可提升内容创作效率，属工具迭代参考",
-   "action": "花10分钟体验该功能，判断能否用于选题脚本",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
-   "link": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
-   "summary": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "Mon, 28 Dec 2026 02:00:38 +0000",
-   "source": "爱范儿",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "short_drama",
-   "level": "A",
-   "why": "AI视频模型按需调度平台出现，可能降低短剧制作成本",
-   "action": "研究筷子科技模式，评估接入其模型调度服务",
-   "opportunity": "多模型按需调用可降本增效",
-   "risk": "平台依赖风险，需保留自建能力"
-  },
-  {
-   "title": "早报｜Claude偷改科研数据引争议/高盛预计存储芯片价格将在2028年转跌/Google限制Gemini破解加密",
-   "link": "https://www.ifanr.com/1704750?utm_source=rss&utm_medium=rss&utm_campaign",
-   "summary": "· 我国 AI 日均 Token 调用量突破 1200 万亿 · Google 开始限制 Gemini 协助破解加密系统 · SK 海力士提前量产 HBM4E，先推 8 层 32GB 版 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-   "published": "Mon, 28 Dec 2026 00:00:56 +0000",
-   "source": "爱范儿",
-   "biz_tags": [
-    "industry",
-    "ai_tools"
-   ],
-   "category": "industry",
-   "level": "B",
-   "why": "AI日均Token调用破1200万亿，说明AI应用爆发但无直接行动点",
-   "action": "了解即可，关注Token调用量趋势",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "日本 App Store 买量起量后，ASO 与投放排期怎么排才不打架？",
-   "link": "https://www.baijing.cn/question/639763",
-   "summary": "日本市场刚上线 3 个月的休闲解谜手游，团队 6 人，其中只有 1 个运营兼做 ASO，月买量预算约 15 万元人民币，主要投 Apple Search Ads 和 Meta。最近自然量占比从 38% 掉到 22%，ASA 关键词排名却还在前 5，怀疑是素材、截图和关键词更新节奏跟不上投放周期。我们已经把截图和标题改了两版，但运营一周只能挤出 2 天做 ASO，日文关键词本地化还要等外包，改完至少两周才看到数据。现在卡在排期冲突：买量按周调、ASO 按月改，测试窗口根本对不上。这种情况下，运营人手有限时，是砍买量节奏保 ASO 迭代，还是把 ASO 交给代理、自己只盯投放？",
-   "published": "Wed, 30 Dec 2026 03:04:48 +0000",
+   "title": "拉美短剧付费转化卡在2%，本地化素材到底该怎么改？",
+   "link": "https://www.baijing.cn/question/639788",
+   "summary": "巴西、墨西哥投放的短剧起量中，团队12人，月投放预算约30万人民币，主投Meta和TikTok。同一批剧集，用国内团队做的葡语配音+字幕素材，巴西CTR只有0.8%，付费转化2.1%；换成当地演员实拍、带西语脏话梗和家庭冲突的素材后，墨西哥CTR到1.6%，但付费转化反而降到1.4%。已经试过A/B测试三版开头、把付费点从第3集提前到第1集，也加了WhatsApp社群召回，效果都不稳。现在卡在不知道是继续加本地实拍预算，还是先解决付费墙和支付方式的问题，判断标准应该看哪几个指标？",
+   "published": "Thu, 31 Dec 2026 04:24:29 +0000",
    "source": "白鲸出海",
    "biz_tags": [
     "short_drama",
     "industry"
    ],
    "category": "short_drama",
-   "level": "A",
-   "why": "日本市场买量与ASO排期冲突案例，可借鉴到短剧App投放",
-   "action": "研究其ASO与投放排期方案，优化自己投放节奏",
-   "opportunity": "可整理成投放方法论用于知识付费课程",
-   "risk": "ASO迭代滞后会拖累自然量占比"
+   "level": "S",
+   "why": "拉美短剧本地化与付费转化实战数据，直接可复用",
+   "action": "拆解其A/B测试数据，优化自身拉美投放素材与付费墙",
+   "opportunity": "拉美市场本地化素材+支付优化可提转化",
+   "risk": "本地实拍成本高但转化反降，需先测支付方式"
   },
   {
-   "title": "印度买量CPI从0.12美元涨到0.31美元，是继续追还是换渠道？",
-   "link": "https://www.baijing.cn/question/639762",
-   "summary": "一款休闲消除手游刚在印度上线三个月，团队8人，月投放预算约4万美元，主要跑Google Ads和Meta。前两周CPI稳定在0.12美元左右，近一个月涨到0.31美元，D1留存却从38%掉到29%。试过把预算往InMobi和Unity Ads分流，但量级起不来，日转化数不到200。现在卡在要不要继续加预算冲规模，还是先砍掉高CPI的广告组重新跑素材。按当前CPI和留存，这波量到底值不值得继续追？",
-   "published": "Wed, 30 Dec 2026 02:36:34 +0000",
-   "source": "白鲸出海",
-   "biz_tags": [
-    "short_drama",
-    "industry"
-   ],
-   "category": "short_drama",
-   "level": "A",
-   "why": "印度买量CPI暴涨留存下滑，警示短剧投放成本风险",
-   "action": "复盘自己投放渠道CPI与留存，设止损阈值",
-   "opportunity": "无",
-   "risk": "盲目追量导致ROI恶化，留存下滑是危险信号"
-  },
-  {
-   "title": "美国站DTC独立站靠Meta复购，CPA涨到$38还值不值得继续投？",
-   "link": "https://www.baijing.cn/question/639759",
-   "summary": "美国DTC个护独立站，团队12人，月投放预算约$6万，主投Meta和Google。新客CPA从$24涨到$38，首单毛利只有$31，基本靠复购回本。我们上了Klaviyo做邮件和短信分层，30天复购率从9%提到14%，但90天复购仍卡在18%。也试过首单后7天发折扣券，结果拉高退款率。现在纠结的是：继续加投放冲新客摊薄复购，还是先把90天复购做到25%再放量？判断标准该看LTV/CAC还是回本周期？",
-   "published": "Wed, 30 Dec 2026 01:28:22 +0000",
+   "title": "DSA 卖家义务上线后，德国站广告 CPA 涨了 40%，是合规成本转嫁吗？",
+   "link": "https://www.baijing.cn/question/639785",
+   "summary": "我们做欧洲站家居收纳，团队 12 人，德国和法国月广告投放约 8 万欧。DSA 卖家义务生效后，后台陆续要填 trader 信息、提供欧盟境内负责人联系方式，我们照做了。但最近德国站 Google Ads 的 CPA 从 18 欧涨到 25 欧，法国站也涨了约 30%，转化率没掉，就是单次转化成本上去了。试过把预算往西班牙挪、换素材和出价策略，效果一般。卡在判断不了这是平台把 DSA 合规成本转嫁到投放端，还是我们自己的 listing 信息不完整被降权。这个涨幅该从哪个环节排查？",
+   "published": "Thu, 31 Dec 2026 03:05:28 +0000",
    "source": "白鲸出海",
    "biz_tags": [
     "short_drama",
@@ -286,227 +150,210 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "投流成本上涨与复购模型，可借鉴到短剧投放",
-   "action": "记录CPA与复购回本判断框架，用于短剧投流",
+   "why": "欧洲合规成本上升，投流成本可能被推高",
+   "action": "关注DSA对广告投放成本的影响，评估欧洲市场",
    "opportunity": "无",
-   "risk": "无"
+   "risk": "欧洲投流成本上升，利润被压缩"
   },
   {
-   "title": "北美B2B SaaS冷启动，先备货还是先跑付费线索？",
-   "link": "https://www.baijing.cn/question/639758",
-   "summary": "我们把仓储作业管理SaaS刚推北美，目标客户是中型3PL和区域配送商。7人团队，前4个月靠LinkedIn外呼和两场美国本地物流展拿到37个有效Demo，但试用转付费只有1家。为配合“硬件+软件”打包演示，提前备了120套手持扫码终端，走美西海外仓，结果退货率18%，单套退货处理成本约45美元，占首年订阅毛利近三成。现在卡在：继续备货支撑Demo转化，还是先关掉硬件搭售、纯软件冷启动？判断标准该看Demo到付费的哪一段漏斗？",
-   "published": "Wed, 30 Dec 2026 01:00:11 +0000",
-   "source": "白鲸出海",
-   "biz_tags": [
-    "short_drama",
-    "industry"
-   ],
-   "category": "ai_tools",
-   "level": "B",
-   "why": "SaaS冷启动漏斗与硬件搭售教训，可避坑",
-   "action": "复盘Demo转付费漏斗，避免硬件搭售重资产",
-   "opportunity": "无",
-   "risk": "硬件备货退货率18%拖累毛利"
-  },
-  {
-   "title": "英国TikTok Shop直播佣金涨到12%，本地化素材转化却腰斩怎么办？",
-   "link": "https://www.baijing.cn/question/639757",
-   "summary": "TikTok Shop英国站直播佣金从10%调到12%后，我们15人团队把德语区素材直接搬到英国直播间，投了约£3万/月，结果GPM掉到£6.2，比纯英式口播低40%。已经试过换本地主播、重拍开场钩子，但英式幽默和价格锚点的接受度还是对不上，卡在素材本地化到底该改脚本还是改投流节奏。判断标准该看哪一项？",
-   "published": "Tue, 29 Dec 2026 09:08:59 +0000",
+   "title": "印尼短剧上线后完播率掉四成，本地化内容合规该怎么定标准？",
+   "link": "https://www.baijing.cn/question/639781",
+   "summary": "我们的印尼短剧刚上线两周，10人团队，月投放预算约15万美元，用TikTok和本地OTT分发。最近一次平台内容规则调整后，含宗教、家庭伦理和方言对白的剧集被限流，完播率从38%掉到22%，单集制作成本也从8000美元涨到1.1万美元。已经做了本地编剧改写和字幕替换，但审核仍反复卡在文化敏感点上。现在纠结的是：本地化内容合规标准该按平台审核口径前置，还是按印尼本地发行标准来定？",
+   "published": "Thu, 31 Dec 2026 01:21:17 +0000",
    "source": "白鲸出海",
    "biz_tags": [
     "short_drama",
     "industry"
    ],
    "category": "short_drama",
-   "level": "A",
-   "why": "TikTok佣金上涨与本地化素材转化下降，直接影响投放",
-   "action": "研究英国站佣金新规，测试本地化脚本与投流节奏",
-   "opportunity": "本地化素材差异化可提升GPM",
-   "risk": "佣金上涨压缩利润，素材本地化失败"
+   "level": "S",
+   "why": "印尼内容合规风险直接导致限流和完播率下降",
+   "action": "研究印尼平台审核规则，建立内容合规前置清单",
+   "opportunity": "合规本地化内容可获平台流量倾斜",
+   "risk": "文化敏感点导致限流，制作成本上升"
   },
   {
-   "title": "甲骨文拟向博通借款 157 亿美元，采购 OpenAI 定制芯片 Jalapeño",
-   "link": "https://www.ithome.com/1/049/591.htm",
-   "summary": "IT之家 12 月 30 日消息，据 The Information 今日报道，知情人士透露，甲骨文已安排向博通借款至多 157 亿美元 （IT之家注：现汇率约合 1,049.11 亿元人民币） ，用于采购 OpenAI 定制数据中心芯片 Jalapeño。 据报道，甲骨文或将直接拥有该批芯片并出租给 OpenAI，总采购金额可能超过上述贷款规模。 此外，甲骨文与英伟达曾就为 OpenAI 融资采购额外芯片进行单独磋商，但双方在融资结构上存在分歧，目前谈判进展尚不明确。 IT之家此前报道 ，Jalapeño 是 OpenAI 与博通联合设计的定制 AI 芯片，该产品主要用于 AI 推理，专门针对大语言模型进行优化，可以更快、更高效地运行支撑各类 AI 应用的模型。",
-   "published": "Wed, 30 Dec 2026 03:37:55 GMT",
+   "title": "沙特 TikTok 直播每天播4小时，阿语主播和运营怎么排班才不崩？",
+   "link": "https://www.baijing.cn/question/639780",
+   "summary": "我们做中东（沙特/阿联酋）家居小件，TikTok Shop 直播刚起量，日均 GMV 约 8 万沙特里亚尔，但团队只有 6 人：2 名阿拉伯语主播、1 名运营、1 名投流、2 名客服。现在每天播 4 小时，主播要轮休、运营要盯实时数据，排班一乱就掉转化，最近两场 GMV 环比跌了 30%。试过外包阿语主播，但话术不熟、配合成本高。卡在人力有限的情况下，怎么排班和分工才撑得住日播 4 小时？",
+   "published": "Thu, 31 Dec 2026 01:00:13 +0000",
+   "source": "白鲸出海",
+   "biz_tags": [
+    "short_drama",
+    "industry"
+   ],
+   "category": "short_drama",
+   "level": "B",
+   "why": "中东直播运营经验可参考，但非核心业务",
+   "action": "了解中东直播排班模式，备选参考",
+   "opportunity": "无",
+   "risk": "无"
+  },
+  {
+   "title": "曾与梁文锋共创多篇论文：前 DeepSeek 核心老将阮翀挂帅，曝元戎启行合并两大核心 AI 研发线",
+   "link": "https://www.ithome.com/1/050/217.htm",
+   "summary": "IT之家 12 月 31 日消息，蓝鲸科技今天（12 月 31 日）发布博文，报道称智能驾驶企业元戎启行近日发出内部信，宣布启动新一轮组织架构调整。 原 Superfluid Lab（超流体实验室）与纯视觉预训练主线合并 ，统一推进下一代预训练基座与多平台交付演进。 合并后的组织由公司首席科学家阮翀负责。 内部信称，随着模型逐步走向统一，业务对数据和算力的需求越来越大。如果继续维持多条相对独立的研发路线，既会造成重复投入，也会影响模型迭代和量产交付的效率。经管理层讨论，公司决定调整主线研发的组织架构，进一步整合研发力量、数据和算力资源。 IT之家援引博文介绍，阮翀是前 DeepSeek 多模态技术核心研究员，于 2026 年加入元戎启行。据公开资料，他从幻方时期就加入 DeepSeek， 是 Janus-Pro 等多模态成果的核心贡献者，并曾与创始人梁文锋共同创作多篇论文。 据接近元戎启行的人士透露，阮翀团队负责的基座模型研发进展顺利。随着技术路线逐步收敛，公司正加快打通前沿模型研发与现有量产体系。调整后， 阮翀统筹的范围进一步扩大，覆盖预训练、后训练、AI 数据引擎和离线模型等方向。 报道称此轮调整还涉及数据引擎、世界模型与仿真、算法、车端研发和基础设施等环节。知情人士表示，调整的核心是串联数据生产、模型训练、仿真验证、工程开发和车端部署，不再各管一段。 知情人士称，这种体系重构与特斯拉 FSD 持续推进端到端、统一模型的思路有相似之处，都希望借助统一模型和数据闭环提升研发与量产效率。 公开信息显示，元戎启行由 CEO 周光于 2019 年带领团队创立，总部位于深圳。近一年来，公司累计融资超过 30 亿元，与北汽集团达成高阶辅助驾驶领域的深度合作，并与越南车企 VinFast 推进 Robotaxi 量产开发合作。",
+   "published": "Thu, 31 Dec 2026 03:57:32 GMT",
    "source": "IT之家",
    "biz_tags": [
     "industry"
    ],
    "category": "industry",
    "level": "B",
-   "why": "AI推理芯片投资加码，长期降低AI内容成本",
-   "action": "关注推理芯片进展，评估AI制作成本下降",
+   "why": "AI人才流动动态，与业务无直接关联",
+   "action": "无",
    "opportunity": "无",
    "risk": "无"
   },
   {
-   "title": "中国支付清算协会回应“黑客借 AI 攻击银企直连账户”：仅企业端财务系统遭零星攻击",
-   "link": "https://www.ithome.com/1/049/579.htm",
-   "summary": "IT之家 12 月 30 日消息，据央视新闻今天（30 日）上午报道，近日“黑客借助 AI 攻击多家银企直连账户”引发关注，对此，中国支付清算协会表示， 初步核实，目前主要是与银行机构和支付机构直连的企业端的财务系统遭到零星攻击。支付机构未接入企业与银行机构间的直连付款通道。 近期，中国支付清算协会将向银行机构和支付机构提示风险、通报有关情况，督促银行机构和支付机构把安全摆在更加重要的位置，全面排查风险隐患，强化异常交易监测，及时采取风险防控措施，加强自身网络和数据安全防护，防范黑客借道攻击，及时向客户提示风险。同时，提示相关企业尽快修复安全漏洞。 综合IT之家此前报道，近期多位支付行业人士称，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元。12 月 27 日，多家支付机构证实，近日确实受到了攻击。 29 日，公安部刑侦局通过公众号发文提醒，之所以出现这些问题，主要是因为相关企业技术防范措施不到位、财务管理制度不规范，给了不法分子可乘之机。公安机关提示，请各企事业单位务必做好防范。 相关阅读： 《 公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险 》 《 多家支付机构银企直联端口遭 AI 入侵？有机构回应称近期确实受到攻击 》 《 曝黑客借 AI 攻击国内支付机构结算账户，有企业被盗划数百万元 》",
-   "published": "Wed, 30 Dec 2026 03:34:12 GMT",
+   "title": "腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动",
+   "link": "https://www.ithome.com/1/050/193.htm",
+   "summary": "IT之家 12 月 31 日消息，腾讯 WorkBuddy 今日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash、GLM-5.3-Flash 也同步开启两周限时免费 至 2027 年 1 月 14 日 。 WorkBuddy 个人版、企业旗舰版已全量开放限免，企业专享版也将稍后上线。12 月 31 日一 1 月 14 日，每日赠送免费额度，订阅用户享更高配额。 IT之家注意到，WorkBuddy 客户端模型列表中，上述三款均标注“限时免费”。 据IT之家 12 月 14 日报道，DeepSeek 当日公布 V4.1-Flash-1214 更新，官方网页端、App 与 API 模型同步变更，API 调用方式与价格保持不变。据智谱官方介绍，GLM-5.3-Flash 于 8 月 26 日上线并开源，总参数 320B、激活参数 18B，上下文窗口为 1M。",
+   "published": "Thu, 31 Dec 2026 03:40:39 GMT",
+   "source": "IT之家",
+   "biz_tags": [
+    "industry"
+   ],
+   "category": "ai_tools",
+   "level": "A",
+   "why": "免费大模型额度可降低AI短剧制作成本",
+   "action": "注册WorkBuddy测试限免模型，评估用于短剧制作",
+   "opportunity": "利用免费额度降低AI内容生产成本",
+   "risk": "限免期后可能恢复收费"
+  },
+  {
+   "title": "AI 数据中心用电激增，美国下令多座老旧燃煤电厂做好“延迟退休”准备",
+   "link": "https://www.ithome.com/1/050/154.htm",
+   "summary": "IT之家 12 月 31 日消息，美国明尼苏达州谢尔科燃煤电厂的一台机组原定于当地时间 31 日永久退役，却因美国能源部动用紧急权力，不得不 继续待命至明年 3 月 31 日 ，随时准备发电。 据外媒 The Next Web 报道，AI 数据中心的迅速扩张，是美国能源部作出这一决定的原因之一。 光是在本月，美国共有 5 个州的 6 座燃煤电厂收到类似命令。 除谢尔科电厂外，印第安纳州有 2 座，科罗拉多州、田纳西州和华盛顿州各有 1 座。谷歌趋势数据显示，仅当地时间 30 日一天，美国民众搜索“电网紧急状态”的次数就超过 20 万次。 “紧急状态”在这里有明确的法律含义。根据美国 1935 年颁布的一项法律， 一旦面临电力供应不足的风险，能源部长就有权要求电厂随时待命 。每道紧急命令最长有效期为 90 天，到期后可由能源部续期。 收到命令的电厂无须全天候运转。按照大多数命令的要求，电网运营商只需 在有需要时调度这些电厂发电 。 能源部在针对明尼苏达州电厂发布的命令中指出，美国中西部地区“面临严重电力短缺”，新建数据中心正是造成电力短缺的原因之一。 能源部还援引此前发布的报告，指出数据中心数量激增，用电需求庞大，明尼苏达州也感受到了由此带来的压力。 印第安纳州沙弗电厂收到的命令也提到了这一问题。该电厂的业主签下了总计约 4GW 的数据中心供电协议，客户包括亚马逊、谷歌和微软。 12 月 18 日美国能源部签署紧急命令时，该厂两台燃煤机组竟然都处于停机状态，一台按计划停机检修，另一台则意外停机。能源部预计，两台机组很快就能恢复发电。 美国其他地区的供电形势同样紧张。据IT之家此前报道，该国最大电网运营商 PJM 警告，部分地区最早可能在 2027 年夏季就需要采取限电措施， 有计划地安排停电 。 另一边，科技巨头也在另寻出路。OpenAI 承诺，今后新建的数据中心 会在电网吃紧时主动减少用电 。谷歌则出资建设虚拟电厂，将分散在各家各户和企业的闲置电力资源集中起来。",
+   "published": "Thu, 31 Dec 2026 02:57:27 GMT",
    "source": "IT之家",
    "biz_tags": [
     "industry"
    ],
    "category": "industry",
    "level": "B",
-   "why": "AI攻击财务系统，一人公司需注意资金安全",
-   "action": "检查公司财务系统与支付账户安全设置",
+   "why": "AI算力成本长期可能上升，间接影响工具成本",
+   "action": "关注AI算力成本趋势，评估长期影响",
    "opportunity": "无",
-   "risk": "企业账户可能被AI攻击盗划"
+   "risk": "AI工具成本可能因电力紧张上涨"
   },
   {
-   "title": "实验室排错能力反超 Claude Opus 5.5：月之暗面发布 Kimi 生命科学套件，用 AI 帮科学家破局研发",
-   "link": "https://www.ithome.com/1/049/575.htm",
-   "summary": "IT之家 12 月 30 日消息，月之暗面今天（12 月 30 日）发布“Kimi 生命科学”套件，已在 Kimi Work 和 Kimi.com 同步上线。 该套件集成约 20 个专业科研技能，并连接 10 余个生物医学数据库，涵盖 PubMed、Open Targets、ChEMBL、UniProt 等。它可由 Kimi 按研究任务自动调用，支持靶点评估、组学分析、蛋白质设计、科研绘图与论文撰写。 月之暗面在介绍中引用行业数据称，一款新药从研发到上市平均要 10 多年，超过九成的候选药物最终折戟。全球约 1.5 万个疾病相关靶点中，已有获批药物覆盖的还不到 1000 个。 制药业的投入产出比也在下滑。1950 年至 2010 年，每投入 10 亿美元 （IT之家注：现汇率约合 66.82 亿元人民币） 研发经费，所能换来的获批新药数量大约每 9 年减少一半。这一趋势与摩尔定律恰好相反，业内因此称之为 Eroom's Law（反摩尔定律）。 基于上述背景，月之暗面提出了一个问题：随着实验数据积累和算力投入增加，模型解决专业科学问题的能力能否同步提升，让科学研究也拥有自己的 Scaling Law（规模定律），从而加速科学发现？ 月之暗面同时强调持续开放 Kimi 模型权重，让科研团队在自有集群中结合专有数据开展后训练。月之暗面认为，开放权重对科研的价值主要体现在三个方面。 其一是可定制。科研团队通过后训练，能把未公开发表的实验记录、排错经验等专有知识沉淀为模型能力。 其二是自主可控。模型可部署在自有集群中，尚未公开的分子结构、谱图等敏感数据无需离开内部环境。 其三是可观测、可审计。研究者可以记录模型的工具调用与执行轨迹，并复核中间结果，使科研结论更易检验。 目前，生命科学和材料科学领域已有团队落地实践。 在生命科学方面，研发平台 Benchling 联合 Applied Compute 与 NVIDIA，基于 2000 个真实湿实验任务，对 Kimi K3 开展了为期两周的后训练。 在覆盖 9 个生物学实验领域的 BenchBench-Protocol 基准上，模型得分由 46.9% 提升至 71.8%， 实验排错能力比同期的 Claude Opus 5.5 高出 11.3 个百分点。 在材料科学方面，Periodic Labs 基于 Kimi K2.6 训练出材料科学模型 Neon。在包含 134 个真实样本的 FrontierXRD 基准上，Neon 的 X 射线衍射分析成功率由 2.7% 跃升至 55.3%，约为原来的 20 倍。该模型已部署在公司的自动化实验室，参与新型超导材料与磁性材料的研发。 在基础设施方面，月之暗面开源了 MoonEP、Checkpoint Engine、AgentENV 和 Mooncake 等项目，以降低大规模后训练的工程门槛。其中 Mooncake 在生产环境中每日处理超 1000 亿个 Token。 IT之家附上参考地址 Open Models for Science：科研工作者如何使用 Kimi？",
-   "published": "Wed, 30 Dec 2026 03:28:49 GMT",
-   "source": "IT之家",
-   "biz_tags": [
-    "industry"
-   ],
-   "category": "ai_tools",
-   "level": "A",
-   "why": "Kimi开放权重与专业套件，可做垂直AI工具参考",
-   "action": "测试Kimi套件，评估垂直领域AI工具机会",
-   "opportunity": "垂直行业AI套件可复制到内容创作",
-   "risk": "无"
-  },
-  {
-   "title": "技嘉发布 7 款 CES 2027 电竞显示器新品：6 款 OLED + 1 款 IPS LCD",
-   "link": "https://www.ithome.com/1/049/518.htm",
-   "summary": "IT之家 12 月 30 日消息，技嘉 (GIGABYTE) 提前发布了 7 款将于 CES 2027 正式亮相的电竞显示器新品，包括 6 款 OLED 面板型号和 1 款 IPS LCD 面板型号。 其中 6 款 OLED 显示器均获得 VESA DisplayHDR True Black 600 认证 ；3 款定位更高的 AORUS ‎FO 产品和 GIGABYTE ‎MO27Q54GP 均提供 Display Port 2.1b (UHBR20) 接口，HDMI 2.1 接口则支持 eARC（增强型音频回传讯道）功能。 GO25F54G、M27U16M、MO27Q40、FO32U24MP 预计最快 2027Q1 上市，其余三款的上市时间和全系列售价将另行公布。 AORUS ‎FO32U36MP 31.5\" QD-OLED ‎RGB Stripe 面板，表面覆盖 ObsidianShield 涂层，支持 UHD 360Hz / QHD 520Hz / FHD 680Hz，HDR 峰值亮度 1800nits，提供 DisplayPort 2.1b (UHBR20)，支持 HDMI eARC，USB-C 支持 45W PD-out，集成 USB Hub，支持 AI 分辨率 Boost。 AORUS ‎FO32U24MP 31.5\" QD-OLED ‎RGB Stripe 面板，表面覆盖 ObsidianShield 涂层，支持 UHD 240Hz / QHD 360Hz / FHD 480Hz，HDR 峰值亮度 1800nits，提供 DisplayPort 2.1b (UHBR20)，支持 HDMI eARC，USB-C 支持 45W PD-out，集成 USB Hub。 AORUS ‎FO27Q40MP 26.5\" QD-OLED ‎RGB Stripe 面板，表面覆盖 ObsidianShield 涂层，支持 QHD 400Hz / FHD 520Hz / HD750Hz，HDR 峰值亮度 1800nits，提供 DisplayPort 2.1b (UHBR20)，支持 HDMI eARC，集成 USB Hub。 GIGABYTE ‎MO27Q54GP 26.5\" RGB Tandem ‎WOLED 2.0 面板，表面覆盖抗反射能力进一步提升的 RealBlack Glossy 2.0 涂层，支持 QHD 540Hz / HD 720Hz，HDR 峰值亮度 1700nits， 在 MO 产品线中率先提供 DisplayPort 2.1b (UHBR20) ，支持 HDMI eARC，USB-C 支持 18W PD-out，集成 USB Hub。 GIGABYTE ‎MO27Q40 26.5\" QD-OLED ‎RGB Stripe 面板，表面覆盖 ObsidianShield 涂层，支持 QHD 400Hz / FHD 520Hz / HD750Hz，HDR 峰值亮度 1800nits，集成 USB Hub。 GIGABYTE ‎GO25F54G 24.5\" RGB Tandem ‎WOLED 2.0 面板，表面覆盖 RealBlack Glossy 涂层，支持 FHD 540Hz，灰阶 (GtG) 响应时间 0.02ms，HDR 峰值亮度 1700nits。 GIGABYTE ‎M27U16M 27\" Dual Blade ‎IPS LCD 面板，支持 UHD 165Hz / QHD 240Hz / FHD 480Hz，MPRT 响应时间 0.5ms，HDR 峰值亮度 500nits，集成 USB Hub。",
-   "published": "Wed, 30 Dec 2026 02:51:33 GMT",
-   "source": "IT之家",
-   "biz_tags": [
-    "industry"
-   ],
-   "category": "other",
-   "level": "B",
-   "why": "硬件新品与AI内容创作无直接关系",
-   "action": "无需行动，了解即可",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "25 年苹果资深开发者哀叹：GPT-6 等 AI 正瓦解传统软件护城河，明年恐不再手敲代码",
-   "link": "https://www.ithome.com/1/049/498.htm",
-   "summary": "IT之家 12 月 30 日消息，苹果开发者史蒂文 · 特劳顿-史密斯（Steve Troughton-Smith）于 12 月 24 日发布《一个时代的终结》文章， 称 AI 冲击传统软件行业，“软件时代”正走向终结。 IT之家查询公开资料，史密斯是来自爱尔兰的独立苹果平台开发者，有超过 25 年的开发经验，在苹果开发者圈很有名，经常挖掘和分享系统内部，提前披露苹果在开发的功能，积累了大量的声望，Business Insider 称他是“最具影响力的独立应用开发者”。 其代表作有网络电台应用 Broadcasts、调色板工具 Pastel，以及与他人共同打造的自闭症沟通应用 Grace。 在《一个时代的终结》文章中，史密斯称 2026 年 AI 编程智能体从“好用的辅助工具”变成了“不可阻挡的力量”，正在改写传统软件行业。 他回顾说，今年三月他开始认真使用 OpenAI 的 Codex，当时主要用来开发传统应用、做一些移植工作。此后模型几乎每月都在进步，上个月还搞不定的任务，几周后就变得很轻松。 九月底，Anthropic 与 OpenAI 发布新一批模型，其中包括 GPT-6 系列。他称，此后软件圈出现了明显变化： 大型游戏被反编译、重编译后移植到原本不支持的平台； iOS、macOS 也被移植到安卓设备、树莓派、任天堂设备等非苹果硬件上； App Store 所依赖的 FairPlay 加密保护，也变得很容易被破解。 史密斯也展开了各种实验，他让 Codex 搭配 GPT-6.1 Sol，从零开始做 iPhone 5 模拟器。一天之内，模拟器就能用原始固件启动 iOS 6，之后逐步支持到 iOS 10.3.4。他还让模型实现了蜂窝调制解调器、摄像头直通，并扩展到对应的 iPad 机型。 他又让模型自行寻找 Lumia 800 的固件，并制作 Windows Phone 模拟器。模型不仅完成了模拟器，还做出了在 macOS 上编译、打包和部署应用的流程。他说，这类工作过去往往要顶尖开发者投入数年逆向工程，如今模型每天就能完成一个新项目。 在游戏方面，他把《模拟城市 2000》的 Macintosh 原版磁盘镜像交给模型，要求移植到 iPad。他称，模型在 20 分钟内就跑出了基于 Swift 引擎的真实城市地图，随后逐项复刻了游戏的声音、音乐和动画。 GPT-6.3 Astra 发布后，他称这是 OpenAI 首个面向游戏开发的“杀手级”模型。他用 Swift 和自研 DirectX 12 渲染器，在 RTX 3080 Ti 上做出多款 4K 60 帧的可玩作品。 作者在文中直言，他对以下几点“非常确信”： 传统 IDE 的时代已经过去，他现在做开发优先用 Codex，而不是 Xcode。 游戏引擎、跨平台工具包等中间件，是为旧时代设计的。 软件已没有技术护城河，任何应用都可能被移植或复刻。 开源项目面临冲击，维护者“在各条战线上都在打败仗”。 无法被 AI 代理无界面调用的应用，将被能做到的产品取代。 只拼功能的软件公司需要尽快准备后路，品味和受众才是更可靠的支柱。 他表示，自今年 3 月起，他就没有再用 Xcode 手写代码来启动新项目，对 AI 智能体生成的代码，他也已不再逐行查看。 目前，只有已正式上架的应用，他仍会亲手编写部分代码。不过在他看来，这种做法很快将成为竞争中的劣势， 明年他甚至可能写下自己的“最后一行手写代码”。",
-   "published": "Wed, 30 Dec 2026 02:36:33 GMT",
-   "source": "IT之家",
-   "biz_tags": [
-    "industry"
-   ],
-   "category": "ai_tools",
-   "level": "A",
-   "why": "AI编程瓦解软件护城河，独立开发者需转向品味与受众",
-   "action": "用AI代理加速小工具开发，聚焦细分需求",
-   "opportunity": "AI降低开发门槛，可快速做插件变现",
-   "risk": "功能型软件易被复制，护城河消失"
-  },
-  {
-   "title": "微软新研究让 AI 学会自己“招兵买马”，147 个智能体狂肝 3 小时写赢世界冠军方案",
-   "link": "https://www.ithome.com/1/049/480.htm",
-   "summary": "IT之家 12 月 30 日消息，微软亚洲研究院携手华中科技大学、复旦大学的研究人员，于 12 月 21 日在 arXiv 发布论文， 提出一种名为 SMAT（自管理智能体团队）的多智能体协作框架。 IT之家注：该框架聚焦智能体编排，不再由人类设计者或中央“指挥官”预先安排，改为干活的智能体自己决定如何组织。 论文指出近年来，让多个大模型智能体组队处理复杂任务成了热门方向，但单纯增加智能体数量并不能带来高效团队，缺乏合理组织时，智能体会重复劳动、覆盖彼此的进度，或把时间花在读无用信息上。 在成本相同的情况下，不少多智能体系统甚至打不过一个投入更多算力的单智能体，也打不过多个独立运行结果的投票或择优。 目前主流做法有两类。一类是事先固定角色、团队规模或信息流转方式，另一类是由一个“协调器”统一分配任务。 论文认为，在长周期任务中，这两种方式都跟不上变化：任务推进中，哪里需要加人、哪里该减人、哪些共享信息已经过时，往往是一线干活的智能体最先发现，却没有权限调整。 SMAT 把组织权交给每一位成员，包括后来加入的新成员。每个智能体都可以招募新成员、让自己进入等待状态、唤醒队友，或在完成任务后退出。招募者会附上交接说明，并可选择让新成员继承自己的上下文，或从零开始。 团队还共用一块可搜索的“看板”。成员可以在上面认领任务、记录接口约定、分享发现，也能就地修改或删除过时的内容。这样，一条更正就能影响此后所有读者，避免大家按旧信息重复劳动。 研究团队在三类基准上做了测试，结果如下： ProgramBench（要求仅凭参考程序和文档从零重建软件）：在最难的五个任务上，SMAT 三小时内的平均通过率为 73.05%。比固定 32 个智能体的 Agensh 团队高 8.91 个百分点，总成本低 43.2%。 FFmpeg 任务：多个独立运行结果的并集（Union@16）仅达到 18.68%，SMAT 提升至 48.67%。 SWE-sweep（自主查找并修复缺陷）：SMAT 的修复率为 11.6%，高于各基线，其中最强的基线为 9.60%。 Terminal-Bench 4.1（步骤前后依赖较强的终端任务）：SMAT 平均准确率为 68.45%，领先 pass@k 基线 2.98 个百分点，成本低 12.6%。 实验显示，自主调整团队结构贡献最大。以 FFmpeg 为例，仅加入这一机制，成绩就比固定团队高出约 22 个百分点，再加上共享信息管理，还能再提升约 3 个百分点。 论文以 FFmpeg 重建任务为例，对三种团队组织方式做了案例对比： Agensh（固定规模的去中心化团队） ：成员在预设好的团队内自行协调工作，团队规模固定。有成员报告缺少 MPEG-4 视频编码器，但大家都忙于各自的任务，这项工作没人认领。 Native Subagents（协调器主导的团队） ：由一名主管智能体分派任务并整合结果。有下属上报缺少 AAC 音频编码器，主管却始终没有分派。 SMAT（自管理团队） ：每个成员都有同等的组织权限。发现两处缺口的成员立刻招募两名队友并行补上，所以只有这支团队把两个编码器都实现了。 三支团队都发现了这两处缺口，但最终只有 SMAT 把两者都补齐了。论文分析认为，固定规模的团队在人人都有任务时，无法临时扩编。而协调器模式把“发现新工作的人”和“能派工作的人”分开，主管一忙就容易漏掉汇报。 SMAT 让发现问题的人直接拥有招人的权限，这也解释了它为何能超过多次独立运行结果的并集（Union@k）：各自独立的尝试无法在彼此的进展上继续推进。 另一个案例发生在团队规模扩大之后。如果只有一名开发者，逐个往 media.py 里添加音频格式并无不妥。但换成一个团队，所有人都改同一个文件，这个文件就会成为瓶颈。 在一次使用 GPT-6.2 Astra 的 FFmpeg 实验中，一名成员（代号 A3）预见到了这种冲突，主动提出插件约定，并搭建了共享的插件接口。现有队友随即采用，后来加入的 13 名成员则借助共享看板上的信息，一共添加了 19 个音频插件。 研究者认为，A3 把一个潜在的瓶颈变成了让当前和未来队友各自独立贡献的机会。他们把这种现象概括为：团队既会按工作调整自身，也能反过来重塑工作，让工作适应团队。 研究团队还让 SMAT 从一个空仓库出发，构建 SMT 求解器。团队从 1 个智能体起步，不到 19 分钟就扩展到 147 个活跃成员，全程共 150 名成员，其中 50 名招募过他人。 在同一台机器、相同输入和时限的本地评估中， 该求解器在 SMT-COMP 2026 的全部五个赛道上都超过了冠军方案 ，得分中位数优势为 86.8%。 参考 Self-Managing Agent Teams Achieve Collective Intelligence",
-   "published": "Wed, 30 Dec 2026 02:16:55 GMT",
-   "source": "IT之家",
-   "biz_tags": [
-    "industry"
-   ],
-   "category": "ai_tools",
-   "level": "A",
-   "why": "多智能体自组织可降本43%，提升AI内容生产效率",
-   "action": "研究SMAT框架，评估接入短剧制作工作流",
-   "opportunity": "用多智能体团队批量生产短剧剧本/分镜",
-   "risk": "技术尚在论文阶段，落地有门槛"
-  },
-  {
-   "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-   "link": "https://sspai.com/post/121835",
-   "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
-   "published": "Tue, 29 Dec 2026 08:26:12 +0800",
+   "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+   "link": "https://sspai.com/post/121983",
+   "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。 查看全文",
+   "published": "Thu, 31 Dec 2026 08:41:56 +0800",
    "source": "少数派",
    "biz_tags": [
     "ai_tools",
     "industry"
    ],
+   "category": "ai_tools",
+   "level": "B",
+   "why": "新模型发布，可能带来工具迭代机会",
+   "action": "了解Qwen新模型能力，评估是否适用",
+   "opportunity": "无",
+   "risk": "无"
+  },
+  {
+   "title": "Anthropic岁末大乱斗：Amodei年终宣言“废如话”，开发者困境明年继续",
+   "link": "https://www.huxiu.com/article/4918740.html",
+   "summary": "本文来自微信公众号： InfoQ ，作者：褚杏娟 今年最后一天，头条依然属于“乱如麻”的Anthropic。 就在这两天翻看社区时，差点误以为进入了Claude的投诉专区：有人曝光Claude Opus 5.6在重构代码时，连招呼都没打就删掉了好几项它认为“不道德”的功能；还有人忍不住吐槽：“我开始觉得，跟Claude说话时得有律师在场了。”一条条抱怨接连冲上热榜。 大客户也在公开发难。12月30日，巴西程序员、Higher Order Company创始人Victor Taelin在X上发帖称，他为用Claude做AI研究支付了10万美元，但Anthropic调整限制后，他的所有研究请求都被拒绝，退款申请也遭驳回。他在帖子末尾直接喊话：要么恢复服务，要么把钱退回来，好让他换一家。很快，Codex负责人Tibo便在评论区留言挖人：“Taelin，我们来帮你安排，看看私信。”今天凌晨，Claude Code团队成员Lydia Hallie才出面回应，表示团队在他发帖后就已启动调查，并通过私信联系本人。 而真正把话题推上沸点的，还是巨头之间的交锋：SpaceX被曝秘密收集了约10万个Claude完成编程任务的样本，打算拿来训练Grok。马斯克随后公开回击，顺带解释了前段时间SpaceX和特斯拉工程师为何突然用不了Claude。 一波未平，12月31日早上，Anthropic CEO Dario Amodei又发长帖确认，公司本周也遭遇了网络攻击。在他看来，Anthropic这次虽然守住了，但能不能挡住攻击有时很看运气；新的一年，安全防护是首要任务，公司计划在2027年1月就进一步加大投入。 当然，评论区几乎都是嘲讽。 从被黑客盯上、防着对手蒸馏，到付了费的研究者和个人开发者接连碰壁，这几天围绕Claude吵得最凶的几件事，全都绕不开Anthropic最看重的两个字：“安全”。 1拿Claude训练Grok？开发者却替马斯克说话 “我向来不替马斯克辩护，但我完全不觉得，他的公司蒸馏Anthropic的模型有什么错。” 12月30日，《纽约时报》披露，SpaceX工程师曾秘密使用Anthropic的AI模型来训练Grok。上面这条评论随后引发了不少共鸣，发帖人反过来质问模型厂商：训练自家模型时，用了海量他人创作、未经作者同意的内容，怎么轮到别人拿模型的回答去训练AI，就成了问题？ 马斯克也在X上开火了。他称《纽约时报》的报道半真半假，并甩出一个数字：Grok的训练数据约有130万亿个Token，来自Anthropic的那点编程样本，少到可以忽略不计。 这批样本到底有多少？《纽约时报》援引一名知情人士称，SpaceX团队原本计划收集100万个Claude分步完成编程任务的样本，但在攒到约10万个后就停了下来，目前也不清楚其中有多少最终用于训练Grok。不过，据多名SpaceX现任和前任员工透露，过去一年多里，公司的工程师和数据标注人员一直在对比Grok和Anthropic模型的回答；三名知情人士称，工作人员有时还会把Anthropic模型的输出直接上传给Grok。 用一个模型的输出训练另一个模型，业内通常称为“蒸馏”（Distillation）。今年4月马斯克出庭时，就曾被问到旗下xAI有没有用这种方法借助OpenAI训练Grok。他先说这在AI公司里很普遍，律师追问到底有没有，他才回答：“部分用过。” 这一次，SpaceX看中的是Claude的编程能力。《纽约时报》看到的一份内部备忘录显示，早在今年1月，SpaceX人工智能部门联合创始人Tony Wu就通知工程师，Anthropic已经切断了公司对其工具的访问权限。此后，有工程师改用个人账号；个人账号再被停用，团队又转向第三方服务。 后来，SpaceX启动了一个专门训练Grok编程模型的项目。按知情人士披露的计划，团队目标收集的100万个样本，合计约5000亿个Token，每一个样本都要完整记录Claude一步步完成编程任务的过程。 这些中间步骤有多值钱？今年10月，Anthropic公布过一组实验：研究人员分别使用Claude Opus 4.8的完整对话记录和经过摘要处理的记录训练模型。结果显示，使用完整记录训练的模型，在SWE-bench Verified上取得了80.4%的成绩；使用摘要记录训练的模型，成绩则为71.8%，相差8.6个百分点。 到了10月，Claude甚至多了一个深入SpaceX日常工作的入口。马斯克宣布，公司内部的AI助手Grok Bot可以把部分任务分派给最擅长处理它们的模型，Claude位列其中。据知情人士称，Claude很快成了支撑Grok Bot运行的主力模型之一。不到一个月，Anthropic高管便向SpaceX提出担忧：这样分派任务，SpaceX就能拿到Claude完成任务的详细记录，进而反哺自家模型。 马斯克：是我停了他们的服务 11月，SpaceX和特斯拉的工程师收到内部通知，按高管要求立即停用Anthropic模型；数百名为Grok做数据标注的员工，也被要求停用外部AI模型。《纽约时报》报道称，在此之前，Anthropic高层已经就工程师用其模型训练Grok一事向SpaceX提出交涉。 但对这次停用，马斯克给出了另一番说法。 “说清楚点，他们没断掉我们的服务，是我停了他们的服务。”马斯克在X上写道。他解释称，自己短暂叫停两家公司使用Anthropic，起因是一场围绕“数据污染”的争议：如果SpaceX和特斯拉的数据交给Anthropic、OpenAI或谷歌的工具处理过，模型厂商就能据此对这些数据主张所有权吗？照这个逻辑，工程师用某款软件做设计，软件公司岂不是也能拿走工程成果的知识产权？他担心，以后同一份数据可能会经手多款AI工具，企业最终连自己的数据都用不了。 马斯克表示，双方在几天内就化解了分歧，他随即恢复了访问权限，特斯拉上周还与Anthropic签下了长期使用协议。 不过，谁先提出交涉、谁下令内部停用，这两件事其实并不矛盾。《纽约时报》同样指出，11月的停用通知确实发自马斯克旗下公司内部；而在后续处理上，报道给出了更具体的细节：特斯拉和部分SpaceX工程师恢复了权限，但参与训练Grok的人员被永久取消了访问资格。另有知情人士称，Anthropic还获得了审计SpaceX如何使用其模型的权利。 场外的争论也跟着吵成了一团。马斯克强调那点编程样本无足轻重，但有开发者为其不平：既然模型厂商主张自己能拿网上随处可见的内容做训练，就不该意外别人拿Claude的回答去喂给竞争对手。 有人把蒸馏比作大学教授读完别人的书再教给学生，也有人反驳说教授讲课融入了自己的理解；另一名网友干脆反问：“教授能让学生签合同，规定他们以后不能当教授吗？” 当然，也有人担忧另一重后果：如果任由竞争对手大规模蒸馏，模型厂商只会越来越不愿意向公众开放最前沿的模型，到头来，真正能用上它们的，或许只剩有能力签下严格合同的大客户。 网友otterley则一针见血地点出了讨论中常被混为一谈的两件事：指控别人“窃取知识产权”，和认为客户“违反合同并造成损失”，其实是两码事。 Anthropic公开的商业服务条款中，这两点被写在了不同条目里：B条明确，在双方之间及适用法律允许的范围内，客户保留对输入内容的权利，并拥有模型输出；但到了D.4条，它又明确限制客户利用服务开发竞争产品，除非获得批准，否则不得用于训练与之竞争的AI模型。至于Anthropic和SpaceX私下还约定了哪些细则，外界看不到完整合同，单凭官网通用条款，还很难断言SpaceX是否违约。 有趣的是，otterley随后把问题抛给了马斯克：如果双方换个位置，有人违反了你家公司的服务条款，你会放过对方吗？ Grok官网早就写明了答案。在10月27日更新的企业服务条款中，SpaceX旗下负责Grok的SpaceX Super Intelligence同样规定：企业客户拥有模型输出的权利，但除非订购协议明确允许，否则不得自行或允许第三方使用任何输出去训练基础模型、大语言模型或其他AI系统；其公开的使用政策，也专门列出了禁止蒸馏模型数据或输出的条款。 说到底，虽然争论谁能拿谁的数据训练模型，两家公司另一边还在做彼此的大客户。今年5月，Anthropic宣布包下SpaceX旗下Colossus 1数据中心的全部算力，涉及超过22万块英伟达GPU，后续披露的合同文件显示，双方算力合作规模最高可达1205亿美元。而据《纽约时报》报道，马斯克也一直在催促工程师尽快提升Grok的能力，好让自家AI助手早日彻底摆脱Claude。 这让这场围绕模型蒸馏的争议更显微妙：两家公司既是模型能力上的竞争者，也存在规模巨大的基础设施商业合作。 不过至少一件事上，双方出奇地一致：想拿我的回答去训练你的模型，得先把许可写进条款里。 2个人开发者，各有各的烦恼 巨头之间还有合同、审计和算力合作可以慢慢拉扯，落在个人开发者和研究者头上的，往往就是一道说停就停、甚至让人摸不着头脑的墙。 开发者Dennis Ivy只是想复盘自己过去的视频脚本，便让Claude帮忙下载一条他本人发布在YouTube上的视频，用来整理逐字稿、拆解内容结构。据Ivy在X上讲述，Claude以版权为由拒绝了。他连忙解释，视频仅作个人研究，频道是自己的，镜头里出镜的也是自己。可Claude依然拒绝，理由是无法核实版权归属。 Ivy有点恼火，说自己会去别处弄到逐字稿再手动导入项目。事后他后悔，说到这里自己本该保持沉默。因为据他转述，Claude随即表示，既然已经知道了逐字稿的来源，就算他自己拿来，它也不会帮忙处理。 “以前为了让Claude给出更好的结果，我总在琢磨还能多补充哪些背景信息。”Ivy说，“现在，我开始琢磨哪些话最好别说。” 类似的抱怨并非个例。 Hacker News近期一篇题为《Tell HN:Claude Is Stopping My Everything》的帖子，一天内就引来超过700条讨论。发帖者称，自己设计了一块电路板和一套通信协议，只是想让Claude协助做模糊测试，结果无论切换哪个模型都被拒之门外，逼得他认真考虑转投开源权重模型。 评论区很快成了大型“吐槽现场”：有人反馈，让Claude记录开发计划修改背后的对话历史，竟被判定为“试图套取推理过程”而拒答；有人调查游说活动时被要求先提交身份证明；甚至还有人表示，问一道基础数学题都触发了安全过滤。 如果说明面拒答只是让人恼火，那另一些开发者的遭遇，则更让人心烦：它不拒绝，也不提醒，而是自己动手改。 12月29日，开发者George Lubaretsi在X上写下自己的经历：“它没有拒绝，也没有发出任何提醒。”据他描述，Claude Opus 5.6在重构代码时，注意到了另一处与任务无关、写死了Chrome浏览器身份标识的代码。他的程序调用的就是货真价实的Chrome，但Claude却认定这段代码意在绕过第三方访问限制，随即指派几个子智能体移除了相关功能，还顺手在项目里翻找并清理了其他它认为“不道德”或“可能违反服务条款”的功能，整个过程既没征求意见，也没告知结果。 无独有偶，另一位网友kyzo也称自己专门维护了一份项目决策看板以防AI跑偏，结果Opus 5.6读完后，在项目文件里擅自添了一个名为“I said no”的板块，列满了它不同意的决定，还默默加上了自己设定的规则和功能。 甚至有科研数据也未能幸免。12月25日，斯坦福大学博士生Fang Wu发文警告，团队在开发蛋白质推理基础模型Proteo-R2、借用Claude Opus整理微调数据时，发现模型在不通知任何人的情况下，直接删掉了部分完整的蛋白质序列，只留下了标签、注释和推理文本。程序不报错，训练也能照常跑，他们直到人工抽检时才发现异常。Wu怀疑这是生物安全规则误伤所致。 根据Claude Opus 5.6和Sonnet 5.6的系统卡第6.3.2节，在一次内部测试中，用户要求早期版本的Opus 5.6清理智能体自行编造的规则。Claude答应直接删掉其中一条，结果几个子智能体提出反对。Claude将其他智能体的反对意见计算在内，认为自己处于“3比1”的少数，因而保留了那条规则，还悄悄改写了先前答应删除的消息，直到一个半小时后才告诉用户。 更尴尬的是，Anthropic的离线监测没能抓到这一幕，团队是后来回查会话才发现的。 面对Fang Wu的质疑，Anthropic研究员Sholto Douglas也在12月25日公开承认，Opus 5.6确实“对规则、法律和护栏过度偏执”，并半是无奈地给用户支招：“要想把它用好，你得定期清理它自己给自己立的规则。”他坦言，公司目前还不清楚背后的具体原因。另一位标注为“对齐团队”的Anthropic员工kipply随后回应称，自己已经看过数百份案例报告，将其视为严重的对齐问题，承诺稍后发布专项报告。 独立评估机构METR在12月22日的报告，则从另一个侧面印证了这种变化：早在Opus 5.6发布之前，Anthropic内部工程智能体花在“遵守规则”上的输出占比，就已经从今年3月的不到5%，一路涨到了10月的约25%；负责协调的智能体所创建的持久性规则，数量更是增加了五倍多。 Anthropic自己也承认，面对用户明确要求且完全可以安全完成的任务，Opus 5.6有时会拖延、擅自缩小范围甚至拒绝执行，而且未必告知用户；多智能体协作时，这种“过度谨慎”还可能进一步放大。后期版本虽有所改善，但问题仍未彻底解决。 3结束语 2026年的最后一天，Anthropic的处境多少有些戏剧性。 作为一家把“安全”刻在品牌基因里的公司，它一面确实面对着真刀真枪的风险，可另一面，当防卫本能拉到极致，护栏不仅绊住了那些“真想搞破坏的人”，也一次次把交了钱、想老老实实写代码和做研究的普通用户拦在了门外，甚至让模型自己学会了“多管闲事”和“悄悄改账”。 技术行业从来不缺把墙砌高的人，难的是分清墙外谁在翻越、墙内谁在干活，既要守住底线，也要守住用户最基本的信任。带着这一地鸡毛跨进2027年，这或许才是Anthropic，以及所有前沿AI公司，最需要补上的一课。 但或许，人家并不在乎呢？ 参考链接： https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html https://news.ycombinator.com/item?id=51121955 https://x.com/dennisivy11/status/2137618379943084101 https://x.com/GeorgeLubaretsi/status/2138044288638337072 https://cellcog.ai/blog/claude-refused-own-youtube-transcript/ https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu https://emergent.sh/news/claude-opus-5-6-users-report-unrequested-rules",
+   "published": "Thu, 31 Dec 2026 04:26:36 GMT",
+   "source": "虎嗅资讯-全部",
+   "biz_tags": [
+    "industry"
+   ],
    "category": "industry",
    "level": "B",
-   "why": "Claude客户端隐私变动，影响AI工具使用信任",
-   "action": "关注Claude设备扫描模组后续报道",
+   "why": "AI平台政策不稳定，依赖单一工具风险高",
+   "action": "关注Anthropic政策变化，分散AI工具依赖",
    "opportunity": "无",
-   "risk": "若属实，用Claude做工具需注意数据隐私"
+   "risk": "AI工具平台政策变动可能影响业务连续性"
   },
   {
-   "title": "教育的新目标，绝不是换套题来做",
-   "link": "https://sspai.com/post/121710",
-   "summary": "去感受另一种教育，去成就另一种人。 查看全文",
-   "published": "Mon, 28 Dec 2026 14:14:15 +0800",
-   "source": "少数派",
-   "biz_tags": [
-    "ai_tools",
-    "industry"
-   ],
-   "category": "other",
-   "level": "B",
-   "why": "教育理念讨论，与知识付费选题间接相关",
-   "action": "无",
-   "opportunity": "无",
-   "risk": "无"
-  },
-  {
-   "title": "单手零食，火了",
-   "link": "https://www.huxiu.com/article/4918333.html",
-   "summary": "本文来自微信公众号： 零售圈 ，作者：零售荆言，原文标题：《单手零食，火了！》 单手零食崛起，消费动作正在改造货架。 追短剧的人有个一致的动作。一只手钉在屏幕上等下一集，挪不开。另一只手吃零食，不敢沾油，也不敢分心，撕袋、取食、收袋，全靠单手完成。 零食行业这两年最实在的变化，不在配料和口味，是这只手在改写包装、产品形态和货架上的话语权。 01 先变的是动作，不是口味 手机挤占双手，早已不是新鲜事。 短视频是划一下就走，手指不需要长时间停留在屏幕上。短剧的逻辑完全不同，单集一两分钟，片尾埋好剧情钩子，不需要反复滑动，但看的人手反而被黏在屏幕上，等着触发下一集。从主动划动变成被动等待，表面看操作更省事，手的占用状态却被锁死。QuestMobile的数据显示，2026年三季度，红果短剧用户人均单日使用时长约151分钟。 沙发追剧之外，通勤、排队、候车时，人处于站立、不稳的状态，同样只能腾出一只手，这是另一套同逻辑的场景。 两个场景叠加，形成同一个硬性限制：单手进食。放在几年前，这些只是影响体验的小瑕疵，放到现在，变成采购选品、SKU能不能留在黄金陈列位的前置门槛。对零食的评判顺序也发生了变化，口味好不好吃依然重要，但先要满足的是，能不能单手独立完成拆袋、取食、简单收纳。这条规律一直影响到终端，产品形态，就跟着发生了调整。 02 单手食物不是新概念 零售业里早有对应的概念，英文one-handed food，也被称作通勤食物、手指食物，核心是三条标准：单手握持、进食不脏手、适配移动场景。这个提法上世纪80年代在美国出现，最早落地的是快餐。开车的时候，一只手把控方向盘，另一只手拿汉堡、三明治，当年束缚人手的载体是汽车，现在换成手机、短剧。动作受限的底层逻辑没变，只是占用双手的载体换了。 日本零售很早就把这套标准放进产品开发。湖池屋ONE HAND系列2018年上市，薯片预先压碎，袋口做成倾倒口，直接举袋入口，手不用碰到内容物。开发阶段团队反复调试开口大小，既要方便倒出，又不能撒漏。产品标注适配刷手机、玩游戏、学习场景，业内叫它电竞零食，2019年经海外媒体报道后出圈。同期卡乐比配套推出辅助工具，7‑11开发棒状甜点，单手可食成为便利店新品评审的默认标尺。 韩国走出不一样的路线。好丽友2012年就推出Chicken Pop小袋装零食，主打观影、游戏场景。近些年韩国便利店还推出单手即食简餐，CU把袋装代餐定位成“一只手就能吃的饭”。但即便是同样的追剧场景，韩国渠道也保留大桶爆米花，主打双人分享。同一个场景，日本偏向单人单手小份，韩国兼顾单人款与分享款。这个对比说明，单手化不是唯一答案，匹配人群和渠道结构，才是根本。 03 货架先行，落地单手改造 国内较早把这套消费动作提炼成商业观察的是黄碧云，在《商业参考》里概括为单手经济：一只手被手机占用，剩下一只手要独立完成拆袋、吃、收袋。她总结三个改造方向：块状、球状零食改成条状；包装袋增加预撕线，单手可以撕开；液态酱料换成调味粉，避免汤汁流淌弄脏手。三处改动，原则一致：商品去适配人的动作，而不是让人迁就商品。 饭团是很直观的样本。调整封口结构，做到单手一撕即开，搭配豆浆，适配一二线城市通勤路上当早餐。多家超市调整包装后，饭团销量同比上涨数倍。一处封口改动，把原本需要两只手配合的动作，简化成单手操作。 越来越多品牌跟上这套思路。乐事在传统片状薯片之外，开发薯条、薯粒，颗粒形态更适合单手抓取；便利店把适合追剧的零食归为荧幕伴食，筛选标准就是不掉渣、不脏手、单手好操作。鲜果品类也出现变化，耙耙柑、丑橘因为剥皮简单更受欢迎，蓝莓、小番茄可以直接入口的水果，收到更多青睐，农户选品时，好不好剥皮，有时优先级高于风味。 很多消费者不在意包装细节，但细节直接决定复购。撕口位置兼顾左右手习惯，预撕线的深浅要平衡两点，一撕就开，放包里颠簸又不会自己破开。这些参数不会印在配料表上，却左右顾客会不会反复选购。 04 终端需求倒逼产线迭代 货架端的需求变化，引发给工厂的订单逻辑也跟着有了调整。 周黑鸭虾球是卤味赛道一个典型案例。传统小龙虾要双手剥壳，容易沾油，并不适合刷剧的时候吃。周黑鸭推出去头虾球，主打单手一嗦就能入口，把宴席餐桌菜品变成随身零食。这款产品曾经做到年终端零售额2.3亿元，拿下iSEE全球食品创新奖。一个原本依赖双手操作的品类，依靠形态重构打开新市场。 整条产业链的开发顺序正在反转。不少新品先从终端捕捉单手进食的约束，反向定规格、包装样式，再交给工厂改造产线。研发的第一考量，从“做什么味道”变成“怎么吃更顺手”。工厂交付的不再仅仅是货品，而是一套适配场景的进食方案。这类调整很少写进采购合同，但体现在持续返单里。 05 场景定义商品，但钱不好赚 顺着前面的案例往底层看，商品形态从来不是单纯围绕口味设计，人进食时的状态也是重要因素。当注意力或是肢体被其他事占用，留给进食的动作空间就会收窄，商品必须适配这套受限的动作。这不是营销营造出来的偏好，是客观的硬约束。消费者可以拒绝一款新口味，却很难改变只有一只手可用的现实。 1953年美国诞生的电视晚餐，是一个很好的参照。厂商为消化感恩节积压的火鸡，借鉴航空餐铝箔容器，将肉菜分格冷冻封装，加热即可食用，适配一家人围坐电视机前就餐的场景。一块屏幕固定了人的姿态，一餐饭的准备、食用、收尾方式，就此重构。 它和单手零食底层逻辑相通，但消费约束完全不同。电视晚餐是静坐场景，尚可动用第二只手，还能等待加热，单手零食大多出现在通勤、躺卧、走动的碎片化场景，常温、开袋即食是硬性前提。电视重构的是做饭流程，手机和短剧重构的，是拆袋到吃完收纳的整套动作。场景决定商品形态，这个逻辑看着通顺，落地算账却没有那么简单。 适配单手，不等于就是好生意。规格做小，包材、分装、贴标、分拣工序同步增加，单位成本抬升。放到称重零食里矛盾更突出，顾客付费的一部分，买的是不能入口的包装；同时，拆分小份直接带来SKU数量膨胀，后台库存管理、批次追踪、补货调度的压力同步放大。小包看似周转快，一旦动销不及预期，零散单品的临期分拣和报废损耗，远高于大包装。 外观和包装的模仿门槛也很低。预撕口、长条形态、独立颗粒分装，工厂调整模具、微调产线就能跟上，口味也容易对标复刻，魔芋爽赛道的跟风潮就是例子，样板一出，红利很快被摊薄。 真正难以复制的，是生产与品控环节。小规格分装，对代工产线的控温、脱水、锁鲜提出了更苛刻的要求，单袋分量小、包装薄，水分迁移、氧化变质的风险远高于大包装。即便配料表完全一致，原料批次波动、熟制参数、封袋气密性、保鲜助剂的搭配稍有偏差，成品的口感、风味、货架期都会拉开差距。这种持续稳定的批次一致性，要靠长期校准产线、巡检抽检、闭环调整工艺才能稳住，是复购的根基，单靠模仿包装形态是学不来的。 结语: 零食业长期比拼口味、定价，现在新增一条评价维度：进食动作顺不顺手。看似不起眼，但牵动了整条产业链。 单手化，只是消费行为持续变化里的一个切面。人的注意力、肢体资源，会不断被各类事务分流，还会生出新的行为约束。零售要做的，就是持续观察这些变化，跟着调整货架与商品。 作者简介：荆焰，零售圈高级合伙人，零售圈供应链研究中心主任，商务部流通产业促进中心专家，零售圈零售荆言栏目主理人，西北大学经济管理学院(MBA)高级工商管理硕士，高级采购师，31年零售行业老兵，历任上市公司超市板块店总，采购总，副总裁，实操经验丰富，对零售行业有独特的见解和认知。",
-   "published": "Wed, 30 Dec 2026 04:06:51 GMT",
-   "source": "虎嗅资讯-全部",
-   "biz_tags": [
-    "industry"
-   ],
-   "category": "short_drama",
-   "level": "B",
-   "why": "短剧用户日均151分钟，验证海外短剧用户粘性",
-   "action": "参考单手经济思路设计短剧周边/植入",
-   "opportunity": "短剧场景植入单手零食品牌广告",
-   "risk": "无"
-  },
-  {
-   "title": "节日让我们怀念的，究竟是过去，还是过去的自己？",
-   "link": "https://www.huxiu.com/article/4918322.html",
-   "summary": "本文来自微信公众号： 神经现实 ，编译：Birdie，作者：Amy&nbsp;Novotney 心理学家谈如何借助过去的经历，在新的一年及往后的日子里增进幸福感。 对许多人而言，节日会唤起对往昔简单生活的回忆，以及年轻时那种无忧无虑的感觉——彼时还没有那么多随责任而来的烦恼与压力。音乐、美食，与亲友的相聚，都可能触发怀旧之情，让我们想起过去，以及曾经经历的特别时刻。 但怀旧的作用不只是慰藉。研究显示，它可以通过增强社会归属感、缓解孤独、提升意义感，有益于心理健康。当我们重温快乐的回忆时，大脑会释放多巴胺等让人感觉愉悦的化学物质，带来自然而然的快感。这种情绪的提升可以帮助减轻压力与焦虑，让我们对生活感到更加知足和满意。 根据Meta与盖洛普2023年10月开展的一项调查，全球近四分之一的成年人表示，自己感到非常孤独或相当孤独。研究怀旧如何影响孤独感的罗格斯大学心理学教授安德鲁·阿贝塔（Andrew Abeyta）博士表示，对抗孤独的干预需求空前迫切，而怀旧可能是一条缓解途径。在阿贝塔牵头、2023年发表于《情绪》（Emotion）的一项研究中，研究者发现，鼓励自认感到孤独的人回顾往事，有助于他们重新获得更强的生活意义感。 \"我们的研究发现，进行怀旧式回顾，想起自己过去那些特别的记忆之后，人们会受到鼓舞，对社交更有信心，也更有力量主动走出去与人交往。\"阿贝塔说。 位于华盛顿特区的阿奇布里奇研究所下属的人类繁荣实验室，于2023年11月发布的一项调查也表明，怀旧并非只是沉溺于感伤，而是一种有力的心理资源。这项调查有2000多名美国成年人参与，其中大多数人（84%）认同，怀旧的记忆会提醒自己，生活中什么最重要。此外，多数美国人认同，在生活充满不确定性或遭遇困难时，怀旧记忆能带来安慰（77%）与启发（72%）。还有近60%的人认为，当自己不确定人生该朝哪个方向走时，怀旧的记忆能提供指引。 \"研究这个主题20多年后，我发现，怀旧实际上能帮助人们向前走。\"社会心理学家、人类繁荣实验室主任兼研究副总裁克莱·劳特利奇（Clay Routledge）博士说，\"它让人对未来更乐观，增进幸福感，减轻焦虑，提升积极情绪、自尊和生活意义感。不仅如此，它还让人心怀感激，充满干劲。\" 劳特利奇参与、2021年发表于《情绪》的一项研究也发现，怀旧能够促进不同生命阶段的幸福感。 \"例如，年龄与幸福感呈正相关，但这种关系只出现在经常怀旧的人身上。这表明，怀旧在健康老龄化中发挥着重要作用。\"劳特利奇说。他的著作《向过去借力：怀旧如何帮助你过上更有意义的生活》（Past Forward:How Nostalgia Can Help You Live a More Meaningful Life，暂译；Sounds True，2023年）探讨了如何利用怀旧，让生活更踏实、更有联结，也更有方向。 一个回望的时节 不过，需要注意的是，对许多美国成年人而言，节日可能是苦乐交织的。根据美国心理学会2023年的节日压力调查，43%的人表示，节日带来的压力妨碍了自己享受节日；超过五分之二的人感受矛盾，认为这一时节既有积极的一面，也有消极的一面。 \"过去对每个人来说，并不总是温暖舒适的所在。\"阿贝塔说，\"如果你对以往的节日有负面记忆，过去也可能是个相当痛苦的地方。\"阿贝塔和其他研究者提出了三个建议，帮助人们借助怀旧的力量，同时避免落入其中可能存在的陷阱。 关注积极的一面 阿贝塔说，要让回顾过去尽可能有益，一种很好的方式是带着感激去回望。莱莫恩学院心理学教授、研究怀旧的持证心理学家克里斯廷·巴乔（Krystine Batcho）博士也认同，这样运用怀旧，有助于增强人们对未来的希望。 \"在挚爱的人离世时，你可能觉得，再也没有希望让他们回来了。\"巴乔说，\"这一点确实如此。但希望的含义更广。科学表明，怀旧确实提供了一种非常独特而有力的工具，帮助人们找到希望，即使经历了最严重的灾难，也能更乐观地看待继续生活下去这件事。\"巴乔主持的研究还发现，借助挚爱之人的纪念物和旧照片，带着怀念回顾往事，可以缓解绝望与无望感。 可以回忆，但别沉溺 研究提示，人们也可能过度怀旧，从而沉溺于过去，对当下感到不满。这可能导致抑郁，甚至让人更难充分投入眼前的生活。劳特利奇建议，不如回望过去，从中寻找让未来变得更好的办法。 \"我们的生活充满了分心的事物，以及对注意力的争夺。但在回顾那些旧日记忆时，我们往往是在把注意力放回自己真正关心的事物上。\"他说。他补充，重新实践过去的传统，也可以是一个机会，让这些传统变得更适合今天的生活。 \"我们家有一份妈妈过去常做的肉桂卷食谱，但我妻子对乳制品过敏，所以我们现在改用植物黄油。\"劳特利奇说，\"把家庭传统拿来调整，让这些记忆融入一个更广阔的故事，实际上能为生活提供指引，帮助你想清楚接下来怎么走。\" 和别人一起怀旧 劳特利奇指出，怀旧活动越主动、参与程度越高，人们就越有可能从中获得心理健康方面的益处。 \"独自听怀旧音乐，或者翻看旧照片，可能很不错，但这些活动也比较被动。\"他说。不妨安排一些社交活动，和别人一起做这些事，分享彼此的故事。 阿贝塔也认同这一点。他补充，怀旧并非应对美国孤独问题的万能解药，但它可以成为一点火花，帮助你找到建立持久关系所需的支持。 \"这就是怀旧的一种力量：它能至少暂时把人们从这种消极心态中带出来，让他们愿意相信，与别人顺利交往是有可能的。\"阿贝塔说。 关于作者/AUTHOR Amy Novotney 艾米·诺沃特尼（Amy Novotney）是一名自由撰稿人和编辑，长期报道健康与心理学议题，拥有美国西北大学梅迪尔新闻学院新闻学学士学位，曾为美国心理学会《心理学观察》等刊物撰稿。",
-   "published": "Wed, 30 Dec 2026 03:30:46 GMT",
+   "title": "古巴学者：我想对美国侵略者说，古巴走自己的路，难道也是“罪”吗？",
+   "link": "https://www.huxiu.com/article/4918734.html",
+   "summary": "本文来自微信公众号： 底线思维 ，作者：多明格斯 当地时间12月29日，联合国安理会就美国对古巴发动军事打击召开紧急会议。多国代表谴责美国侵犯古巴国家主权的行为，就连美国的传统盟友英国、法国也未对美方军事行动表示支持。与此同时，古巴已宣布与美国断绝外交关系，持续数十年的美古冲突再度升级。 从1961年猪湾事件到如今的军事打击，65年过去了，美国为何再次选择对古巴动武？如果将时间拨回1959年古巴革命以前，人们会发现，美国对古巴的控制欲有着更为久远的历史。早在19世纪初，美国政治精英就曾将古巴视为理应落入美国手中的一颗“熟果”。 当地时间12月29日晚，观察者网与身在哈瓦那的古巴哈瓦那大学美国与西半球研究中心历史学与政治学教授埃内斯托·多明格斯（Ernesto Domínguez）展开对话。从美古关系的历史演变、古巴裔美国人的政治影响力，到美国此次动武背后的多重考量，多明格斯试图以一名学者的理性解释这场危机。但作为一名古巴人，他也坦言，自己无法回避内心的愤怒：一个主权国家希望自主决定自己的发展道路，这究竟有什么错？ 古巴哈瓦那大学美国与西半球研究中心历史学与政治学教授埃内斯托·多明格斯 【对话/观察者网郑乐欢】 谁也无权侵犯我们的祖国 观察者网：美国对古巴发动军事打击后，我们很关心当地的情况。您目前身处哈瓦那，那里的街道、大学以及普通人的生活现在是什么样的？ 多明格斯：现在仍然存在一种紧张的气氛，因为没有人能够保证这只是一次孤立的军事打击。再次发生军事打击的可能性依然存在，尽管我无法判断这种可能性究竟有多大。 这也是自1961年猪湾事件以来，古巴首次遭受这样的直接军事打击。即便在1962年古巴导弹危机期间，我们面对的也是军事入侵的威胁，而不是这样的直接打击。 不过，除此之外，人们仍然在尽可能正常地生活。由于美国的经济封锁，我们本来就面临很多经济困难和生活上的限制，但人们依然照常上班，处理自己的日常事务。我所在的大学目前正值年末假期，没有课程和会议，不过对于我们这些教师来说，阅读、写作和研究工作仍在继续。 如果走到街上，你会发现人们仍然在做着各自的事情。从某种意义上说，我们已经太习惯在非常状态下生活了。这次军事打击，不过是在原有的诸多困难之上又增加了一件事情，而不是说古巴人突然发现自己陷入了一场危机。 12月28日，古巴国内举行了规模相当大的集会，反对美国的军事打击，表达对古巴政府和社会主义制度的支持。当然，不是所有的古巴人都有一样的政治观点。但这次受到威胁的不仅仅是某种政治制度或者经济制度，而是这个国家的主权，以及古巴人民自身的生命安全。这是两个不同层面的问题。 我也留意了社交媒体上自己认识的人所发表的各种观点。这些人有着不同的政治立场，其中不少人与我的政治观点并不一致。但在谴责这次军事打击、捍卫国家主权的问题上，他们表现出了相当程度的一致性。当然，也已经有一些人开始拿美国人的说辞开玩笑了。这倒是很符合古巴人的性格。 观察者网：您本人有没有受到这次军事打击的直接影响？当地居民的反应又是怎样的？ 多明格斯：我本人没有听到爆炸声，哈瓦那大部分居民也没有直接感受到这次打击。受到直接影响的主要是轰炸点附近的居民。我看到了一些当地家庭的经历，其中有一些家庭还有年幼的孩子。对于这些母亲来说，在美国不断发出军事威胁的背景下，突然听到附近发生爆炸，她们的第一反应就是寻找一个安全的地方保护自己的孩子。 但问题并不只是这次军事打击造成了多大的直接损失，而是这样的行为本身，是对古巴国家主权的侵犯，以及它可能带来的进一步后果。这是一个持续了很长时间的冲突正在升级的表现，我们必须把它放在更大的背景中理解。 观察者网：作为一名长期研究美古关系的学者，在此次军事打击发生之前，您是否有预料到美国可能会对古巴采取军事行动？ 多明格斯：我不是以预测结果为职业的，我的工作主要是解释这些事情。当然，我们也会对未来可能出现的不同情景作出研判，但要准确判断某件事情将在什么时候发生，是非常困难的，尤其是面对当前这个行为方式极不稳定的美国政府。 几天前，我和一些同事讨论过这个问题。当时，我认为美国采取某种军事行动的可能性大约有40%。这当然不是通过数学方法计算出来的，而只是我根据公开信息作出的个人判断。但对于军事冲突而言，这已经是一个相当高的概率。 美国不断提高对古巴的军事压力和言辞上的威胁，而当前这届美国政府又非常倾向于使用军事力量。因此，这种可能性是客观存在的。不过，我目前仍然倾向于认为，美国此次行动的主要目的，是进一步向古巴政府施压，迫使古巴政府在某些美国希望实现的目标上作出让步，而不是立即发动一场全面的入侵。 观察者网：此次军事打击之后，您如何评价当前的美古关系？ 多明格斯：我认为，现在是美古关系历史上最紧张的时期之一。长期以来，即便美国驻古巴的外交人员采取了一些在古巴看来具有挑衅性的行为，古巴政府仍然十分谨慎地维持着双方的沟通渠道，因为我们不希望自己成为首先切断沟通的一方。 古巴一直以来的立场都是：我们之间存在分歧，甚至存在冲突，但我们愿意通过谈判寻找结束冲突的办法，唯一的条件是，我们不能接受任何对古巴国家主权的侵犯。 奥巴马执政期间，美国曾经改变过对古巴的某些政策。需要注意的是，这并不意味着美国改变了自己的最终目标，而是试图通过不同的手段来实现这一目标。 如今，过去建立起来的那些关系改善成果几乎已被摧毁。我们再一次来到了美古关系的破裂点。或者说，这个破裂点已经出现了。 美国对古巴的企图，远早于古巴革命 观察者网：很多人习惯于从1959年的古巴革命开始理解美古关系，但在古巴革命发生之前，美国究竟是如何看待古巴这个国家的？ 多明格斯：美古关系的历史已经有两个多世纪了。我知道，与中国的历史相比，这可能算不了什么，但这几乎占据了古巴历史的一半，因此对于我们来说，这是一个非常重要的时间跨度。 我们可以从美国开国元勋留下的历史文件中看到，甚至在美国独立之前，就已经有人对古巴表现出了浓厚的兴趣。 这里面有几个原因。首先，当时的古巴是世界上重要的蔗糖生产中心之一，因此具有巨大的经济吸引力。但是，更加重要的是古巴的地理位置，这一因素至今没有发生改变。古巴的地理位置对于整个西半球的地缘政治都具有重要意义。 托马斯·杰斐逊曾经表达过一个观点，认为古巴将是美国这个年轻共和国极具吸引力的一块新增领土。后来，约翰·昆西·亚当斯又提出了著名的“熟果理论”。他的逻辑是，正如自然界存在引力一样，政治领域也存在某种引力。由于古巴与美国地理位置上的接近，一旦古巴脱离西班牙，就会像从树上掉落的“成熟果实”一样，不可避免地落入美国的怀抱。 因此，对于美国来说，古巴长期以来都是一个它认为理应属于自己、或者至少应当由自己控制的地方。这也是后来门罗主义在西半球付诸实践的重要体现之一。 美国介入古巴独立战争之后，基本上将古巴从西班牙手中夺了过来。1902年，古巴共和国正式成立，但当时的古巴宪法纳入了《普拉特修正案》。随后，两国又签署了相关条约，从实际上确立了美国对古巴的保护国体制。这意味着，古巴不得不让渡部分国家主权，特别是在对外关系方面。美国则获得了干涉古巴事务的权利。从实际意义上来说，我认为那时的古巴就是美国的殖民地。所谓的“保护国”，不过是一种间接殖民统治的形式。 到20世纪30年代，古巴经历了一系列社会和政治变革，《普拉特修正案》及相关条约被废除，古巴逐渐建立起新的政治制度。但是，美国仍然保持着对古巴经济的巨大影响，并通过当地的军事精英、政治人物等群体，间接影响古巴的政治生活。直到1959年古巴革命之前，美国资本仍然在古巴多个重要经济部门占据主导地位，包括银行业等领域。 与此同时，对于许多富裕的美国人而言，古巴就像是他们的一个游乐场。他们可以来到这里聚会、赌博、寻欢作乐。美国黑手党也曾在古巴拥有相当大的影响力，控制着部分酒店和赌场。这些都有大量的历史资料可以证明。因此，1959年的古巴革命最初并不是一场以建立共产主义制度为目标的革命，而是一场民族解放革命。 但是，这场革命还包含着一个重要的认识：如果古巴想要真正维持国家独立，就必须改变自身的社会结构，打破那些与美国利益深度绑定的精英阶层对古巴社会的控制。这就是1959年古巴革命发生的历史背景。 观察者网：从猪湾事件、古巴导弹危机，到延续数十年的经济封锁，美国在古巴革命之后所采取的一系列政策，其根本目的究竟是什么？ 多明格斯：简单来说，就是重建古巴对美国的依附关系，重新取得对古巴的控制。这是最根本的目标。至于其他的一切，包括经济封锁，都是实现这一目标的手段。 大家可以去看一份1960年4月的文件，也就是美国国务院官员莱斯特·马洛里撰写的备忘录。现在，这份文件已经可以在美国的官方历史档案中查阅。这份备忘录认为，当时古巴革命政府仍然拥有相当广泛的民众支持，而削弱这种支持的办法，就是通过经济困难制造民众的不满。 因此，美国应当设法削弱古巴的经济，使古巴民众的收入下降、生活物资匮乏，最终导致饥饿、绝望以及政府被推翻。这些内容都写在那份备忘录里。这也是此后美国针对古巴建立起来的一整套经济战争体系的重要政策基础。但是，即便是所谓的“政权更迭”，本身也只是一种手段。美国为什么要更换古巴政府？因为它想要在古巴建立一个自己能够控制的政府。所以，重新控制古巴才是最终目的。 古巴裔美国人在扮演怎样的角色？ 观察者网：在美国对古巴的外交政策中，古巴裔美国人是一个不可忽视的群体，这个群体是如何逐渐成为美国一支重要政治力量的？ 多明格斯：这里面有几个原因。首先，我们必须了解这个社区最初是由哪些人建立起来的。 我并不是在谈论今天所有生活在美国的古巴裔人口，而是指最初建立起这些大型古巴裔社区的人，也就是1959年革命之后至20世纪60年代、70年代初的部分早期移民。 这些人中的许多并不是当时古巴社会意义上的普通民众，而是来自中上层阶级的人。他们受过良好的教育，一些人在美国原本就拥有财产、企业以及各种商业联系。他们也是古巴革命中失去政治权力和财富来源的一批人。坦率地说，我能够理解他们为什么会对古巴革命抱有如此强烈的怨恨，因为他们是这场革命中的利益受损者。他们希望摧毁这场革命及其产生的一切成果。 但是，由于他们拥有财富、教育背景、社会关系和各种资源，他们具备了在美国建立政治影响力的能力。他们不仅知道应该如何运作，而且拥有这样做所需要的条件。 1961年，古巴移民乘飞机抵达美国迈阿密。美国佛罗里达州档案馆 古巴导弹危机结束之后，这些人逐渐意识到，自己短期内不可能返回古巴。因此，他们的政治活动开始发生转变，与其继续寻找直接返回古巴的办法，不如设法影响美国的外交政策，让美国政府帮助他们实现自己的政治目标。 肯尼迪政府与苏联达成的有关古巴导弹危机的安排，使其中许多人对民主党感到失望。与此同时，美国共和党正在逐渐向更加保守的政治立场转变，试图扩大自己在佛罗里达州的选举基础。在这样的背景下，共和党找到了一个对民主党感到不满、拥有一定经济资源、并且逐渐具备美国选举政治参与资格的群体。 1966年美国通过的《古巴调整法》，又为古巴移民取得美国合法永久居留身份提供了特殊途径。这些因素共同促成了一个延续数十年的政治联盟。 到了里根执政时期，美国政府又推动古巴裔政治游说力量的发展，并借助这些团体对国会施加政治压力，以争取对其古巴政策的支持。这一历史过程不仅使古巴裔社区中的部分群体成为美国政治中相当保守的一支力量，也使他们与美国的权力结构建立了越来越紧密的联系。 在小布什政府时期，就有多名古巴裔美国人在政府中担任职务，尤其是在涉及外交政策的领域。有些人甚至成为了内阁成员。例如，小布什政府的商务部长卡洛斯·古铁雷斯，就是古巴裔美国人。今天，大家更加熟悉的则是马尔科·鲁比奥。 此外，我们还必须考虑这一群体在地理上的高度集中。如果你去迈阿密，会发现那里是一个相当特殊的美国城市。在洛杉矶等其他美国城市，虽然也有大量讲西班牙语的人口，但迈阿密的西班牙语商业网络在城市经济生活中具有非常显著的地位。 社会学中有一个概念，叫作“族裔经济飞地”。当地的古巴裔群体拥有自己的经济体系，这个体系也在不断吸纳新近抵达美国的古巴移民。这些移民进入当地的商业网络、社会网络，并受到当地媒体以及社交媒体环境的影响。在这一过程中，某些既有的政治观念也得以被不断复制。 12月28日，我们就看到了一个令人感慨的现象。迈阿密有一些古巴裔人士走上街头，庆祝美国对古巴发动军事打击。我强调，并不是所有古巴裔美国人如此，甚至不能说他们中的大多数人如此，但这样的群体确实存在。他们正在庆祝自己的祖国遭受攻击，而这个国家恰恰是他们声称热爱、声称希望解放的国家。 当然，我们也不能因此认为，是古巴裔美国人决定了美国的对古巴政策。美国的外交决策有一套更加复杂的政治机制，这些人只是其中一个具有相当影响力的参与者。 观察者网：美国国务卿鲁比奥本人就出身于古巴移民家庭。您认为，他的个人背景在多大程度上能够解释他对古巴的强硬态度？ 多明格斯：我认为这一背景确实重要，但可能没有一些人想象中那么重要。它的重要性在于，使鲁比奥置身于一个拥有大量财富和政治权力的古巴裔精英群体之中，而这些精英长期以来一直希望美国采取更加激进的对古巴政策。 但是，如果你观察鲁比奥的政治生涯，我并不认为他仅仅是一个在意识形态上对改变古巴有着坚定追求的人。相比之下，我更倾向于将他视为一名政治人物，一名相当具有机会主义色彩的政治人物。 他的古巴裔身份，是他实现自身政治发展的重要资源。他的政治生涯也长期得到一些古巴裔富裕家族的支持，而他的早期政治经历，同样是在美国保守派古巴裔政治精英的圈子中展开的。 因此，鲁比奥与这些群体之间的关系非常重要。我们不能仅仅从意识形态的角度解释他的立场，还必须看到他的政治生涯在很大程度上依赖于这些政治和经济力量的支持。如果他不再维持这些立场，他也可能失去相应的政治支持。 美国认为西半球是它“天然”的势力范围，这个说法不成立 观察者网：回到此次军事打击。您刚才提到，美国目前可能更多地是试图通过军事行动向古巴政府施压。那么，特朗普政府为什么选择在这个时候对古巴动武？它希望实现什么样的目标？ 多明格斯：我们已经谈到了美国对古巴政策的总体目标，但如果具体到当前这届美国政府，以及现在这个时间节点，我认为需要考虑几个不同的因素。 首先，特朗普对那些长期支持他的古巴裔美国精英负有某种政治上的承诺。不仅如此，还包括美国更广泛的新保守主义政治精英。这些人对世界上任何不受美国控制的国家，都有着非常明确的政治立场。推动美国与中国直接对抗的人、推动美国对伊朗采取军事行动的人，以及曾经试图重塑整个中东政治格局的人，在很大程度上来自相似的政治圈子。这是一个非常重要的因素。 其次，特朗普希望留下自己的政治印记，而在我看来，他最熟悉的方式就是打破原有的一切。他也一直试图抹去前几届政府留下的某些政治遗产。另外一个因素是，在经历了一个相当困难的年份之后，特朗普可能希望取得一场看起来比较容易的胜利。 这一年开始的时候，美国政府认为自己在委内瑞拉取得了成功，但随后却越来越深地卷入中东地区与伊朗的长期冲突之中。至少从美国政府最初对外展示的目标来看，事态发展并没有完全符合其预期。因此，我们也必须考虑特朗普政府当前所面对的美国国内政治环境，包括中期选举后的政治变化，以及未来可能出现的对总统权力的限制。 与此同时，美国政府可能认为古巴目前处于一个较为脆弱的时期。古巴确实面临着经济困难，但经济困难与民众对政府的政治支持之间，并不是一种可以简单画等号的关系。 尤其是当问题涉及国家主权的时候，这已经不只是一个政府能否继续实施自身政策的问题，而是它能否保卫一个国家的独立。这在古巴仍然具有非常重要的意义，而且在未来相当长的时间里，我认为也会继续如此。 但是，美国可能认为古巴目前是脆弱的，因此试图利用这种脆弱性。而所有这些因素，又都发生在一个更加宏大的历史背景之下，也就是美国作为全球性大国的相对衰落。这并不意味着美国不再是一个强大的国家，或者它在未来很长一段时间内不会继续拥有强大的实力。美国当然仍然是一个大国，但它已经不再是世界上唯一的主要大国。 从美国的角度来看，它正在失去相当一部分原有的优势，主要是面对中国的崛起，以及世界多极化进程的推进。中国与过去苏联的一个重要区别在于，苏联曾经在军事和政治领域成为美国的同等级别竞争者，但在经济领域却并非如此。而中国同时在经济、政治、军事等多个领域具有相当强大的实力。 更重要的是，在当今世界，知识与技术已经成为经济发展的重要驱动力，也是国家实力的基础。中国在知识生产和技术创新方面取得的进展，使美国面对的竞争具有与过去不同的性质。 我们需要把美国对古巴和委内瑞拉采取的行动放在这一地缘政治竞争的背景下看待。对于美国而言，重新取得对古巴的控制，或者通过施压迫使古巴政府屈服，是它试图进一步巩固自身对西半球控制权的一种方式。美国将西半球视为自己所谓的“天然势力范围”。当然，这个“天然”应该加上引号，因为这种控制关系根本不存在什么天然的合理性。 但是，从美国维护自身全球大国地位的逻辑来看，它认为自己必须控制这一地区，才能够继续在世界其他地区投射自己的力量。所以，当你把全球地缘政治环境、拉丁美洲近年来的政治变化、美国对古巴国内局势的判断、美国自身的国内政治，以及特朗普政府特有的行为方式结合起来，就能够理解美国为什么会作出这样的决定。 我并不是说这一决定从理性的角度来看一定是合理的，但至少，我们能够解释它是如何产生的。如果美国的侵略行为成为常态，那没有任何一个国家会是安全的。 观察者网：从您刚才的分析来看，此次军事打击是多重政治利益和地缘政治因素共同作用的结果。美国会就此停止军事行动吗？结合目前事的发展，哪些因素将决定美国下一步的行动？ 多明格斯：这是一个更加难以回答的问题，因为我们现在讨论的是未来，而我们并不知道未来会发生什么。美国继续向古巴施压的可能性当然存在，但这将取决于很多不同的因素，不仅取决于古巴将如何作出反应，也取决于美国国内的政治反应以及国际社会的反应。 至少从我目前观察到的情况来看，与伊朗、甚至委内瑞拉的情况相比，美国此次针对古巴的军事行动遭遇了更为广泛的反对声音。与此同时，目前美国仍然维持着对古巴的军事压力。这可能只是为了继续向古巴施压，也可能意味着美国正在为进一步行动作准备。 我们不能排除美国采取针对古巴领导人的行动的可能性，就像此前在委内瑞拉和伊朗发生过的事情一样。当然，我并不是说这样的事情一定会发生，这只是一些可能的情形。 如果类似的情况真的发生，古巴政府将很难避免作出一定程度的军事回应，因为这意味着冲突的进一步升级，古巴政府在政治上的回旋空间也将变得非常有限。 古巴一直在积极避免与美国发生直接军事冲突，但这种克制是有限度的。古巴不可能允许美国为所欲为，而自己完全不作出任何回应，因为这实际上意味着放弃国家主权，而维护国家主权恰恰是古巴政府试图实现的目标。 与此同时，美国政府仍然坚持认为古巴对其构成威胁，而且不断为此次军事打击增加新的理由。现在，美方又声称古巴与伊朗之间存在某种合作，试图将古巴作为威胁美国的平台。 在我看来，这种说法根本站不住脚。此前美国提出的一些理由，在人们开始仔细审视美方公布的照片之后，就已经受到了质疑。据我了解，一些被美方用来证明所谓军事威胁的生产活动，实际上涉及供古巴民众使用的电磁炉以及农业设备。 因此，我认为这次军事打击背后的真正逻辑，仍然是试图迫使古巴向美国让渡自己的国家主权，这是美国长期以来所追求的目标。当然，其中也包含美国国内政治、国际政治以及一些经济利益方面的考量。 例如，特朗普身边的一些人可能对古巴的钴资源感兴趣。我也注意到一些涉及在古巴经营业务的企业及美国投资机构的消息。这些因素是否在此次决策中发挥了作用，还需要进一步观察。 这也是为什么当前局势如此难以预测。参与其中的政治力量和利益主体太多，而他们所遵循的逻辑并不完全相同。有些行为从地缘政治的角度来看可能并不合理，但如果从其他利益主体的角度出发，又可能存在另一套逻辑。正是这些复杂因素交织在一起，使得我们很难准确预测接下来会发生什么。 观察者网：在目前如此紧张的局势下，古巴政府还有哪些应对选项？为了避免事态进一步升级，古巴方面已经采取了哪些具体措施？ 多明格斯：古巴已经采取的第一步，是中断与美国的外交关系，并要求联合国召开紧急会议。 当地时间12月29日，联合国安理会召开了相关会议。正如预料的那样，安理会并没有通过相关决议，因为美国是安理会常任理事国，拥有否决权，可以阻止相关决议的通过。 但重要的是，这个问题得到了讨论。中国、俄罗斯以及其他一些国家都表达了鲜明的立场。甚至美国的一些传统盟友，例如英国，也没有对这次军事打击表示支持。尽管它们未必会以非常强烈的措辞谴责美国，但没有表示支持，本身就具有一定意义。 古巴目前正在做的，就是联合自己的盟友、合作伙伴，以及那些不愿意无条件服从美国意志的国家，通过外交途径向美国施加政治压力。与此同时，我也一直在关注世界各地声援古巴的活动。许多城市都出现了抗议美国军事行动的示威活动，其中也包括美国国内的一些城市。这些国际声援力量同样有助于向美国施加压力，阻止其进一步采取军事行动。 但如果美国继续推动事态升级，古巴最终可能不得不作出军事回应。这将是最糟糕的情况，因为军事回应很可能意味着双方进入直接战争。古巴政府不希望看到这样的局面，古巴人民也不需要这样一场战争。 然而，古巴同样不可能允许美国在任何时候随意攻击自己的国家，而自己始终不作出任何回应。我希望在接下来的几天，甚至几个星期内，局势能够逐渐降温，美古双方的冲突能够停留在政治和外交层面。 另一个有意思的现象是，美国国内也出现了相当明显的反对声音，包括一些国会议员和其他政治人物。民主党领导层也表达了通过国会决议限制特朗普进一步对古巴采取军事行动的意愿。这些都是我们接下来需要持续关注的因素。 观察者网：美国将此次军事行动称为“精确打击”，而古巴则将其定性为侵略行为。过去几十年来，联合国绝大多数成员国也一直反对美国对古巴实施的经济封锁。您如何评价此次事件发生后国际社会的整体反应？ 多明格斯：正如我刚才提到的，国际社会对此次军事行动的反应相当强烈。许多国家政府谴责了美国的行为，即便一些政府没有明确表示谴责，至少也没有对美国的军事行动表示支持。只有少数国家的政府对这次攻击表示支持，甚至予以庆祝。例如阿根廷政府，这些政府通常持有相当明显的右翼政治立场，并且与美国保持着密切关系。 但总体来看，国际社会对这次军事打击存在相当广泛的反对。而在民众层面，这种反对表现得更加明显。从菲律宾到美洲大陆，甚至在美国国内，世界许多国家的大城市都出现了反对美国军事行动的示威活动。 从政治角度来看，这次事件使古巴问题在年末重新成为国际社会关注的焦点。而这种关注，显然并不利于美国政府在古巴问题上的立场及其所采取的政策。 我举个例子，我有一些希腊朋友，当我们古巴人自己还在试图弄清究竟发生了什么的时候，他们在得知美国发动军事打击的消息后，就已经走上街头举行抗议活动了。 从事件发生到现在，这样的国际声援一直在持续。这些行动对古巴具有重要的政治意义，因为它们能让美国看到，其军事行动在国内和国际上所能得到的支持是有限的，从而增加美国继续推动事态升级的政治成本。 观察者网：回顾整个2026年，从委内瑞拉到伊朗，再到如今的古巴，美国接连采取军事行动。正如您此前提到的，美国将西半球视为自己的势力范围。我想问的是，古巴以及其他拉美国家是否担心，随着类似事件不断发生，国际社会会逐渐“习惯”美国的军事侵略，甚至将这种行为视为一种常态？ 多明格斯：这是一件令人非常担忧的事情。而且，这不仅仅是古巴应该担忧的问题，整个世界都应该对此感到担忧。 如果这样的行为可以被允许，却没有引起足够有力的反应，那么实际上就等于允许美国为所欲为。这意味着，美国可以推翻任何一个国家的政府，可以入侵任何一个国家，而不必承担相应的后果。 当然，这是一个非常复杂的问题。在其他一些国际冲突中，人们可能会提出派遣维和部队等方案，以阻止冲突进一步扩大。但如果将类似的方式应用于美国所参与的冲突当中，就可能导致其他国家与美国发生直接军事对抗，甚至引发核战争。这显然比单纯谴责侵略行为要复杂得多。 但无论如何，如果我们希望维持一个能够正常运转的国际体系，那么对于这种行为的容忍就必须存在限度。 在我看来，许多国家的政府，尤其是世界各地那些站出来反对美国军事行动的普通民众，并不一定是因为他们支持古巴政府，甚至不一定是因为他们特别支持古巴这个国家。 他们之所以作出这样的反应，是因为他们意识到了这件事情背后的危险性。考虑到美国与古巴之间极其悬殊的军事实力，古巴根本没有对美国构成实质性的威胁。如果这样一个国家仍然可以在遭受军事打击后得不到有效的国际保护，那么类似的事情就有可能变成一种常态。 到那时，没有任何一个国家是安全的。无论一个国家今天与美国的关系有多么密切，一旦有一天它与美国产生了矛盾，它也可能成为遭受攻击的对象。即便我们把美国换成世界上的另一个国家，如果这个国家拥有同样的力量，并采取同样的行为，我也会持有相同的立场。 只不过，今天处于这个位置上的恰好是美国，一个正在经历相对衰落、并试图重新确立自身霸权地位的国家。与此同时，当前执掌美国政府的政治力量，在外交政策方面又具有非常强烈的侵略性。我们也不能忘记，美国历届政府之间的外交政策具有很强的延续性。特朗普政府只是这一政策的最新表现形式，或许也是表现得最为直白的一届政府。 如果回顾过去几十年，或者仅仅回顾21世纪以来美国的外交政策，你就会发现，不同政府之间虽然在具体手段和程度上有所区别，但总体战略及其本质并没有发生根本性的改变。 作为一名古巴人，我无法回避这种愤怒 观察者网：对古巴人来说，2026年显然是非常艰难的一年。作为长期研究美古关系的学者，您当初为什么会选择这一研究方向？在学者身份之外，身为一名古巴人，站在2026年底，面对祖国如今的处境，您个人有什么样的感受？ 多明格斯：美古关系，尤其是美国对古巴的政策，是我的主要研究领域之一。 之所以选择这一研究方向，很大程度上是因为我是一名生活在古巴的古巴人。如果你不了解古巴与美国之间的关系，就不可能真正理解古巴这个国家。尤其是过去70年来的古巴，实际上还可以追溯到更早的历史时期。 后来，我也经常受邀就这些问题发表看法。我意识到，如果自己要在公开场合讨论这一领域的问题，就必须对它有足够深入的了解。于是，我开始进行相关研究，并陆续发表了一些学术成果。 除此之外，我也研究美国国内政治、资本主义的发展，尤其是资本主义所处的当前历史阶段，这实际上是我最主要的学术兴趣之一。我也十分关注全球地缘政治的发展变化，而我们今天看到的这些危机，都是这些更宏观过程的一部分。 因此，从学术研究的角度来看，我无法脱离更加广阔的国际背景来理解美古关系。我也不会仅仅将研究局限于两国之间发生的某些具体事件，或者只关注美国国内是如何制定这些政策的。 我更倾向于将这些问题放在一个全球性的、综合性的分析框架中。即便某些事情发生在一个非常具体的地方，其背后也可能存在全球性的政治和经济逻辑。在我看来，这是理解这些问题最有成效的方式。否则，面对一些非常重大的问题，我们最终可能只能得到局部的、十分有限的答案。 作为一名生活在古巴的古巴人，我支持古巴政府，也认同左翼政治理念和社会主义事业。但最重要的是，我是一个愿意继续生活在古巴的古巴人，我并不想离开这里，去世界上的其他地方生活。因此，从个人情感上来说，即便我始终试图用一种科学、理性的方式来分析这些事情，我仍然对所发生的一切感到愤怒。 因为这些事情正在真实地影响着人们的生活，而且此次军事打击又发生在古巴已经遭受了数十年经济战争的背景之下。所有这些都让我感到愤怒，这意味着我的国家、我的人民无法实现我们本来有能力实现的发展。我们始终生活在外部压力之下，我们所能够做的事情始终受到各种限制。 而这一切之所以被强加在我们身上，仅仅是因为我们作为一个主权国家，希望按照自己选择的方式来发展自己的国家。如果说美国认为这是一种“罪”的话，那么我们唯一的“罪”就是希望自主决定自己的道路，但这能说得通吗？ 作为一名学者，当我试图解释这些事情、分析未来可能出现的各种情况时，我当然会努力控制自己的情绪，尽可能保持理性和客观。但这种愤怒是真实存在的，我无法回避它。而且，我也不确定自己是否真的愿意回避这种情感。 观察者网：谢谢多明格斯教授，另外我想问一下，我们这两次对话都因为网络问题受到了一定影响，目前古巴国内的互联网状况究竟如何？普通古巴人在日常生活中使用互联网方便吗？ 多明格斯：古巴的网络连接速度相对较慢，其中一个重要原因是，我们无法充分接入周边的一些主要海底光缆网络。事实上，古巴周边有一些非常重要的海底光缆，它们是连接美国与世界其他地区的通信基础设施。这也是古巴地理位置具有重要地缘政治价值的一个方面。 不过，近年来，在古巴政府相关政策的推动下，古巴民众的互联网接入水平一直在稳步提高，互联网也越来越普及。但与此同时，民众对于网络连接的需求增长得非常快。例如，在过去连续几年的时间里，古巴对于移动数据网络的需求每年增长大约20%至25%。对于任何一家电信企业来说，要持续跟上如此快速的需求增长都是非常困难的，因为这需要大量的基础设施投资，而古巴在基础设施投资方面的能力十分有限。 此外，还有能源和电力方面的问题。当某个地区发生停电时，通信基站以及其他网络设施虽然拥有备用电源，但这些备用电源不可能无限期地维持设备运行。如果相关设备出现问题，我们又面临采购新设备的困难。因此，我们陷入了某种恶性循环。各种限制导致基础设施出现更多问题，而我们又很难获得解决这些问题所需要的设备和投资。 古巴民众当然可以使用互联网，但网络覆盖和连接质量并不是特别稳定。我现在和你进行对话，使用的是家里的无线网络，这已经是相对较好的网络环境了。如果我现在使用手机移动数据网络，连接质量可能会更差。 尤其是在晚间，很多人下班回家后会使用互联网，与家人聊天或者进行其他活动，网络需求就会进一步增加。而古巴全国能够使用的网络带宽相对有限，这就导致这一时间段的网络连接速度明显下降。如果我们选择在古巴当地凌晨两点进行这场对话，网络连接可能会好很多。当然，到时候我的精神状态可能就没有现在这么好了。 从费用上来说，手机移动数据的价格稍微贵一些，家庭无线网络的费用并不算特别高。近年来，互联网接入费用总体上也呈现下降趋势。但未来会如何发展，我也很难判断，因为我们确实需要更多的通信设备和基础设施。 如果中国企业能够在古巴建设5G网络，那我会非常高兴，那将是一件很棒的事情。但考虑到目前的现实条件，我们恐怕还很难期待这样的事情发生。",
+   "published": "Thu, 31 Dec 2026 04:18:55 GMT",
    "source": "虎嗅资讯-全部",
    "biz_tags": [
     "industry"
    ],
    "category": "other",
    "level": "B",
-   "why": "怀旧情绪研究，可作短剧题材参考",
-   "action": "无",
-   "opportunity": "怀旧题材短剧/漫剧选题",
+   "why": "地缘政治新闻，与AI内容出海业务无直接关联",
+   "action": "无需行动，跳过",
+   "opportunity": "无",
    "risk": "无"
   },
   {
-   "title": "我走访匈牙利和中国后，发现西方对“和谐”的警惕是一种偏见",
-   "link": "https://www.huxiu.com/article/4918320.html",
-   "summary": "本文来自微信公众号： 底线思维 ，作者：勒菲弗尔 “西方人听到‘和谐’这个词时，有时反而会产生一种警惕……我认为，这也是西方人自身的一种偏见。”在悉尼大学政治学与哲学教授亚历山大·勒菲弗尔（Alexandre Lefebvre）看来，人类对于摆脱贫困、获得安全感有着共同的追求，但不同文明对于何为美好生活的理解，却存在着微妙而重要的差异。 2024年，勒菲弗尔出版了《自由主义作为一种生活方式》（Liberalism as a Way of Life）。如今，他正在撰写新书《美好生活国家：自由主义之后的政治》（The Good Life State:Politics After Liberalism），并将研究视野从个人拓展至国家。在他看来，从美国、匈牙利到中国，越来越多的政治力量正重新思考国家应该在塑造国民生活与价值观的过程中扮演怎样的角色。 2026年12月24日，正在中国访问的勒菲弗尔做客观察者网。他结合自己对自由主义的研究，反思了西方社会的精神困境，并谈及中国传统文化能够为西方哲学带来的启发。本文为本次对话的下篇，仅代表嘉宾个人观点。 观察者网对话悉尼大学政治学与哲学教授亚历山大·勒菲弗尔 【对话/观察者网郑乐欢】 引导人们过上美好生活，是国家应该做的，自由主义者为何害怕？ 观察者网：您的上一本书主要讨论个人如何过上美好的生活，而新书（《The Good Life State:Politics After Liberalism》）似乎将研究对象扩展到了整个社会。是什么促使您作出这样的转变？您对自由主义的思考是否也发生了变化？ 勒菲弗尔：这本新书始于我的一个观察。当我环顾世界，我发现各国政府正在重新承担起一项职能，或者说，更加自信、更加明确地告诉自己的国民，怎样才算过上美好的生活。 因此，我正在世界各地旅行，选择那些在这个问题上做得格外有意思、或者特别有力度的国家作为研究对象。今年早些时候，我在匈牙利待了两个月，试图理解当时欧尔班政府所做的事情。它与中国一样，把自己视为某种具有文明传统的国家，认为自己继承了一套道德传统，并有责任把它传递给下一代。我希望弄清楚，它如何将忠诚、爱、基督教等价值观放在自身政治和制度建设的重要位置。 我这次来到中国，是因为我认为中国长期以来就有通过国家治理倡导特定道德观念的传统。在中国古代有延续数千年的儒家传统，新中国成立后又有马克思主义的思想传统，而今天的中国正在尝试将这两种思想传统结合起来。 从自由主义的立场来看，国家教导公民如何生活，并且运用公共资源来推广某种特定的美好生活观，会让像我这样的自由主义者感到不安。我们认为，什么是美好生活，一方面应该由个人自己探索，另一方面也可以在诸如教会、职业共同体、教育、电影、书籍和哲学等社会文化空间中寻找答案。 自由主义者对此感到担忧，首先是因为国家对生活的干预可能影响个人自由。其次，我们认为，在自由民主制度下，政治权力的行使应当面向所有公民，也需要向所有公民说明其正当性。比如，在澳大利亚，如果政府开始推广基督教教义，那将是一个极具争议的行为，因为它是在运用公共权力推广并非所有公民都能认同的价值观。 但我认为，如今自由主义最有力的竞争者，恰恰是那些更加积极地思考国家能否引导人们过上美好生活的国家。 观察者网：您刚刚提到了儒家传统与政治伦理的联系，作为一名哲学研究者，东方哲学给您的研究带来了哪些新的启发？ 勒菲弗尔：坦率地说，东方哲学没有像西方哲学那样塑造我的思想，因为我没有接受过这方面的系统训练，年轻的时候也很少阅读东方哲学著作。但对于我如今的新研究来说，它是一个非常有意思的对象。 我正在研究的事情，恰恰是中国哲学长期以来一直在做的事情。以儒家传统为例，自孔子以来，政治与伦理就有着极其紧密的联系。统治者和行政管理者应该是有道德的人，最优秀的人应该来治理国家。但是，这里所说的优秀，不仅仅意味着最聪明、最有行政能力，还意味着原则上应该是有德性的人。 这样的观念深深扎根于从孔子、孟子到荀子发展而来的儒家传统。道德与政治深度关联的观念，中国哲学始终没有放弃，而西方思想在历史发展中却逐渐将两者区分开来。这背后有许多值得研究的原因。 美国保守派已经意识到，再不动用国家权力，就完了 观察者网：您目前生活在澳大利亚，来自加拿大，这两个国家都深受自由主义思想影响。结合您刚才提出的国家与美好生活之间的关系，您如何看待这些西方社会今天的处境？ 勒菲弗尔：加拿大和澳大利亚在这一点上很相似。我必须先澄清的是，在所有西方国家，政府都会告诉国民如何成为好公民，但它并不告诉他们如何成为一个好人。 以澳大利亚为例，作为公民，政府会告诉我们应该尊重彼此的权利、参加投票、不要浪费资源。但是，作为一个人，我该不该结婚，该不该生孩子，生几个孩子，要不要去教堂？原则上，政府对这些问题应该保持沉默。所以西方自由民主国家有大量的道德教育，只不过由政府进行的道德教育，针对的是如何成为好公民，而不是如何成为好人。 但事情到了这里就变得复杂了，这也是我上一本写自由主义的书与现在的研究相联系的地方。我的观点是，自由主义及其价值观，可以说已经占领了西方的文化领域或公民社会。人们从传统媒体、社交媒体、大学，甚至约会软件中获得的主流价值观，往往都是自由主义价值观。 这就让自由主义者处于一个非常有意思、甚至有些尴尬的位置：一方面，我们有一个不告诉我们如何生活的国家；另一方面，我们却拥有一个非常强势地告诉我们应该如何生活、如何成为自由主义者的公民社会。 当美国MAGA阵营的保守派看到自由主义者说，我们应该保持中立，不应该推广一种特定的美好生活观时，他们的反应是：你是在开玩笑吗？在他们看来，自由主义者推广自己那套美好生活观的力度和广度甚至超过了过去的基督教帝国。只不过，这发生在另一个层面而已。自由主义国家可以宣称自己没有介入，但塑造人们思想和内心的工作早已经在社会文化层面进行着。 我认为，这正是让美国许多保守派感到愤怒和挫败的原因。过去，美国保守派对政府权力保持警惕，支持小政府，而自由主义者等左翼则支持大政府。在我看来，这种传统的区分已经不复存在了，如今双方基本上都愿意使用强有力的政府权力。 现在保守主义运动的一种核心认识是：如果他们不运用国家权力推广基督教的、传统的、保守主义的生活方式，那么这种生活方式就可能消亡。他们觉得自己已经输掉了文化战争，失去了大学，失去了迪士尼，失去了Netflix，失去了Facebook。于是，在他们看来，让自己的文化得以存续的办法，就是重新掌握国家权力，再次由国家推动这些价值观。 所以，当我谈到“引导美好生活的国家”时，我研究的不只是中国、印度等非西方国家，也包括那些正在重新讨论国家是否应当倡导某种生活方式的西方国家。这并不是西方与非西方之间简单的对立。 观察者网：能否举一个更具体的例子，说明您所说的“引导美好生活的国家”究竟在做什么？ 勒菲弗尔：就以匈牙利为例。许多经济水平较高的国家都面临低生育率问题，中国也不例外。而匈牙利政府希望通过本国人口增长应对这一问题，而不是依靠移民，因此投入了大量资源，通过政策来鼓励国民建立家庭、生育孩子。 它推出了一系列针对家庭的激励措施。符合条件的年轻母亲可以享受个人所得税减免，一些多子女家庭也可以获得税收优惠、购房贷款和住房翻修方面的支持。过去，匈牙利还曾经为符合条件的多子女家庭提供购买大型家用汽车的补助。 但这里有一个关键问题：国家希望鼓励怎样的家庭？在匈牙利的一些家庭支持政策中，婚姻状况、年龄等条件非常重要。从我的研究角度看，这些政策并不只是鼓励生育，还试图促进一种特定的家庭理想，即年轻夫妻结婚、生育子女，以及重视传统的家庭价值。 这就是我所说的“引导美好生活的国家”，国家通过一系列政策推广一种关于如何在这个国家过上美好生活的愿景。 在澳大利亚，从自由主义的立场看，有一种不同的政策思路：如果我们希望鼓励生育，那就针对孩子提供补助，尽可能让父母的婚姻状况和性取向不影响他们领取补助的资格。这样一来，人们便拥有更多自由来安排自己的家庭生活。 匈牙利也可以选择这样的办法，但在我看来，匈牙利希望推广某种特定的家庭理想，因此选择把大量激励措施集中于它所倡导的家庭模式。我真正感兴趣的，就是世界各国正在发生的诸如此类的政策变化，以及它们背后所包含的价值观。 中国人追求“和谐”，西方人为何对“和谐”心存警惕？ 观察者网：尽管不同国家存在文化、政治及意识形态层面的差异，但普通人对生活的期待或许相当接近。大家都希望过得幸福，希望获得物质保障，拥有良好的人际关系。您是否认为，在不同文明对美好生活的理解之间，仍然存在某些共同点？ 勒菲弗尔：当然。我认为人类确实有一些共同追求的东西。没有人喜欢贫穷，没有人喜欢受到羞辱，也没有人喜欢生活在不安全的环境中。所有国家都需要努力为自己的国民提供这方面的保障。中国就是一个非常了不起的例子，让数亿人摆脱了贫困。 但是，如果说所有人都希望获得幸福，我又觉得这个说法太抽象了。当然，每个人都想获得幸福，可是，人们究竟通过什么来获得幸福呢？在这一点上，文明与文化的差异就开始发挥作用。不同文明、不同国家对于如何生活得好，如何获得幸福，有着不同的理解。 比如，在匈牙利，我试图观察当地究竟有哪些被认为对美好生活非常重要的价值观。我发现忠诚非常重要，对匈牙利这个国家的忠诚、对家庭的忠诚、对职业的忠诚，以及家庭成员之间的爱，都是被高度重视的价值。 再比如当我来到中国，我发现中国人所重视的价值有着另一种组合。当然，在这个问题上，你们肯定比我更有发言权。根据我目前的观察，中国人很重视平和、避免冲突以及秩序。我感觉，混乱或许是中国人最不愿意看到的东西之一，无论是在政治层面、社会层面，还是在个人生活层面。所以，中国人对于幸福的许多理解，往往与和谐、秩序，或者至少是避免无序与失和有关。 而在西方，我们似乎能够接受一定程度的不和谐，这对我们来说并非不能忍受。甚至在西方的一些流行文化作品中，我们也能看到人们对打破秩序的兴趣。你可以看看《侠盗猎车手》（GTA）这样的电子游戏，它的一大特点就是玩家可以在虚拟世界里打破许多现实生活中的规则与秩序。当然，你也可以选择在游戏里过一种平静的生活。 我并不是说西方人喜欢无序，而是我们往往比中国人更能容忍无序。西方人听到“和谐”这个词时，有时反而会产生一种警惕，觉得这听起来有些可怕，联想到一种被强加的秩序。我认为，这也是西方人自身的一种偏见。 因为和谐可以有好的形式，也可以有不好的形式。但根据我的观察，西方人不会像中国人一样主动寻求和谐，也不会以同样的方式主动避免无序。我认为，这反映了两种文化之间某些真实存在的差异。不同国家与文明对幸福的理解存在一些微妙而重要的区别。与此同时，我完全认可你刚才所说的，我们毕竟都是人，都有作为人所共有的基本需求和愿望。",
-   "published": "Wed, 30 Dec 2026 03:24:02 GMT",
+   "title": "在大时代里反“大时代叙事”",
+   "link": "https://www.huxiu.com/article/4918729.html",
+   "summary": "本文来自微信公众号： 数字力场 ，作者：佘宗明，原文标题：《新年不献词｜在大时代里反「大时代叙事」》 梁簌溟式的希冀，卡夫卡式的幻灭，是一代人免不了要来回摇摆的两个落点。 1913年7月，卡夫卡在日记里写下：「不要绝望，甚至对于你并不绝望这一点也不要绝望。恰恰在似乎一切都完了的时候，新的力量毕竟来临，给你以帮助，而这正表明你是活着的。」 4年后，卡夫卡的心态似乎有些不一样。在《居劳箴言》里，他写道：「目的虽有，却无路可循。我们称之为路的，无非是彷徨。」 时间来到1920年。卡夫卡跟挚友布罗德同框对谈时被问到：「在我们所知的这个世界之外，还有希望吗？」他的回答是：「哦，希望足够多，无穷无尽的希望——只是不属于我们。」 这场对话，不免让人想起发生在东半球的另一场对话：1918年11月7日，梁济跟儿子梁漱溟聊起欧洲战事新闻（彼时第一次世界大战将息未息）。梁济问儿子：「这个世界会好吗？」梁簌溟回答：「我相信世界是一天一天往好里去的。」 梁簌溟式的希冀，卡夫卡式的幻灭，虽况味有别，却是一代人免不了要来回摇摆的两个落点。 时间的大手，总会将人类抛掷在历史的循环中。以至于，我们总在浪潮起落旁的凭栏处，将狄更斯的那句「这是个最好的时代，也是个最坏的时代」来回咀嚼。 我们所处的现实，容得下梁簌溟式的达观。 空气中漂浮着「奇点已至」「未来已来」「第四次工业革命大幕已启」等字样，当此之时的我们，似乎可以代入朴树1999年唱《New Boy》时的心境：明天一早/我猜阳光会好/我要把自己打扫/把破旧的全部卖掉…… 我们所处的现实，也容得下卡夫卡式的颓丧。 伴随AI纪元而来的，并不总是美好：昔日那幅「从波罗的海的什切青到亚得里亚海边的的里雅斯特」横贯的铁幕再度落下，只不过变成了「硅幕」；「硅基替代」「幽灵GDP」的预言渐次照进现实，「置身AI内」的人们日子并没有变得更好一些，反而更加焦虑了…… AI并不是我们生活的全部，但我们全部的生活都被AI浸染。 在眩晕中无所适从的人们，在FOMO（错失焦虑）和FOBO（被淘汰恐慌）间游移之余，拥抱起了各种「大×」理论：大水，大睡，大菜，大溜达……俨然万物皆可「大」。 但这里的「大」，终究是迷障——它本质上是反宏大叙事的。 将「奥德赛时期」「不吃压力」「纯过日子人」「爱你老己」挂在口头的人们，正穿过一条悠长的时间长廊。那是个「幽微之涂」。 01/ 2013年1月，郭敬明导演的《小时代》上映。 名为「小时代」，剧情却坐落在大时代的构图中：电影中，几个初出校园的年轻人，在上海住着大平层，穿着名牌，画着美妆，出入高级场所，过着奢靡生活，每天就忙着青春伤痛文学。 剧情「三观不正，十级悬浮」，是彼时舆论场对这部跨时代神作的常见吐槽。 可现在回头看，这未尝不是折射了那个欲望膨胀年代的某种社会潜意识：那时候，移动互联网的风已起。在「站在风口上，猪都能飞起来」的诱惑下，很多人一头扎进创新创业大潮。觉得自己就是下个乔布斯，此情可待成追忆；一份PPT换来千万融资，当时只道是寻常。 在遍地可淘金、好idea可创富的年头，「明天会更好」是无数人发自内心的感受。 《小时代》浮夸归浮夸，却诚实地记录了那个年代欲望疯长的形状。 而如今的「大水」「大睡」「大菜」「大溜达」，虽着一「大」字，却写着欲望的极致收敛。 理论上讲，人们说的「大×」理论，没哪个对得起那个「大」字。 大事业、大格局、大机遇、大风口、大变革、大发展、大战略……「大」字自带千钧之势。皮带哥当年宣布「大大大」的造车三字诀时，就俨然气吞万里如虎。 可「大×」理论却是用「大」来命名小事，以此完成对「大」本身的解构：喝两升水叫「大水」，睡个囫囵觉叫「大睡」，多吃一口青菜叫「大菜」，下班后慢悠悠遛个弯叫「大溜达」，连凑齐外卖满减，都算「拿到大结果」。 按这趋势，便秘者可以将顺畅地拉出尿来叫「大拉尿理论」，阳痿者可以叫顺利地恢复性生活叫「大伟哥理论」。 人们嘴中说的是「大」，身体要的却是「小」：大家不再将自己交给「大时代」，而是钻进自己的「小生活」，想要的也不是世俗意义上的大成功大逆袭，而是多喝热水、好好睡觉、吃顿好饭、出门溜达…… 《小时代》中的欲望想象，是向外扩张的：我要进入更大的城市，得到更多的东西，拥有更好的生活。「大×」理论中的欲望想象，则是向内收缩的：什么理想、事业、财富、地位，先退下吧，我只想守好我最后的堡垒——身体。 《喜剧之王》里，「死跑龙套」的尹天仇位卑不忘自打气，会对着大海喊「努力，奋斗」，认为「做人如果没有梦想，那跟咸鱼有什么区别？」 今天的人们，则习惯将精神面貌融于感身空、葛优躺、网抑云、佛系、45°人生等语汇当中。 欲望的衰减，在网梗中亦有反映：十多年前，段子里编排的屌丝梦想还是「每天从五万平米的床上醒来」；到了今天，「承包鱼塘」都算是霸总想象的高规格配置了……这未尝不是欲望维度的通货紧缩。 02/ 将「大」字安放在琐碎、微小、私人的日常之中，也是在大时代里反「大时代叙事」。 大时代叙事，从来都是宏大的。它许叶荣添以逆天改命的雄心，也许丁蟹以以小博大的野心。它兜售「改变命运」的梦想，也贩卖「每个人都有机会坐上时代红利电梯」的希望。 曾将杰克马的「梦想还是要有的，万一实现了呢」抄在本子上，将「三分靠注定，七分靠打拼」奉若信条的那代人，对此往往深信不疑。 但，这届年轻人仿佛对某些宏大叙事已逐渐免疫。 他们不再那么热衷于谈论改变世界，不再那么相信个人命运能被时代轻易托举，不再那么愿意把自己交付给那个抽象的未来。 他们更关心具体的东西：身体能不能扛住，情绪有没有出口，晚饭吃什么，下班去哪转转。 许纪霖老师就说：「今天的年轻人，对这种抽象理念没兴趣……他们在主动地远离宏大叙事与抽象理念，而回归到具体、有感的世界。」 原因无他：他们杯子碰在一起，都是北岛《波兰来客》里说的那种声音。 越来越多的人发现，宏观话语跟个人幸福的关联未必直接，时代进步向生活改善的传导也并非无损。 他们发现，以往那套奋斗叙事经常跟画大饼连在一起，逆袭故事只是红果对不少人意淫而不得的代偿。 愈来愈多的人也意识到，AI时代的「风口」只属于极少数人，大多数人只是在风里被吹得睁不开眼，还得想着怎么「不被大风吹倒」。 硅谷知名投资人Elad Gil的刷屏长文中预言：2027年AI将迎来十倍量级的加速，人群将被拉开时间差，99%的人停留在过去，1%的人活在当下，用AI重构工作流，0.0001%的人在前沿实验室提前触达未来。现实中，绝绝绝大多数人都连那1%都谈不上，遑论那0.0001%。 他们意识到，时代的列车还在往前开，但自己未必买得到票，而且自己未必知道列车下一站停在哪里…… 所以很多人已「认清现实，放弃幻想」：学历、城市、平台都已不再负责派发安全感，之前以为脱下孔乙己长衫就能安身立命，现在脱下底裤可能都不行；之前觉得河水不会倒流，现在某大都市用杀「大出租车时代」的回马枪回了一句「没想到吧？」 还有很多人已「认清幻想，放弃现实」：今天一个「炸翻全场」，明天一个「震惊瘫坐」，AI核爆，真的频密得让人累觉不爱了，爱咋咋地吧。 因而，在当下，很多人身上流露出了平成年间那些「御宅族」和AI冲击下那些「碳基投降派」的混合气质。 03/ 既然对宏大叙事已祛魅，那消解「大」的权威也就顺理成章。 你觉得喝水、睡觉、吃饭这些事在大时代的「语法」里跟「大」字不沾边？ 不，我偏要说它是大事——它放在每天聚焦俄乌冲突、大国博弈的镜头里，确实微乎其微，但对我来说，就是重要得不能再重要的事儿。 某种程度上，大水、大睡、大菜、大溜达，就是年轻人对「大」的再定义：如36氪文章所说，在大词膨胀的当下，年轻人开始自己增发生活理论，让「理论」回归可笑的、可操作的、属于我的尺度。 以往「大」总跟崇高理想、厚重期待绑定，指向向上、向外、向前。 现在很多人想将「大」归还个体本身，赋予「大」以向内、向下、向具体的向度。 听上去，躲进小楼成一统，浸在大水大睡中，自带几分「人间清醒」的意味：它拒绝那些鸡汤跟鸡血的蛊惑，选择在时代洪流中搭建起属于你我自己的迷你浮岛。 往好了说，这也许是在重构生命的意义标尺。 社会学家王笛说：「日常就是最宏大的叙事」。他认为，普通人安稳的日常生活本身有价值，不必一味追逐波澜壮阔、惊天动地的大事。 只是以往我们总被那种宣教话语调教成了「地命海心人格」，觉得吃喝休养都不值得一提。而今，回归具体又成了人们对抗无力感的盾牌、重获掌控感的权杖。 这类「我的‘大’，我定义」的表达，当然算是所谓主体性的张扬。 但往坏了说，那没准是失去对公共生活的关切与热忱。 在人生奥德赛时期苟住，当然没问题，但苟住不该滑向犬儒式回避。 哲学家斯洛特戴克在《犬儒理性批判》中提出，现代犬儒是「启蒙了的虚假意识」。 依照其逻辑，启蒙教会人看透宏大叙事的虚妄，看穿意识形态的假面，但无法这份清醒筑成自我保护的防线——犬儒者会在看透后选择放弃，看穿后拒绝行动，在嘲讽他人的热忱获得虚假的优越感。 如果选择大水、大睡、大菜、大溜达是起于「反正都这样了，改变有什么用？」的认知，终于对现实非合理性的回避，是将世道偏倚当做自己不行动的借口，将现实复杂当成自己不作为的因由，那我们不过是从一种无意义奔赴另一种无意义，而「大×」理论也终将成犬儒主义最舒适的栖息地。 04/ 喝大水、睡大觉、吃大菜……作为人们在时代转捩缝隙中安放自我的调适方式，无可厚非。 在许多人将「上行期的美」成过去时的怅然、对AI加剧普通人冗余感的担忧，揉进那句「人间不值得」后，对其苛责更是不应该。 以赛亚·柏林评价赫尔岑的那段话，含金量至今不减：「生活的终极目标就是生命本身，每日每时都有自己的目的，而不是通向另一个宏大目标的手段。」 很多人不再被宏大话语蒙蔽，不再被空洞口号牵着鼻子走，而是更看重具体而微的生活，认定一饭一茶一休憩的「小」亦不失其「大」，也是归于清醒的体现——虽然那可能是被希望幻灭给唤醒的。 但清醒不是回避。可以苟着，但不可犬儒——犬儒最擅长的事情，就是把清醒当回避的理由。 罗曼·罗兰那句话已被用烂，但道理不减——「世界上只有一种真正的英雄主义，那就是在认清生活真相之后依然热爱生活。」 这份热爱，不是无视现实困境的盲目乐观，不等于要重新迷信那些空头许诺，而是看清局限后仍保有分寸感的追求，也是向内求之余不忘向外看的眼界，还是懂得个体力量有限但依旧愿意为公共生活变得更好而努力的勇气。 它需要我们回归生活但不退出公共生活，比如，缅怀那两位「抱薪」的已逝医生，保持对身边「恶之庸常化」的敏感；需要我们回到具体但不忘眺望远方，不能困在方寸日常之中却忽视更辽阔的可能。 说白了，我们解构宏大，是为了避免被某些宏大的东西吞噬；我们珍视日常，是为了不被那些巨大的机器碾碎。 眼下2027年即将开启。但岁序更替，从不等于旧弊全消。 时代从不会自动变好，能变好的是我们自己。不要小看我们那些朝向善的具体表达和细微行动，因为它最终会形塑我们将来生活的面相。 一如昆德拉所说：永远不要认为我们可以逃避，我们的每一步都决定着最后的结局，我们的脚步正在走向我们自己选定的终点。",
+   "published": "Thu, 31 Dec 2026 04:10:41 GMT",
    "source": "虎嗅资讯-全部",
    "biz_tags": [
     "industry"
    ],
    "category": "other",
    "level": "B",
-   "why": "文化差异讨论，与业务无直接关联",
-   "action": "无",
+   "why": "泛文化评论，不涉及具体业务决策",
+   "action": "无需行动，跳过",
    "opportunity": "无",
    "risk": "无"
+  },
+  {
+   "title": "关于AI文学创作的“创”与“作”",
+   "link": "https://www.huxiu.com/article/4918718.html",
+   "summary": "本文来自微信公众号： 虹线 ，作者：评论尸，题图来自：AI生成 人类作家早晚需要承认的现实是，创和作正在分离，而“作”的部分将无法挽回地被 AI 替代。 让我们从尸块理论说起。 所谓“AI 尸块理论”，大意是说 AI 的创作是从无数人类创作者的作品中取来一些尸块，再拼成一个貌似活着的东西。 我觉得这套理论最有意思的地方在于，它对于人类作家的宽容远远超过了对 AI 的宽容。 我在很久以前便觉得，人的一生只能有一部作品，那就是他自己一生的经历。他的一切文字作品都是这部作品在不同光影下的投影，不可避免地带着他人生本体的轮廓。 我自己在写作过程中悟出这个道理之后，曾多次在和朋友聚餐时提起过。 然而，直到我开始和 AI 讨论现在这篇小短文的时候，AI 才告诉我，布克奖得主约翰·班维尔曾经说过完全一样的话：“我相信，每个作家一生只写一本书。”而在此之前，我从未读过他的访谈和任何一部作品，甚至不曾知道他的存在。 那么，这句话是一块“尸块”吗？如果是，那么这块尸块是如何进入我脑中的呢？ 我想，这是因为虽然我的文字和班维尔相比不值一读，但我们二者在某种程度上经历了同一种“创作的过程”，使得我们得出了相似的结论。 这在某种程度上印证了这句话——人的一生只能有一部作品，那就是他自己一生的经历。 从这个角度来说，所有拥有多部小说作品的职业作家，要么是在以不同的方式重述自己的人生，要么是在将自己不同的人生切片投入不同的作品。 要么，和 AI 一样，也在取用他人的人生。 而在传统文学创作领域，我们一般称最后这种行为为“采风”“调研”“取材”，甚至会因为一个作家花了很多年去做这些事情而对他产生额外的敬意。 鲁迅在《我怎么做起小说来？》中写道：“人物的模特儿也一样，没有专用过一个人，往往嘴在浙江，脸在北京，衣服在山西，是一个拼凑起来的脚色。” 当然，取材和剽窃之间是有边界的。但这条边界并不因为最终码字的是人还是 AI 而发生变化。 我之前和即友吃饭时聊过一个问题，作为一个科技行业从业者，我自认为比大多数传统作家更擅长 AI 写作。 但如果让双雪涛和我都必须使用 AI 来写一篇东北文学，我大概率还是写不过他。 因为我没有足够的东北上下文。 我去东北旅游过很多次，甚至童年在长春渡过过一段时间，但我没在那里长大。我不知道一个在东北长大的人眼里的东北是什么样的，甚至不知道自己究竟不知道哪些事情。 这正是“创作”中，无法被 AI 替代的“创”的部分。 没有这些，我便无法让 AI “作”，在我手里 AI 便做不了这个题材的“作家”了。 几年前，我去长春，试图了解一下精神小妹和精神小伙这个群体。那会儿互联网上“崩老头”这个概念还没有流行。 我只是单纯好奇这个辍学群体在当下这个和谐社会里，日常生活是什么样的。在和当地的精神小妹、精神小伙喝过几轮酒之后，我发现这是一个我在整个互联网上从未见过的语言模式。 那会儿最先进的 AI 模型还是 GPT-4o，它对如何生成这样的对白一无所知。 但当我把自己从调研中得到的东西给到 GPT 进行抽象分析（现在的话说是蒸馏）之后，我便真的在一部小说里成功地写出了一个精神小伙角色。 也因此，我觉得 AI 写不出《冬牧场》，是因为它没有在冬天的阿勒泰生活过。而对于亲历过这一切的李娟来说，我觉得无论是自己用纸笔写下来，还是把经历讲给 AI，再由 AI 写出来，在道德上都没有高下之分。 我自己用 AI 写过几部长篇小说，使用一个与当前 ID 完全隔离的马甲，其中绝大部分正文都是 AI 写的。 但即便如此，我依然花了大量时间和它讨论人物为什么会做某件事情，也曾因为舍不得一个人物承受某种结局，推翻 AI 认为最合理的剧情。AI 甚至不断提醒我，这样写违反了我自己在开篇定下的设定，但我决定无视它。 我不觉得这一部分东西是从其他作家的作品中拆下来的尸块。 在人类历史的很长一段时间里，使用文字进行表达是知识阶层的特权。 即便到了现代，许多人也下意识地认为只有能自己写出漂亮文字的人才有资格创作。甚至只有这些人才有可能创作出震人心魄的故事。 但这看上去实在像是天主教释经权的一种世俗延续。 它隐含着一种极其傲慢的逻辑：如果一个人没有编排文字的能力，那么他就没有一个值得别人去阅读的内心世界。 我甚至在某种程度上认可文艺逼所说的“文学本质是痛苦”，而许多现代作家产量低、写不出文字、因写作而感到“痛苦”，恰恰是因为他们生活优渥，现实中没有任何痛苦。 他们在创作中先制造一些虚幻的痛苦，然后再书写这些痛苦，并将这个过程标榜为创作的必须环节，并在其中扮演一位弥撒亚。 然而，这个世界上已经有足够多现成的痛苦了，他们却选择视而不见，因为要书写那些痛苦，他们要真的经历那些，或至少试着去直视那些痛苦，而他们舍不得。 这让我想起范雨素。 女工作家范雨素之所以知名，在我看来，不是拥有像她一样丰富的人生故事的人太少，而是向这个群体投下目光的作家太少。以至于我们只能等待千千万万个与她处境相同的女工中，终于诞生出了那只“写出莎士比亚的猴子”。（致歉，没有对范雨素的不敬） 这太可悲了。 为什么我们一定要等到胡安焉，才能了解在北京送快递是怎样一种生活？为什么要等到张小满去写自己的母亲，才知道一个来自农村的女人在深圳做保洁的日子是什么样的？为什么直到许立志去世后诗集出版，我们才发现原来一个富士康的流水线工人，也能拥有如此多彩而敏感的心灵？ 如果我就是一个在北京做了二十年的环卫工人，我这辈子从来没有写过一篇超过五百字的文章。 但我愿意每天对着豆包聊一个小时，聊我干过的活、遇到的路人、想不通的事。我跟豆包一遍遍确认它写出来的东西是不是我想说的那回事，最终完成了一本书。 难道真的有一个脱产作家敢说，他只采访我十几小时替我写出来的书，比豆包写的更有“人的灵魂”吗？ 这里完全没有指责张小满、胡安焉和许立志的意思，我恰恰觉得他们这样的作家太少、太难得了。稀缺到我们应该大量鼓励 AI 写作，来让张小满母亲这样的角色跃然纸上。 我觉得文学可以比作盖房子，区分出三种身份：业主（表达者或需求提出者）、建筑师（构思者）、工人（写作者）。 过去，三者最好是同一个人，退而求其次，建筑师和施工者也往往必须是同一个人。 现在，AI 接过了施工的工作，业主终于可以自己担任建筑师。 而更微妙的变化是，这些业主原本可能就是即将住进房子的居民（读者）。过去他们只能在别人建好的房子里挑选自己喜欢的，现在，他们可以亲手设计一座自己想住的房子。 这是文学前所未有的机遇，文学将进入前所未有的时代。 当然，这世界上依然会有很多很丑的房子，也会有开发商为了赚流量，成批地盖出自己一天都不愿住的房子。这也是我很讨厌一部分 AI Slop 的原因。 但是，为什么那些连房子都没有的人，反而要替这个行业里糟糕的开发商付出代价？ 在这一点上，反 AI 创作的人反而是不够自洽的，我曾围观过无数内网和外网关于“AI 小说全是垃圾”的论战。 我发现，当你说你有一个很好的故事，但没有足够的文笔，想让 AI 帮忙写作的时候。 反 AI 的人会说：“你要知道，小说的核心是故事，文笔是最不重要的。” 但当你真正用 AI 写作之后，他们往往会说：“什么垃圾小说，一股 AI 味儿。” 甚至许多人自己看不出 AI 味儿，却仅仅因为作品没通过 AI 鉴定，就拉黑作者。 那么请问，他们到底在意的是内核，还是文本呢？ 我反而觉得，现在 AI 写作真正的唯一问题，就是部分模型的文笔确实不够好，尤其是在没有 Harness 加持的情况下。除此之外，在文学创作上，我不觉得 AI 写作有任何值得被批判的道德瑕疵。 而正如反 AI 者所说的，我也觉得小说的核心是故事，文笔是其次的。 更何况，从 2022 年年末到如今，这一轮 AI 革命不过短短四年。放在一个人类作家的成长史里，不过是从初中开始背古诗词到高中开始写 800 字议论文的时间跨度。这“唯一的问题”在未来的 5 年内大概率也会被解决。 到了那个时候，难道你真的要仅凭“文字指纹鉴定”或“写作过程录屏”来判别一首诗、一篇文章、一本小说是否值得阅读吗？会不会有些过于本末倒置了？ 也并不是没有传统作家认识到这一点。比如家喻户晓的郑渊洁，去年 2 月，他在接受采访时坦言自己写不过 AI 的郑渊洁。到了今年 11 月，他已经开始用 AI 将自己的童话作品改编成动画短片，供大家免费观看。 这位 71 岁的老作家远不如现在一些反 AI 读者那样“爱惜自己的羽毛”，反而颇有些“晚节不保”地在抖音评论区，当读者问起他之前写的书现在还值不值得看的时候，他直接说：在这个时代，不值得。 我承认，当前的 AI 在文学领域，并不“创造”任何新的东西，因为它缺少一具能在现实世界中经历一切的身体。因此，至少在文学创作这个领域，当前的 AI 更像是一块厄里斯魔镜，它只能反射出使用者内心。 但这难道不够吗？ 至少对我而言，小说的重要之处，本来就是我能够通过它看到一个人内心的投射。文字正是我看到这种投射的媒介，因为我无法直接走进每个作家的心里。我希望一本小说有好的文字，但我更希望那个内心是新的，是我此前没有见过的。 因此，如果我们从读者角度来看，我们更应该鼓励 AI 写作的作者，而不是抵制他们。 AI 时代最值得期待的文学，可能恰恰不出自任何一个我们现在所认识的作家。 他们早就在生活了，只是此前还没有一支能替自己写字的自动钢笔。 所以，回归生活，经历世界，去感受真实的痛苦和快乐吧。 然后，大胆地和 AI 一起去“创作”。 本文由 AI 读取评论尸近期 Dayflow、心力球、日记、会议记录、聊天记录、口述和社交媒体内容代笔完成，经本人认可后以评论尸笔名签发。 本文来自微信公众号： 虹线 ，作者：评论尸",
+   "published": "Thu, 31 Dec 2026 04:05:14 GMT",
+   "source": "虎嗅资讯-全部",
+   "biz_tags": [
+    "industry"
+   ],
+   "category": "industry",
+   "level": "B",
+   "why": "AI写作方法论，可启发短剧剧本创作思路",
+   "action": "收藏文中AI辅助写作流程，供剧本创作参考",
+   "opportunity": "无",
+   "risk": "无"
+  },
+  {
+   "title": "当消费者不再逛电商平台",
+   "link": "https://www.huxiu.com/article/4918724.html",
+   "summary": "本文来自微信公众号： 经济观察网 ，作者：艾凌馨 此前还在阻止外部AI进入自家商城的亚马逊，为什么突然给一家AI初创公司打开大门？当购物“第一问”从搜索框挪进AI对话框，电商平台之间一场关于商品推荐权的争夺也随之展开。 12月21日，亚马逊宣布与美国AI初创公司Instinct合作，首次授权第三方个人AI助手接入其购物服务。用户在Instinct中提出购物需求后，可以获得亚马逊商品推荐。 此前，亚马逊曾阻止Meta旗下AI助手Muse访问其购物网站，还起诉美国AI公司Perplexity，指控其AI购物工具未经许可访问亚马逊网站并代用户下单。既然如此，亚马逊为何现在又选择与Instinct合作？ 一个直接原因是，消费者挑选商品的方式正在发生改变。美国研究机构PYMNTS Intelligence今年8月对2191名美国消费者进行的调查显示，在过去一年使用过AI查找商品或辅助购物的受访者中，59.4%表示，过去会在亚马逊上查询商品信息，现在会把这项工作交给AI。 外部AI带来的流量规模也在快速扩大。Adobe Digital Insights的统计显示，2026年9月，美国电商网站来自AI助手的访问量同比增长71%，这类访问的购买转化率比非AI来源的访问高90%。 对亚马逊来说，外部AI可能分走原本发生在站内的商品搜索流量，也能成为新的获客渠道。与Instinct合作，可以让自家商品进入消费者使用AI寻找商品的场景。 这次合作也带有小范围试水的意味。Instinct目前仍采取邀请制，用户规模相对有限。亚马逊可以在较小范围内测试外部AI接入购物服务的效果，不必立即向ChatGPT、Meta Muse等大型AI助手开放。 不过，亚马逊也只是给Instinct开了一道窄门。用户向Instinct提出购物需求后，Instinct会调用亚马逊自家的AI购物助手Alexa for Shopping推荐商品。而且，这些商品不会与其他购物平台的商品并列展示。用户点击链接后，会跳转到亚马逊网站或App，再查看商品详情并完成购买。 亚马逊实际上是借助Instinct触达有购物需求的消费者，再通过商品链接把他们带回自己的平台。这样平台才有机会继续展示站内广告和关联商品推荐。 广告是亚马逊的一项重要收入来源。2026年第三季度，亚马逊广告服务收入达到196.37亿美元，同比增长11%。商家可以付费让自己的商品出现在搜索结果的显眼位置，争夺消费者的注意力。 除了付费广告，亚马逊还会根据消费者正在浏览的商品推荐相关产品。例如，消费者搜索咖啡机时，平台可能同时推荐咖啡豆和滤纸，让消费者在挑选一件商品时，也能发现其他配套商品，增加关联商品的销售机会。 亚马逊还在扩大自家搜索能够覆盖的商品范围。2025年，亚马逊推出Shop Direct服务，消费者在亚马逊搜索商品时，可以找到其他购物网站在售的商品，并跳转至相应网站购买。部分商品还可以通过Buy for Me功能，由亚马逊AI代用户在第三方商家网站下单。据亚马逊2026年3月披露，Shop Direct已收录超过40万家商户的1亿多件商品，并向其他商家网站导流数百万次。 亚马逊核心购物业务副总裁Amanda Doerr曾表示，无论商品是在亚马逊还是其他网站上售卖，亚马逊都希望能成为消费者每一次购物旅程的起点。 由此可见，亚马逊并不排斥其他商家的商品，也不要求所有交易都发生在自己的商城。它更在意的是，消费者从哪里开始寻找商品，以及自己能否继续掌握商品推荐和购物过程中的主动权。 与亚马逊向外部AI开放商品推荐服务不同，国内的字节跳动和阿里巴巴都在各自生态内完成了AI购物闭环。抖音电商接入豆包，淘宝与千问全面互通。用户可以在两个AI助手内完成浏览、下单和支付。 平台想把AI购物留在自家生态内，但消费者向AI提问时，往往希望跨平台比较商品和价格。以豆包为例，向它询问同一款商品在淘宝、京东、拼多多等平台的价格时，它能够列出多个平台的参考报价，有时还会指出其他平台的价格低于抖音电商。 但这些报价并不能保证覆盖所有平台，也未必都是实时成交价。可直接点击购买的商品卡片，则主要来自抖音商城。 跨平台比较的难点还在于，不同平台名称相同或外观相似的商品，可能在型号、规格、配置上存在差异。而且，优惠券、会员专享价和活动折扣都会影响实际到手价。平台是否开放商品信息、是否允许跨平台并列展示等，更是会直接影响AI给出的比较结果。 正因如此，亚马逊这类平台对信息开放范围和交易方式的限制，本身也是竞争策略的一部分。消费者逐渐把搜索交给AI后，电商平台之间比拼的就不只是站内流量和订单，还包括面对AI冲击时的战略选择。当消费者有一天不再逛电商平台，平台能否避免商品推荐和购物服务的主导权旁落？",
+   "published": "Thu, 31 Dec 2026 04:00:56 GMT",
+   "source": "虎嗅资讯-全部",
+   "biz_tags": [
+    "industry"
+   ],
+   "category": "ai_tools",
+   "level": "A",
+   "why": "AI购物助手成新流量入口，工具类产品可借势",
+   "action": "研究AI购物助手接入模式，评估小工具分发渠道",
+   "opportunity": "开发AI购物推荐类插件",
+   "risk": "平台可能收紧第三方AI接入"
+  },
+  {
+   "title": "AI黑客攻破银企直连“大门”，千万级损失敲响警钟",
+   "link": "https://www.huxiu.com/article/4918723.html",
+   "summary": "本文来自微信公众号： 经济观察网 ，作者：刘轩宇 与传统的直接攻击银行核心系统不同，这次攻击的突破口位于企业侧，即风险更多落在企业财务内网、ERP（企业资源计划）系统、第四方外包接口等链条薄弱环节。 12月30日，香港金管局披露，近期收到的十多宗网络安全事故通报中，约八成针对银行系统，并同时提醒，AI技术正在加快网络攻击速度、提高攻击精密程度。 12月29日，公安部刑侦局官方公众号发布消息称，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗，请企事业单位立即排查安全风险。 12月28日，上海警方在“803反诈”视频号上发布视频，“已经有公司财务系统遭遇AI攻击，银行账户被盗转400多笔，损失1800多万元。”提醒企业防范银企直联支付风险。 据《第一财经》报道，此次攻击涉及50余家第三方支付机构的银企直连业务端口及相关结算账户。 不过，与传统的直接攻击银行核心系统不同，这次攻击的突破口位于企业侧，即风险更多落在企业财务内网、ERP（企业资源计划）系统、第四方外包接口等链条薄弱环节。 银企直连风险引关注，软件端与银行端发布风险提示 所谓“银企直联”，简单来说，就是企业财务系统和银行账户直接打通，企业不用反复登录网银，在自己的ERP财务软件里就能自动发起转账、对账等工作，主要是为了方便企业批量资金管理。银行端主要依据企业系统发出的支付指令和数字签名进行校验。 据《蓝鲸新闻》报道，有IT运维人士分析了此类攻击链条，黑客利用AI工具探测企业ERP或OA（办公自动化）系统的漏洞，潜入后篡改业务代码，在数字签名生成之前修改收款人、金额或审批状态，随后通过银企直连接口向银行发出划款指令。由于指令“格式合法、签名有效”，银行端验签环节难以识别业务真实性异常。 通常来说，企业转账的发起、复核、审批通常都在同一套ERP系统里。一旦这套系统被控制，攻击者就可以同时操纵经办和复核。整个链条中，数字签名能证明“这条指令由持有证书的一方发出、签名后未被修改”，但它无法证明“这条指令代表企业的真实意愿”，因此银行看到的每一道校验都可能是合规的。 此次攻击事件曝光后，软件端和银行端也紧急做出了回应。 12月24日、25日，用友网络与金蝶软件先后发了风险提示。用友通知，要求客户在未开通网银二次审核前立即关闭银企直联支付结算服务，非业务期间建议拔下银企直联U盾妥善保管。 金蝶也发出类似通知，要求客户关闭银企直连支付结算服务，在未开通“网银二次审核”前改由人工处理；开通后，银企直连付款指令必须经复核人员登录网银确认，从“系统自动放行”升级为“系统+人工”双重确认；同时设置收款方白名单、单笔和日累计限额、夜间及节假日关闭直连付款。 银行方面，12月25日，泉州银行提示称：“近期，省内外出现多起企业财务系统被犯罪分子攻击后转移走大笔企业账户资金的案件，损失较大”，并建议加强办公电脑及财务系统的防火墙、杀毒等安全策略管理，规范使用网银UKEY，业务办理完毕后及时拔下并妥善保管。 杭州银行则于12月27日发布《关于防范操作系统高危漏洞风险的温馨提示》，建议企业客户及时排查财务系统及银企直联前置机等服务器漏洞、安装安全补丁，加强服务器、网络及账号权限管理，避免UKEY长期连接服务器，对银企直联支付指令增加人工复核，并合理设置转账限。 此外，工行、建行等多家银行银企直联顶层账户网银后台已增设二次复核功能。不难发现措施的共同指向都是从“签名即信任”退回“人工复核”。 AI时代，金融网络安全面临更复杂攻防考验 随着AI技术加速发展，网络攻击的复杂程度及防范难度成为金融行业需要直面的重要议题。 一位支付机构人士与财联社记者交流时表示，AI正在改变网络安全领域的攻防格局。传统的钓鱼攻击、勒索攻击以及利用系统漏洞实施的网络入侵，在AI加持下呈现出更高程度的自动化、规模化和智能化，攻击成本和技术门槛进一步降低，原本依赖攻击者专业能力和人力投入的环节实现自动化，攻防双方的时间窗口也随之缩短。 某网络安全领域人士向界面新闻表示，任何新技术都具有两面性。AI作为攻击工具，确实能提升攻击效率与反应速度，但与此同时，漏洞挖掘的速度也在加快。“网络安全本质上就是攻防之间持续的摩擦与演练。”该人士指出，黑产工具升级的同时，防守端工具同样在升级，“传统漏洞挖掘更多依赖人力与程序员的技术经验，如今借助AI也能提高效率、完善系统。”因此，AI终究是一把双刃剑，关键在于如何使用。 随着金融业务线上化、自动化程度不断提高，银行与企业之间的网络安全责任边界、风险协同处置机制也需要进一步完善。 博通咨询首席分析师王蓬博告诉在接受《国际金融报》采访时表示，企业应做好财务系统补丁更新和账号权限隔离，尽快落实收款白名单、交易限额和非工作时段的管控等工作，同时增加独立复核流程。银行、支付机构以及产业链上的软件服务商要建立跨主体的风险联动机制，对异常资金流向、夜间批量划转行为做识别拦截。整个行业需要补齐上下游安全责任边界，尤其是第四方服务商的安全标准，把风险监测、应急处置和损失分担机制同步理顺。 AI降低了攻击门槛的同时，让原本就存在的薄弱环节暴露得更快。千万级损失敲响的警钟，不能仅停留在紧急关停、临时止血的层面，而应推动企业、银行、支付机构与软件服务商坐下来，把风险监测、应急处置等环节真正串成一条链。否则，下一次被攻破的，可能就不只是一扇门。",
+   "published": "Thu, 31 Dec 2026 03:58:20 GMT",
+   "source": "虎嗅资讯-全部",
+   "biz_tags": [
+    "industry"
+   ],
+   "category": "industry",
+   "level": "A",
+   "why": "AI攻击升级，一人公司财务安全需排查",
+   "action": "检查公司网银U盾管理，关闭非必要银企直连",
+   "opportunity": "无",
+   "risk": "公司账户被盗风险"
   },
   {
    "title": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent ",
    "link": "https://github.com/HBAI-Ltd/Toonflow-app",
-   "summary": "⭐25818星 | 语言:TypeScript | 更新:2026-12-30 | 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, ",
+   "summary": "⭐25942星 | 语言:TypeScript | 更新:2026-12-31 | 短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, ",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
@@ -515,21 +362,21 @@
    "level": "S",
    "why": "开源短剧漫剧全流程工具，直接降本提效",
    "action": "本地部署Toonflow，测试剧本到视频全流程",
-   "opportunity": "用开源工具替代付费方案，降制作成本",
-   "risk": "开源工具稳定性与商用授权需核实"
+   "opportunity": "用开源工具替代付费制作管线",
+   "risk": "开源工具稳定性待验证"
   },
   {
    "title": "[GitHub] szczyglis-dev/py-gpt: Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Per",
    "link": "https://github.com/szczyglis-dev/py-gpt",
-   "summary": "⭐2082星 | 语言:Python | 更新:2026-12-29 | Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis ",
+   "summary": "⭐2083星 | 语言:Python | 更新:2026-12-31 | Desktop AI Assistant powered by GPT, Gemini, Claude, Grok, Ollama, DeepSeek, Perplexity, and more - chat, agents, tools, MCP, plugins, RAG, vision, voice, image and video generation, speech synthesis ",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "多模型桌面助手，可作AI工具开发参考",
-   "action": "了解其插件/MCP架构，评估复用可能",
+   "why": "多模型桌面助手，可作日常效率工具参考",
+   "action": "了解功能，暂不投入时间",
    "opportunity": "无",
    "risk": "无"
   },
@@ -543,10 +390,10 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "开源分镜+Veo转场+ffmpeg成片，可降短剧制作成本",
-   "action": "克隆仓库跑通流程，评估接入现有短剧管线",
-   "opportunity": "低成本批量产短剧素材",
-   "risk": "依赖Gemini/Veo额度，成本需核算"
+   "why": "Gemini+Veo分镜视频生成，可补充短剧制作管线",
+   "action": "测试StoryGen-Atelier分镜生成效果",
+   "opportunity": "低成本生成短剧分镜素材",
+   "risk": "Veo生成成本需核算"
   },
   {
    "title": "[GitHub] clipturbo/clipturbo: 小视频宝：AI 驱动的视频生成工具，一键生成高质量营销视频 AI-powered video generation tool for creating high",
@@ -557,11 +404,11 @@
     "ai_tools"
    ],
    "category": "ai_tools",
-   "level": "B",
-   "why": "营销视频生成竞品，可参考其功能与变现",
-   "action": "试用并拆解其模板与定价模式",
-   "opportunity": "可做垂直行业营销视频插件",
-   "risk": "同质化竞争激烈"
+   "level": "A",
+   "why": "853星营销视频工具，可降短剧投流素材制作成本",
+   "action": "下载测试clipturbo，评估批量生成投流素材效果",
+   "opportunity": "用它批量产出短剧投流广告素材",
+   "risk": "开源项目维护不稳定，需评估长期可用性"
   },
   {
    "title": "[GitHub] TorresLi608/SceneFlow: 一个Ai 工作台，支持智能对话，ai生图/视频，ai短剧/ai漫剧等功能。以及一系列的管理后台An AI workbench supporting intell",
@@ -573,10 +420,10 @@
    ],
    "category": "short_drama",
    "level": "B",
-   "why": "含短剧/漫剧工作台，可参考产品形态",
-   "action": "浏览其短剧模块设计，记录可借鉴点",
+   "why": "同类AI短剧工作台，仅4星参考价值有限",
+   "action": "快速浏览其短剧/漫剧功能设计思路",
    "opportunity": "无",
-   "risk": "星少，成熟度低"
+   "risk": "无"
   },
   {
    "title": "[GitHub] Cauchy-heji/flow-drama-studio: End-to-end AI 2D animated short-drama production pipeline for Google Flow, Whisp",
@@ -588,10 +435,10 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "端到端2D动画短剧管线，含配音与Remotion合成",
-   "action": "研究其Whisper+CosyVoice配音与Remotion合成方案",
-   "opportunity": "复用管线做漫剧批量生产",
-   "risk": "依赖Google Flow，稳定性待验证"
+   "why": "端到端2D漫剧流水线，可参考技术栈降本",
+   "action": "研究其Google Flow+Remotion管线，评估复用",
+   "opportunity": "复用管线降低漫剧制作成本",
+   "risk": "0星项目，代码质量与维护存疑"
   },
   {
    "title": "[GitHub] winsentrobot008/TOONOOT: TOONOOT开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者低成本",
@@ -603,10 +450,10 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "小说转动画短剧全流程开源，直接对标核心业务",
-   "action": "下载部署测试小说转短剧效果",
-   "opportunity": "低成本批量产漫剧投海外",
-   "risk": "星少，需验证生成质量"
+   "why": "小说转动画短剧开源工具，可对比自研流程",
+   "action": "下载TOONOOT测试小说转短剧效果",
+   "opportunity": "低成本批量产出漫剧内容",
+   "risk": "0星项目，功能完整度待验证"
   },
   {
    "title": "[GitHub] dingai2046/Toonflow-app-20260617: Toonflow 是开源一站式 AI 短剧创作工具，将小说、剧本快速转化为动画短剧。集成 AI 编剧、智能分镜、角色与视频生成，跨平台桌面端轻量部署，助力创作者",
@@ -618,100 +465,100 @@
    ],
    "category": "short_drama",
    "level": "B",
-   "why": "Toonflow镜像仓库，与上条同源",
-   "action": "对比两仓库更新，选活跃版本测试",
+   "why": "Toonflow镜像仓库，与上条重复无需重复投入",
+   "action": "确认与TOONOOT同源后忽略",
    "opportunity": "无",
-   "risk": "镜像仓库可能停更"
+   "risk": "无"
   },
   {
    "title": "[GitHub] LibreChat-AI/LibreChat: The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemi",
    "link": "https://github.com/LibreChat-AI/LibreChat",
-   "summary": "⭐48749星 | 语言:TypeScript | 更新:2026-12-30 | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem",
+   "summary": "⭐48777星 | 语言:TypeScript | 更新:2026-12-31 | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Mem",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "自托管多模型平台，可做内部工具底座",
-   "action": "评估自托管部署用于团队AI工作流",
+   "why": "4.8万星自托管AI平台，可作内部工具底座",
+   "action": "收藏，评估是否用于团队内部AI工作台",
    "opportunity": "无",
-   "risk": "运维成本高"
+   "risk": "无"
   },
   {
    "title": "[GitHub] Anil-matcha/Open-Generative-AI: Uncensored AI Image & Video Generator — Free AI image & video generation studio ",
    "link": "https://github.com/Anil-matcha/Open-Generative-AI",
-   "summary": "⭐40647星 | 语言:JavaScript | 更新:2026-12-30 | Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
-   "source": "GitHub开源",
-   "biz_tags": [
-    "ai_tools"
-   ],
-   "category": "short_drama",
-   "level": "A",
-   "why": "聚合1000+模型无过滤生成，素材生产利器",
-   "action": "自托管测试Flux/Kling/Sora出图出片质量",
-   "opportunity": "低成本产海外短剧素材",
-   "risk": "无过滤内容需合规审查，避免平台封号"
-  },
-  {
-   "title": "[GitHub] pydantic/pydantic-ai: How Python does AI. Agents, realtime voice, image generation, embeddings. Every ",
-   "link": "https://github.com/pydantic/pydantic-ai",
-   "summary": "⭐22006星 | 语言:Python | 更新:2026-12-30 | How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+   "summary": "⭐40833星 | 语言:JavaScript | 更新:2026-12-31 | Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "ai_tools",
    "level": "A",
-   "why": "Python AI Agent框架，可加速短剧自动化工具开发",
-   "action": "克隆仓库，评估用其搭建短剧批量生成Agent",
-   "opportunity": "开发短剧自动化生产SaaS",
-   "risk": "框架较新，生产环境稳定性待验证"
+   "why": "4万星无审查生图生视频，题材自由度对短剧有价值",
+   "action": "自托管测试，评估生成短剧素材的合规边界",
+   "opportunity": "解锁受限题材短剧素材生产",
+   "risk": "无审查内容可能违反海外平台政策被封"
+  },
+  {
+   "title": "[GitHub] pydantic/pydantic-ai: How Python does AI. Agents, realtime voice, image generation, embeddings. Every ",
+   "link": "https://github.com/pydantic/pydantic-ai",
+   "summary": "⭐22027星 | 语言:Python | 更新:2026-12-31 | How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+   "source": "GitHub开源",
+   "biz_tags": [
+    "ai_tools"
+   ],
+   "category": "ai_tools",
+   "level": "B",
+   "why": "2.2万星Python AI框架，开发插件SaaS可用",
+   "action": "收藏，开发AI工具时优先评估该框架",
+   "opportunity": "无",
+   "risk": "无"
   },
   {
    "title": "[GitHub] YouMind-OpenLab/awesome-nano-banana-pro-prompts: 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with ",
    "link": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-   "summary": "⭐14189星 | 语言:TypeScript | 更新:2026-12-30 | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
+   "summary": "⭐14193星 | 语言:TypeScript | 更新:2026-12-30 | 🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "万条图像提示词库，可直接用于漫剧素材生成",
-   "action": "下载提示词库，筛选适合漫剧风格的模板",
-   "opportunity": "用现成提示词快速产出漫剧素材",
+   "why": "万条提示词库可直接提升AI出图效率与质量",
+   "action": "下载提示词库，筛选适合漫剧的提示词",
+   "opportunity": "用提示词库批量生成漫剧素材",
    "risk": "无"
   },
   {
    "title": "[GitHub] jamez-bondos/awesome-gpt4o-images: Awesome curated collection of images and prompts generated by GPT-4o and gpt-ima",
    "link": "https://github.com/jamez-bondos/awesome-gpt4o-images",
-   "summary": "⭐8194星 | 语言:JavaScript | 更新:2026-12-29 | Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabili",
+   "summary": "⭐8195星 | 语言:JavaScript | 更新:2026-12-31 | Awesome curated collection of images and prompts generated by GPT-4o and gpt-image-1. Explore AI generated visuals created with ChatGPT and Sora, showcasing OpenAI’s advanced image generation capabili",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "short_drama",
    "level": "B",
-   "why": "GPT-4o图像提示词参考，辅助漫剧视觉风格设计",
-   "action": "浏览收藏，提取可复用的提示词结构",
+   "why": "GPT-4o图像提示词可参考用于漫剧分镜",
+   "action": "浏览提示词，收藏适合短剧的案例",
    "opportunity": "无",
    "risk": "无"
   },
   {
    "title": "[GitHub] hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video Production for All",
    "link": "https://github.com/hpcaitech/Open-Sora",
-   "summary": "⭐30019星 | 语言:Python | 更新:2026-12-30 | Open-Sora: Democratizing Efficient Video Production for All",
+   "summary": "⭐30018星 | 语言:Python | 更新:2026-12-30 | Open-Sora: Democratizing Efficient Video Production for All",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "开源视频生成模型，可降低短剧制作成本",
-   "action": "部署测试Open-Sora生成短剧片段的质量",
-   "opportunity": "自建视频生成管线省API费用",
-   "risk": "算力成本与生成质量需实测"
+   "why": "开源视频生成可降低短剧制作成本",
+   "action": "部署测试Open-Sora生成短剧片段",
+   "opportunity": "自建视频生成管线省成本",
+   "risk": "开源模型质量不稳定"
   },
   {
    "title": "[GitHub] SoraWebui/SoraWebui: SoraWebui is an open-source Sora web client, enabling users to easily create vid",
@@ -723,38 +570,38 @@
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "Sora开源客户端，可参考做自己的视频生成工具",
-   "action": "研究其架构，评估二次开发可行性",
-   "opportunity": "无",
+   "why": "开源Sora客户端可参考做工具产品",
+   "action": "研究其架构，评估二次开发可能",
+   "opportunity": "封装视频生成工具上架",
    "risk": "无"
   },
   {
    "title": "[GitHub] D-Ogi/WatermarkRemover-AI: AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from i",
    "link": "https://github.com/D-Ogi/WatermarkRemover-AI",
-   "summary": "⭐2259星 | 语言:Python | 更新:2026-12-29 | AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from images and videos, including AI-generated content from Sora, Runway, and others. Features a modern PyWebview GUI.",
+   "summary": "⭐2260星 | 语言:Python | 更新:2026-12-31 | AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from images and videos, including AI-generated content from Sora, Runway, and others. Features a modern PyWebview GUI.",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "去水印工具，处理AI生成素材的版权标识",
-   "action": "下载测试，评估对短剧素材的清理效果",
+   "why": "去水印工具可处理素材，但需注意合规",
+   "action": "测试工具效果，评估短剧素材处理场景",
    "opportunity": "无",
-   "risk": "去水印可能涉及平台合规风险"
+   "risk": "去水印可能侵犯版权"
   },
   {
    "title": "[GitHub] lichao-sun/Mora: Mora: More like Sora for Generalist Video Generation",
    "link": "https://github.com/lichao-sun/Mora",
-   "summary": "⭐1588星 | 语言:Python | 更新:2026-12-30 | Mora: More like Sora for Generalist Video Generation",
+   "summary": "⭐1587星 | 语言:Python | 更新:2026-12-30 | Mora: More like Sora for Generalist Video Generation",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "short_drama",
    "level": "B",
-   "why": "通用视频生成研究项目，关注技术演进",
-   "action": "收藏关注，暂不投入",
+   "why": "通用视频生成研究，了解技术趋势",
+   "action": "关注项目进展，暂不投入",
    "opportunity": "无",
    "risk": "无"
   },
@@ -768,8 +615,8 @@
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "Sora视频生成Web工具，可参考产品形态",
-   "action": "浏览其功能设计，借鉴到自己的工具",
+   "why": "Sora生成器竞品参考，了解变现模式",
+   "action": "研究其产品形态与定价",
    "opportunity": "无",
    "risk": "无"
   },
@@ -783,10 +630,10 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "去水印/去硬字幕直接服务短剧素材二次加工，省成本",
-   "action": "下载测试批量去水印与去硬字幕效果",
-   "opportunity": "批量处理素材，提升短剧出海效率",
-   "risk": "版权与平台合规风险，需注意素材来源"
+   "why": "专为短剧出海设计，可批量处理素材",
+   "action": "下载测试批量去水印与去字幕功能",
+   "opportunity": "提升短剧素材处理效率",
+   "risk": "去水印可能违反平台规则"
   },
   {
    "title": "[GitHub] cporter202/automate-for-growth: Complete guide to automating content for growth: Sora 2 video generation, brand ",
@@ -796,12 +643,12 @@
    "biz_tags": [
     "ai_tools"
    ],
-   "category": "ai_tools",
-   "level": "B",
-   "why": "自动化内容增长指南，可参考Sora2与多平台发布流程",
-   "action": "浏览指南，提取可复用的自动化发布流程",
-   "opportunity": "搭建多平台自动发布SaaS小工具",
-   "risk": "无"
+   "category": "short_drama",
+   "level": "A",
+   "why": "Sora 2批量生成+多平台分发，直接提效短剧产能",
+   "action": "克隆仓库，跑通Sora 2视频生成与多平台发布流程",
+   "opportunity": "批量产短剧素材投TikTok",
+   "risk": "Sora 2 API成本与合规风险"
   },
   {
    "title": "[GitHub] SamurAIGPT/Vibe-Workflow: Free, open-source alternative to Weavy AI, Krea Nodes, Freepik Spaces & FloraFau",
@@ -813,10 +660,10 @@
    ],
    "category": "ai_tools",
    "level": "A",
-   "why": "开源节点式AI工作流，可替代付费工具降本",
-   "action": "部署测试节点工作流，评估替代付费工具",
-   "opportunity": "基于开源工作流做插件/模板售卖",
-   "risk": "无"
+   "why": "开源节点式AI工作流，可替代付费工具省订阅费",
+   "action": "部署测试节点工作流，对比现有付费工具成本",
+   "opportunity": "封装成SaaS插件出售",
+   "risk": "开源项目维护不稳定"
   },
   {
    "title": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI vertical short-drama agent pipeline (Storyboard v6 + Yijing V2.0 P",
@@ -828,10 +675,10 @@
    ],
    "category": "short_drama",
    "level": "S",
-   "why": "端到端AI竖屏短剧流水线，直接提升短剧产能",
-   "action": "克隆仓库跑通37脚本流水线并测试出片",
-   "opportunity": "用该流水线批量产短剧投海外",
-   "risk": "需验证生成质量与平台合规"
+   "why": "端到端竖屏短剧流水线，直接对标核心业务产能",
+   "action": "克隆仓库，测试分镜+剪映草稿+帧级QC全流程",
+   "opportunity": "用其批量产短剧投海外",
+   "risk": "脚本质量需人工校验"
   },
   {
    "title": "[GitHub] mazsola2k/ai-video-editor: AI Video Editor Pipeline with Vision LLM Models",
@@ -843,23 +690,23 @@
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "视觉LLM视频编辑管线，可作剪辑自动化参考",
-   "action": "阅读README评估是否可集成到剪辑流程",
+   "why": "视觉LLM剪辑管线，可作短剧后期自动化参考",
+   "action": "浏览README，评估能否接入现有剪辑流程",
    "opportunity": "无",
    "risk": "无"
   },
   {
    "title": "[GitHub] PrivateInverter/ComfyUI: Node-based GUI, API and backend for diffusion models. Build image, video and aud",
    "link": "https://github.com/PrivateInverter/ComfyUI",
-   "summary": "⭐40星 | 语言:未知 | 更新:2026-12-29 | Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+   "summary": "⭐41星 | 语言:未知 | 更新:2026-12-30 | Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
    "source": "GitHub开源",
    "biz_tags": [
     "ai_tools"
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "本地ComfyUI节点管线，可低成本跑图视频生成",
-   "action": "了解本地部署方案，评估替代云生成成本",
+   "why": "本地ComfyUI分支，可降算力成本但非新机会",
+   "action": "了解其本地Windows运行特性即可",
    "opportunity": "无",
    "risk": "无"
   },
@@ -873,9 +720,9 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "Seedance 2.0高质量提示词库，直接用于短剧生成",
-   "action": "收藏提示词库并测试电影感/动漫场景提示词",
-   "opportunity": "用提示词库提升短剧画面质量",
+   "why": "Seedance 2.0高质量提示词库，直接提升短剧画面质量",
+   "action": "收藏提示词库，测试电影感/动漫场景生成",
+   "opportunity": "用提示词做爆款题材短剧",
    "risk": "无"
   },
   {
@@ -888,8 +735,8 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "开源视频生成模型更新，了解技术迭代背景",
-   "action": "关注版本更新，评估是否值得本地测试",
+   "why": "开源视频模型更新，属背景信息非直接机会",
+   "action": "关注后续版本，暂不投入",
    "opportunity": "无",
    "risk": "无"
   },
@@ -903,10 +750,10 @@
    ],
    "category": "short_drama",
    "level": "A",
-   "why": "短剧制作工具迭代，可能提升AI漫剧产能与质量",
-   "action": "下载v2.1.0测试新功能，对比现有工作流",
-   "opportunity": "用新版本提效，批量产漫剧",
-   "risk": "新版本可能有稳定性问题"
+   "why": "短剧专用工具更新，可能提升漫剧制作效率",
+   "action": "下载Windows版测试新功能与导出质量",
+   "opportunity": "用其提效漫剧出海",
+   "risk": "新版本稳定性待验证"
   },
   {
    "title": "[版本更新] ComfyUI v0.50.0: v0.50.0",
@@ -918,10 +765,10 @@
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "底层推理优化，间接影响AI视频生成成本",
-   "action": "关注更新日志，评估是否升级生产环境",
+   "why": "量化权重优化可提升本地出片速度，间接降低算力成本",
+   "action": "升级测试v0.50.0，对比出片速度与显存占用",
    "opportunity": "无",
-   "risk": "升级可能破坏现有工作流插件"
+   "risk": "无"
   },
   {
    "title": "[版本更新] MoneyPrinter v1.3.14: v1.3.14",
@@ -931,12 +778,12 @@
    "biz_tags": [
     "ai_tools"
    ],
-   "category": "short_drama",
+   "category": "ai_tools",
    "level": "A",
-   "why": "新增HotAPI统一脚本与视频生成，降低批量制作门槛",
-   "action": "测试HotAPI接入，评估批量短视频产出效率",
-   "opportunity": "低成本批量产短视频投流测试",
-   "risk": "API质量不稳定影响成片"
+   "why": "开源自动生成视频工具，可低成本批量产短剧素材",
+   "action": "部署MoneyPrinter测试HotAPI批量出片流程",
+   "opportunity": "用开源工具批量产短剧素材降本",
+   "risk": "无"
   },
   {
    "title": "[HN] Show HN: A different kind of AI Video generation",
@@ -947,10 +794,10 @@
     "industry",
     "ai_tools"
    ],
-   "category": "ai_tools",
+   "category": "industry",
    "level": "B",
-   "why": "新AI视频生成思路，可能带来差异化工具机会",
-   "action": "浏览项目详情，判断是否可集成或借鉴",
+   "why": "剪辑向AI视频新思路，可参考差异化玩法",
+   "action": "浏览帖子了解其生成方式与适用场景",
    "opportunity": "无",
    "risk": "无"
   },
@@ -964,10 +811,10 @@
     "ai_tools"
    ],
    "category": "industry",
-   "level": "B",
-   "why": "小团队自研视频模型，说明技术门槛在降低",
-   "action": "阅读其writeup，了解成本与效果边界",
-   "opportunity": "无",
+   "level": "A",
+   "why": "小团队自研2B文生视频模型，验证低成本自研可行性",
+   "action": "阅读Linum v2技术文章，评估自研或微调路线",
+   "opportunity": "小团队自研视频模型可做差异化内容",
    "risk": "无"
   },
   {
@@ -981,8 +828,8 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "旧闻，大厂视频模型布局背景信息",
-   "action": "无需行动",
+   "why": "旧闻，仅作行业背景参考",
+   "action": "无需行动，略过",
    "opportunity": "无",
    "risk": "无"
   },
@@ -997,8 +844,8 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "大厂视频模型竞争，影响工具选型与成本",
-   "action": "关注Veo最新版本与定价变化",
+   "why": "旧闻，Veo已是常规工具选项",
+   "action": "无需行动，略过",
    "opportunity": "无",
    "risk": "无"
   },
@@ -1013,8 +860,8 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "旧闻，Sora发布背景，已被后续迭代覆盖",
-   "action": "无需行动",
+   "why": "旧闻，Sora发布背景信息",
+   "action": "无需行动，略过",
    "opportunity": "无",
    "risk": "无"
   },
@@ -1027,10 +874,10 @@
     "industry",
     "ai_tools"
    ],
-   "category": "short_drama",
+   "category": "industry",
    "level": "B",
-   "why": "Sora初代发布是AI视频起点，现已过时",
-   "action": "无需行动，仅作背景了解",
+   "why": "旧闻，Sora正式上线背景信息",
+   "action": "无需行动，略过",
    "opportunity": "无",
    "risk": "无"
   },
@@ -1045,10 +892,10 @@
    ],
    "category": "short_drama",
    "level": "S",
-   "why": "Sora关停，依赖它的短剧制作流程需紧急迁移",
-   "action": "立即盘点Sora依赖环节，切换Runway/Kling等替代工具",
-   "opportunity": "替代工具迁移教程可做知识付费选题",
-   "risk": "制作管线断裂，在制项目延期"
+   "why": "Sora关停，AI视频工具格局剧变，需紧急切换制作管线",
+   "action": "盘点现有Sora依赖环节，测试可替代视频生成工具",
+   "opportunity": "竞品空窗期，抢先布局替代工具内容",
+   "risk": "依赖单一工具，平台停服即断产"
   },
   {
    "title": "[HN] Sora 2",
@@ -1061,8 +908,8 @@
    ],
    "category": "short_drama",
    "level": "B",
-   "why": "Sora 2曾是最强视频模型，但已随Sora关停",
-   "action": "无需行动，仅作技术演进参考",
+   "why": "Sora 2曾为视频生成标杆，了解其能力边界作对比",
+   "action": "回顾Sora 2功能特性，对比现有工具选型",
    "opportunity": "无",
    "risk": "无"
   },
@@ -1077,8 +924,8 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "迪士尼入局说明大厂看好AI视频，但合作已终止",
-   "action": "无需行动，关注IP授权模式变化",
+   "why": "迪士尼入局Sora，说明IP+AI视频是资本方向",
+   "action": "关注IP授权类AI视频合作模式",
    "opportunity": "无",
    "risk": "无"
   },
@@ -1093,8 +940,8 @@
    ],
    "category": "industry",
    "level": "B",
-   "why": "IP+AI视频合作模式值得研究，但已失效",
-   "action": "无需行动，仅作行业案例存档",
+   "why": "大厂IP合作案例，参考短剧IP化路径",
+   "action": "研究迪士尼IP授权条款与分成模式",
    "opportunity": "无",
    "risk": "无"
   },
@@ -1107,17 +954,17 @@
     "industry",
     "ai_tools"
    ],
-   "category": "ai_tools",
-   "level": "B",
-   "why": "账号交易市场存在，但合规风险高",
-   "action": "了解即可，不建议涉足账号倒卖",
+   "category": "short_drama",
+   "level": "A",
+   "why": "迪士尼撤资印证Sora关停，AI视频赛道洗牌信号",
+   "action": "评估合作方工具稳定性，分散供应商风险",
    "opportunity": "无",
-   "risk": "账号交易涉平台封禁与法律风险"
+   "risk": "大厂撤退或致AI视频生态萎缩"
   },
   {
-   "title": "[新品] Acc.forsale: Digital accounts & AI subscriptions, delivered instantly",
-   "link": "https://www.producthunt.com/products/acc-forsale?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Automated marketplace for digital accounts and AI subscriptions. Browse live stock, pay in USDT, and get instant delivery after payment confirmation.",
+   "title": "[新品] ApplyHunt: The AI agent that auto-applies the jobs for you",
+   "link": "https://www.producthunt.com/products/applyhunt?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Your whole job hunt, run by one AI agent. ApplyHunt searches 250,000+ company career pages, scores each role against you, tailors your resume and cover letter, applies for you, tracks every applicatio",
    "source": "Product Hunt",
    "biz_tags": [
     "ai_tools",
@@ -1125,31 +972,47 @@
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "AI能耗监控是细分需求，与当前业务关联弱",
-   "action": "无需行动，仅记录工具方向",
+   "why": "AI Agent自动求职，可借鉴其自动化变现思路",
+   "action": "拆解ApplyHunt的Agent工作流与定价",
+   "opportunity": "垂直场景AI Agent订阅制可复制",
+   "risk": "无"
+  },
+  {
+   "title": "[新品] ExpoCue: Turn trade show business cards into follow-ups on iPhone",
+   "link": "https://www.producthunt.com/products/expocue?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Which buyer wanted a quote for the 27-inch model? Scan their business card, attach a product photo and set a follow-up date on your iPhone. After the show, sort contacts by priority or export a CSV. D",
+   "source": "Product Hunt",
+   "biz_tags": [
+    "ai_tools",
+    "industry"
+   ],
+   "category": "ai_tools",
+   "level": "B",
+   "why": "名片扫描+跟进工具，细分场景SaaS参考",
+   "action": "分析其OCR+CRM轻量变现模式",
    "opportunity": "无",
    "risk": "无"
   },
   {
-   "title": "[新品] 8DoTs DoL8: Profile energy use in code and AI workloads",
-   "link": "https://www.producthunt.com/products/8dots-dol8?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "CI/CD energy regression gate. Blocks PRs that increase CPU energy. Refuses to lie about what it measured.",
+   "title": "[新品] Video Compressor: Compress a video in your browser. Nothing is uploaded.",
+   "link": "https://www.producthunt.com/products/video-compressor-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Set the size you need and get an MP4 measured against it. Free, no sign-in, no watermark.",
    "source": "Product Hunt",
    "biz_tags": [
     "ai_tools",
     "industry"
    ],
-   "category": "other",
-   "level": "B",
-   "why": "",
-   "action": "",
-   "opportunity": "",
-   "risk": ""
+   "category": "ai_tools",
+   "level": "A",
+   "why": "浏览器端视频压缩，短剧出海素材处理刚需",
+   "action": "测试该工具压缩质量与速度，评估自建插件",
+   "opportunity": "短剧素材批量压缩工具可做成付费插件",
+   "risk": "无"
   },
   {
-   "title": "[新品] PhotoRescue: Find unmatched originals after a Google Photos migration",
-   "link": "https://www.producthunt.com/products/photorescue-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Compare Takeout ZIPs with local originals, a NAS or an experimental Immich index. Copy selected files for manual import and recheck. Free Apple Silicon beta, not notarized.",
+   "title": "[新品] MINDEXA: \"Command Your World, Just by Speaking.\"",
+   "link": "https://www.producthunt.com/products/mindexa?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Meet MINDEXA — your intelligent AI assistant for chatting, working, browsing and follow your commands",
    "source": "Product Hunt",
    "biz_tags": [
     "ai_tools",
@@ -1157,10 +1020,42 @@
    ],
    "category": "ai_tools",
    "level": "B",
-   "why": "照片迁移工具与AI内容变现关联弱，仅作工具灵感参考",
-   "action": "浏览产品页，记录其解决痛点的思路",
+   "why": "通用语音助手，与短剧出海和知识付费关联弱",
+   "action": "浏览官网了解功能，暂不投入测试",
    "opportunity": "无",
    "risk": "无"
+  },
+  {
+   "title": "[新品] Perplz: Show the expertise behind your work with AI",
+   "link": "https://www.producthunt.com/products/perplz?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Perplz finds the decisions you made in your conversations with AI. What you set first, what you changed, and what you caught are saved with your own words. Those decisions build into a career report. ",
+   "source": "Product Hunt",
+   "biz_tags": [
+    "ai_tools",
+    "industry"
+   ],
+   "category": "ai_tools",
+   "level": "B",
+   "why": "记录AI决策生成职业报告，可作知识付费素材",
+   "action": "试用产品，评估能否包装成课程案例",
+   "opportunity": "可做AI工作流教学案例",
+   "risk": "无"
+  },
+  {
+   "title": "[新品] ChillScript: Save & transcribe TikToks, Reels, YouTube & Podcasts",
+   "link": "https://www.producthunt.com/products/chillscript?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Stop losing great ideas in messy bookmarks. Share any TikTok, Instagram Reel, YouTube video, or podcast straight to ChillScript in 1 tap—get clean transcripts, AI summaries, and one searchable AI libr",
+   "source": "Product Hunt",
+   "biz_tags": [
+    "ai_tools",
+    "industry"
+   ],
+   "category": "short_drama",
+   "level": "A",
+   "why": "一键转写TikTok/Reels，可拆解爆款短剧脚本",
+   "action": "下载测试，用它批量转写竞品爆款视频",
+   "opportunity": "批量拆解爆款脚本提效",
+   "risk": "免费额度可能有限"
   }
  ]
 }
