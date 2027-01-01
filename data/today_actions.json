@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "Toonflow-app",
-   "what": "开源 AI 视频创作平台，集成剧本创作到视频生成全流程，专为短剧/漫剧设计",
-   "why_today": "S 级情报，且今日发布 v2.1.0 版本更新，可直接本地部署测试剧本到视频全流程，替代付费制作管线降本",
-   "time_est": "2-3 小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow"
+   "name": "ChatGPT Codex (iPhone)",
+   "what": "在iPhone上用自然语言快速生成小工具/App的AI编程工具",
+   "why_today": "S级情报：AI造App门槛归零，插件/SaaS开发模式剧变，可快速验证AI小工具并上架变现",
+   "time_est": "30分钟",
+   "source": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店"
+  },
+  {
+   "name": "Flova Koda",
+   "what": "自然语言驱动的竖版短剧自动剪辑与花字工具",
+   "why_today": "S级情报：自然语言剪辑可替代AE，短剧后期成本大降，零后期团队批量产出短剧成片",
+   "time_est": "1小时",
+   "source": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？"
+  },
+  {
+   "name": "Toonflow v2.2.0",
+   "what": "开源AI视频创作平台，集成剧本创作、短剧/漫剧制作全流程",
+   "why_today": "S级情报+版本更新：开源短剧漫剧全流程工具，可降本提效，新版本直接提升制作效率",
+   "time_est": "2小时",
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app 及 [版本更新] Toonflow短剧工具 v2.2.0"
+  },
+  {
+   "name": "Open-Generative-AI",
+   "what": "无审查、自托管、MIT许可的AI图像/视频生成工具",
+   "why_today": "S级情报：可低成本批量生成短剧素材，规避平台内容限制，自建无审查AI视频生成管线",
+   "time_est": "2小时",
+   "source": "[GitHub] Anil-matcha/Open-Generative-AI"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端竖屏短剧流水线，覆盖分镜、剪映草稿生成与帧级 QC",
-   "why_today": "S 级情报，直接对标核心业务产能，可克隆仓库测试批量产短剧投海外的可行性",
-   "time_est": "2-3 小时",
+   "what": "端到端AI短剧流水线，含37个脚本的短剧管线",
+   "why_today": "S级情报：直接提效核心业务，可封装成短剧生产SaaS",
+   "time_est": "2小时",
    "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
-  },
-  {
-   "name": "Claude Opus 5.6",
-   "what": "Anthropic 最新大模型，实测具备视频生成能力",
-   "why_today": "A 级情报，一手实测显示可生成 AI 视频，可能降低短剧素材制作成本，需评估质量与成本",
-   "time_est": "1-2 小时",
-   "source": "[A] 一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频"
-  },
-  {
-   "name": "WorkBuddy 限免模型（DeepSeek-V4.1-Flash / GLM-5.3-Flash）",
-   "what": "腾讯 WorkBuddy 平台提供的免费大模型额度",
-   "why_today": "A 级情报，限免活动可直接降低 AI 短剧制作成本，注册即可测试用于剧本/素材生成",
-   "time_est": "1 小时",
-   "source": "[A] 腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 大模型限免活动"
-  },
-  {
-   "name": "clipturbo",
-   "what": "AI 驱动的视频生成工具，一键生成高质量营销视频",
-   "why_today": "A 级情报，853 星，可批量产出短剧投流广告素材，直接降低投流素材制作成本",
-   "time_est": "1-2 小时",
-   "source": "[GitHub] clipturbo/clipturbo: 小视频宝：AI 驱动的视频生成工具"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora 关停后的 AI 视频工具格局变化及迪士尼撤资后续",
-   "reason": "S 级情报显示 Sora 关停导致制作管线需紧急切换，迪士尼撤资印证赛道洗牌，需持续跟踪替代工具稳定性与供应商风险"
+   "item": "Sora关停后的替代方案（Runway/Kling等）及迪士尼退出OpenAI合作的影响",
+   "reason": "Sora关停导致依赖该工具的制作流程需紧急迁移，AI视频工具格局剧变需重估工具链稳定性"
   },
   {
-   "item": "拉美短剧付费转化与本地化素材 A/B 测试数据",
-   "reason": "S 级情报指出拉美付费转化卡在 2%，本地化素材+支付优化可提转化，需持续跟踪可复用的测试结论"
+   "item": "北美短剧投流回款周期（45天）与支付通道扣款失败率（9%）",
+   "reason": "直接影响现金流模型，需持续跟踪回款周期和支付通道费率变化"
   },
   {
-   "item": "印尼内容合规审核规则与平台流量倾斜政策",
-   "reason": "S 级情报显示合规风险直接导致限流和完播率下降四成，需持续跟踪平台审核规则变化以建立前置合规清单"
+   "item": "抖音算法转向收藏复访，AI漫剧同质化限流趋势",
+   "reason": "影响漫剧账号运营策略，铁粉复访型账号可能获流量倾斜"
   }
  ],
  "research_topics": [
   {
-   "topic": "印尼短剧内容合规标准与平台审核规则",
-   "why": "S 级情报显示合规本地化内容可获平台流量倾斜，需研究印尼平台审核规则并建立内容合规前置清单，避免限流风险"
+   "topic": "北美短剧支付通道费率与回款周期优化",
+   "why": "S级情报指出回款周期拉长至45天且扣款失败率9%，需测算自家回款周期并对比支付通道费率，优化订阅扣款提升留存与回款"
   },
   {
-   "topic": "AI 互动影游的玩法设计与 Steam 发行变现策略",
-   "why": "A 级情报显示 AI 互动影游成新赛道，背后工作室获阅文投资，低成本高留存变现路径可借鉴，需研究《幸存者笔记》玩法与发行策略"
+   "topic": "抖音新算法权重（收藏复访）对漫剧账号的影响",
+   "why": "A级情报提示抖音算法转向收藏复访，AI漫剧同质化被限流，需研究新算法权重调整运营策略"
   },
   {
-   "topic": "AI 购物助手的接入模式与小工具分发渠道",
-   "why": "A 级情报指出 AI 购物助手成新流量入口，工具类产品可借势，需研究接入模式以评估开发 AI 购物推荐类插件的可行性"
+   "topic": "巴西关税清关变化后的投放ROI重估",
+   "why": "A级情报显示巴西清关变严致CPA涨四成，需复核巴西站投放ROI，暂缓加预算"
   }
  ],
- "daily_focus": "本地部署 Toonflow-app v2.1.0 并跑通剧本到视频全流程，验证其替代付费制作管线的降本效果"
+ "daily_focus": "立即用ChatGPT Codex在iPhone上测试生成一个AI小工具原型，验证快速上架变现的可行性。"
 }
