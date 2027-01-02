@@ -1,68 +1,68 @@
 {
  "tools_to_test": [
   {
-   "name": "ChatGPT Codex (iPhone)",
-   "what": "在iPhone上用自然语言快速生成小工具/App的AI编程工具",
-   "why_today": "S级情报：AI造App门槛归零，插件/SaaS开发模式剧变，可快速验证AI小工具并上架变现",
+   "name": "Codex (iPhone版)",
+   "what": "在iPhone上用自然语言5分钟生成并部署App的工具",
+   "why_today": "S级情报显示手机端生成App门槛骤降，可快速验证小工具SaaS并上架变现，是今天最值得动手的机会",
    "time_est": "30分钟",
    "source": "iPhone 上五分钟自制 App，OpenAI 想让你告别应用商店"
   },
   {
-   "name": "Flova Koda",
-   "what": "自然语言驱动的竖版短剧自动剪辑与花字工具",
-   "why_today": "S级情报：自然语言剪辑可替代AE，短剧后期成本大降，零后期团队批量产出短剧成片",
+   "name": "MAGI-2.5",
+   "what": "AI导演工具，可自动生成跨年动画等视频内容",
+   "why_today": "S级情报实测显示其能省去创意环节，大幅降低短剧制作成本，适合立即评估用于海外短剧/漫剧批量生产",
    "time_est": "1小时",
-   "source": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？"
+   "source": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画"
   },
   {
    "name": "Toonflow v2.2.0",
-   "what": "开源AI视频创作平台，集成剧本创作、短剧/漫剧制作全流程",
-   "why_today": "S级情报+版本更新：开源短剧漫剧全流程工具，可降本提效，新版本直接提升制作效率",
+   "what": "开源AI短剧/漫剧全流程创作平台，集成剧本、分镜、角色一致性",
+   "why_today": "S级GitHub项目且刚发布v2.2.0新版本，直接对标核心业务降本，今天部署测试分镜与角色一致性可评估自建管线可行性",
    "time_est": "2小时",
-   "source": "[GitHub] HBAI-Ltd/Toonflow-app 及 [版本更新] Toonflow短剧工具 v2.2.0"
-  },
-  {
-   "name": "Open-Generative-AI",
-   "what": "无审查、自托管、MIT许可的AI图像/视频生成工具",
-   "why_today": "S级情报：可低成本批量生成短剧素材，规避平台内容限制，自建无审查AI视频生成管线",
-   "time_est": "2小时",
-   "source": "[GitHub] Anil-matcha/Open-Generative-AI"
+   "source": "[GitHub] HBAI-Ltd/Toonflow-app: 短剧、漫剧制作工具 Toonflow + [版本更新] Toonflow短剧工具 v2.2.0"
   },
   {
    "name": "your-best-AIGC-end-to-end-Director",
-   "what": "端到端AI短剧流水线，含37个脚本的短剧管线",
-   "why_today": "S级情报：直接提效核心业务，可封装成短剧生产SaaS",
+   "what": "端到端竖屏短剧Agent管线，含37个脚本，支持剪映草稿输出",
+   "why_today": "S级GitHub项目直接提升短剧产能与一致性，克隆跑通后可批量产短剧投海外平台，是今天高杠杆测试",
    "time_est": "2小时",
-   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director"
+   "source": "[GitHub] shiz81463/your-best-AIGC-end-to-end-Director: End-to-end AI v"
+  },
+  {
+   "name": "Flova Koda",
+   "what": "AI后期剪辑工具，支持自然语言替代AE做竖版剪辑与花字",
+   "why_today": "S级情报指出剪辑师危机感，AI后期可替代外包使短剧产能翻倍，今天下载测试竖版剪辑与花字效果",
+   "time_est": "1小时",
+   "source": "Opus 5.6 和 GPT-6.3 发布后，为什么剪辑师也有了危机感？"
   }
  ],
  "things_to_watch": [
   {
-   "item": "Sora关停后的替代方案（Runway/Kling等）及迪士尼退出OpenAI合作的影响",
-   "reason": "Sora关停导致依赖该工具的制作流程需紧急迁移，AI视频工具格局剧变需重估工具链稳定性"
+   "item": "Sora关停后的替代方案（Runway/Kling等）及迪士尼撤资的连锁影响",
+   "reason": "S级情报显示Sora关停导致依赖它的短剧管线断供，需持续跟踪竞品工具窗口期和替代品成熟度，但今天先盘点依赖不急于切换"
   },
   {
-   "item": "北美短剧投流回款周期（45天）与支付通道扣款失败率（9%）",
-   "reason": "直接影响现金流模型，需持续跟踪回款周期和支付通道费率变化"
+   "item": "沙特TikTok阿语直播投流CPA飙升至22美元的原因与本土化策略",
+   "reason": "A级情报警示投流成本飙升，需持续关注本土化内容与定向优化，但今天不急于动手调整"
   },
   {
-   "item": "抖音算法转向收藏复访，AI漫剧同质化限流趋势",
-   "reason": "影响漫剧账号运营策略，铁粉复访型账号可能获流量倾斜"
+   "item": "新加坡团队数据合规问题对肯尼亚买量成本的影响",
+   "reason": "A级情报提示合规可能拖慢买量，需跟踪隐私条款要求变化，但今天先观察不立即修改"
   }
  ],
  "research_topics": [
   {
-   "topic": "北美短剧支付通道费率与回款周期优化",
-   "why": "S级情报指出回款周期拉长至45天且扣款失败率9%，需测算自家回款周期并对比支付通道费率，优化订阅扣款提升留存与回款"
+   "topic": "Gemini被“零元购”的免费获取方式及合规性",
+   "why": "A级情报显示顶级模型可免费获取，可能大幅降低工具开发成本，但需研究其可持续性与法律风险"
   },
   {
-   "topic": "抖音新算法权重（收藏复访）对漫剧账号的影响",
-   "why": "A级情报提示抖音算法转向收藏复访，AI漫剧同质化被限流，需研究新算法权重调整运营策略"
+   "topic": "Kimi Flash（K3.2 Flash）低价百万上下文模型在短剧脚本批量生成与翻译中的成本效益",
+   "why": "A级情报指出其定价与DeepSeek拉平，可压低内容生产成本，需研究接入方式和实际效果"
   },
   {
-   "topic": "巴西关税清关变化后的投放ROI重估",
-   "why": "A级情报显示巴西清关变严致CPA涨四成，需复核巴西站投放ROI，暂缓加预算"
+   "topic": "AI互动短剧/小游戏出海变现模式（基于GPT-6.3 Astra）",
+   "why": "A级情报预测2027为AI游戏元年，互动短剧小游戏是潜在新赛道，需研究变现路径和平台规则"
   }
  ],
- "daily_focus": "立即用ChatGPT Codex在iPhone上测试生成一个AI小工具原型，验证快速上架变现的可行性。"
+ "daily_focus": "立即用Codex在iPhone上试做一个小工具App并走通上架流程，验证手机端5分钟生成App的变现可行性。"
 }

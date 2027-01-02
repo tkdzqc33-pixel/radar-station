@@ -1,141 +1,6 @@
 {
  "items": [
   {
-   "title": "美国政府也部署阿里千问：《联邦公报》网站被发现使用中国 AI 模型提供搜索服务",
-   "link": "https://www.ithome.com/1/003/929.htm",
-   "summary": "北京时间 9 月 18 日，据路透社报道，美国政府的一个网站采用了一家中国公司的 AI 模型，供用户搜索拟议中的联邦法规。 美国国家档案馆运营的《联邦公报》网站，周三在提供其他搜索选项的同时，还提供了使用阿里巴巴千问模型驱动的搜索工具。目前尚不清楚该工具是何时部署的。 根据路透社查阅的截图和该网站源代码的存档版本，使用千问模型的搜索工具在周三被下线。就在大约同一时间，社交媒体上开始出现有关该工具的帖子。 《联邦公报》网站使用千问驱动的搜索 AI 专家表示，在《联邦公报》网站上使用这款中国工具可能并未构成国家安全风险。《联邦公报》网站每天发布新提出的拟议法规清单，并提供千问模型作为浏览公众评论的工具。 千问是一款开放权重模型，这意味着该系统的关键组成部分可以公开获取。开发者可以下载并修改这一模型，以满足特定用途，而且其成本通常低于 Anthropic 和 OpenAI 等公司的闭源模型。 截至发稿，美国国家档案馆以及白宫没有回应置评请求。",
-   "source": "IT之家",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
-   "title": "打官司最佳 AI 助手：OpenAI 推出 Astra for Law，提高案件胜诉率",
-   "link": "https://www.ithome.com/1/003/927.htm",
-   "summary": "IT之家 9 月 18 日消息，OpenAI 公司昨日（9 月 17 日）发布博文，宣布推出 Astra for Law 服务，定位法律专用人工智能基础平台， 其法律搜索索引覆盖超过 2.3 亿个 URL，并纳入覆盖 99.9% 以上已发布美国判例法的 CourtListener 案例库。 IT之家附上相关截图如下： OpenAI 使用 Vals AI 法律研究基准私有验证集中的 200 道美国法律问题测试系统。在最高推理强度下，Astra for Law 整体正确率为 54.0%，而仅使用网页搜索的 GPT-6 Astra 为 38.7%。 在案例法导向问题中，Astra for Law 找到的参考案例数量多 24%。在经审计的目标段落集合中，其从正确法院意见书中检出的相关段落最高多 54%。 该服务并非“AI 律师”，主要服务于律师和法律软件公司，帮助其区分法院判决中的核心裁判理由与附带评论，寻找不利判例，分析合同条款如何分配风险等，从而在庭审中提高案件胜诉率。",
-   "source": "IT之家",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "派早报：欧盟拟禁止 13 岁以下儿童使用社交媒体等",
-   "link": "https://sspai.com/post/114699",
-   "summary": "少数派的近期动态口袋先知新版本1.3.3上线，你可以自定义任何你想展示的屏幕效果。了解更多能让AI助手通过自然语言指令直接与您的Quote/0摘录墨水屏交互的DotSkill已上线。点击了解八月买了什 ... 查看全文",
-   "source": "少数派",
-   "date": "2026-09-18",
-   "category": "industry",
-   "level": "A"
-  },
-  {
-   "title": "[新品] EZLink: One link for everything you make",
-   "link": "https://www.producthunt.com/products/ezlink?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "A fast, free link-in-bio page for creators. Claim your username, add your links, and share one address everywhere. Free analytics, no forced branding.",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[新品] ApexGrid UI: React 19 & Tailwind CSS Dashboard Suites for Startups",
-   "link": "https://www.producthunt.com/products/apexgrid-ui?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "ApexGrid is an elite software asset studio delivering production-ready, high-fidelity frontend dashboard suites for funded SaaS startups and enterprise tech agencies. We specialize in modular, clean-c",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[新品] 120+ Free Web Tools: Discover, Compare, Create & Connect in One Place",
-   "link": "https://www.producthunt.com/products/tittoostools?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Axevora is evolving beyond a collection of online tools into an all-in-one discovery platform. Explore useful AI and web tools, discover and compare products, find shopping opportunities, join Communi",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[新品] Aithos Agent Cards: Host your A2A Agent Cards on Aithos",
-   "link": "https://www.producthunt.com/products/aithos-agent-cards?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Publish signed A2A Agent Cards to a public registry via API. Verify associated domains with DNS TXT records. Free to use; design partners welcome.",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[新品] LAIGEND: Find businesses. Discover what to sell them faster.",
-   "link": "https://www.producthunt.com/products/laigend?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "LAIGEND turns business discovery into sales opportunity intelligence. Instead of another list of leads, it analyzes each business and identifies what service is most worth selling first — Website, Mes",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[新品] Aphex CMS: Aphex is a fully open source CMS built on SvelteKit",
-   "link": "https://www.producthunt.com/products/aphex-cms?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Aphex is a fully open source CMS built on SvelteKit. One codebase, one deploy, with content stored in your own database. Developers get schema-as-code and typed APIs. Editors get a polished Studio.",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "B"
-  },
-  {
-   "title": "[新品] Reference Draft: design discovery and community platform",
-   "link": "https://www.producthunt.com/products/reference-draft?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Reference Draft is a community and design discovery platform created specifically for designers. It serves as a hub for finding creative inspiration, exploring new design assets, and sharing professio",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "other",
-   "level": "B"
-  },
-  {
-   "title": "[新品] nobg: Free, open-source background remover in your browser",
-   "link": "https://www.producthunt.com/products/nobg-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "A free, open-source background remover that runs entirely in your browser. Nothing gets uploaded, and of course an amazing UX.",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "ai_tools",
-   "level": "A"
-  },
-  {
-   "title": "[新品] Puffdoro: Tactile 3D silicone focus pet & gentle Pomodoro companion",
-   "link": "https://www.producthunt.com/products/puffdoro?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "Puffdoro combines a real-time WebGL silicone fidget toy with a calm, buzzer-free Pomodoro companion right inside your browser toolbar. Real-time mass-spring deformation physics, procedural ambient Web",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "other",
-   "level": "B"
-  },
-  {
-   "title": "[新品] DelbarMe. Find your people: A voice-first community for Afghans in the diaspora",
-   "link": "https://www.producthunt.com/products/delbarme-find-your-people?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "DelbarMe is a voice-first community for Afghans in the diaspora. Discover people, join Halqas around shared interests, explore events, share posts and photos, and connect through voice. Create a profi",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "other",
-   "level": "B"
-  },
-  {
-   "title": "[新品] NutriLife: NutriLife — Tes repas réglés. Ta vie allégée.",
-   "link": "https://www.producthunt.com/products/nutrilife?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
-   "summary": "NutriLife réunit dans une seule application tout ce qu’il faut pour mieux manger sans alourdir son quotidien : planification personnalisée des repas, plus de 1 000 recettes, liste de courses automatiq",
-   "source": "Product Hunt",
-   "date": "2026-09-18",
-   "category": "other",
-   "level": "B"
-  },
-  {
-   "title": "武汉脑机接口两大科创平台揭牌",
-   "link": "https://www.36kr.com/newsflashes/3989661428907008",
-   "summary": "武汉市脑机接口概念验证中心、武汉市未来产业技术创新场景实验室9月18日在华中科技大学同济医学院附属同济医院正式揭牌。概念验证中心主要承担动物实验、研究者发起研究、多中心随机双盲GCP试验等技术验证工作，筑牢脑机接口技术安全与应用实效基础。未来产业技术创新场景实验室以临床应用为核心牵引，推动脑机接口技术向娱乐、教育、高危行业等多领域拓展，构建基础研究、技术转化、产业落地的完整闭环。 (湖北日报)",
-   "source": "36氪 - 快讯",
-   "date": "2026-09-19",
-   "category": "other",
-   "level": "B"
-  },
-  {
    "title": "Anthropic公司计划年底前建成5吉瓦算力",
    "link": "https://www.36kr.com/newsflashes/3988896604453890",
    "summary": "据报道，Anthropic公司计划年底前建成5吉瓦算力。（财联社）",
@@ -26998,6 +26863,141 @@
    "source": "Product Hunt",
    "date": "2027-01-01",
    "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "TikTok Shop马来站达人寄样后回款和履约要多久？",
+   "link": "https://www.baijing.cn/question/639829",
+   "summary": "我们做美妆小样，团队5人，刚在TikTok Shop马来站起量，月寄样约300单，用的是平台合作物流。现在卡在寄样后的履约与回款：样品签收后达人7-10天才发视频，但平台订单结算要等签收后约14天，回款周期被拉长到20天以上，现金流压力大。试过改用本地仓发货，时效快了但单件成本涨了约30%。想问：马来站达人寄样从发货到回款，正常时效区间和判断是否异常的标准是什么？",
+   "source": "白鲸出海",
+   "date": "2027-01-02",
+   "category": "short_drama",
+   "level": "B"
+  },
+  {
+   "title": "印尼 TikTok Shop 直播回款要等 21 天，COD 拒收率 15% 怎么压？",
+   "link": "https://www.baijing.cn/question/639828",
+   "summary": "印尼站直播带货起量中，团队 12 人，月 GMV 约 60 万美元，用 TikTok Shop 印尼站 + 本地仓发货。现在卡在履约和现金上：雅加达 2 日达能覆盖 70% 订单，但爪哇岛外平均 5 天，COD 拒收率约 15%，回款周期从 T+7 拖到 21 天，压了约 40 万美元现金。已把部分订单切到预付并和本地快递谈时效，拒收只降到 12%。到底是继续投本地仓换时效，还是先改结算方式保现金流？",
+   "source": "白鲸出海",
+   "date": "2027-01-02",
+   "category": "short_drama",
+   "level": "B"
+  },
+  {
+   "title": "沙特TikTok阿语直播投流CPA飙到22美元，问题出在哪？",
+   "link": "https://www.baijing.cn/question/639827",
+   "summary": "起量中的语音聊天室在沙特做TikTok直播，用阿拉伯语主播每天播4小时，配合TikTok Ads投流，月预算约1.5万美元。最近CPA从11美元涨到22美元，直播间进人却留不住，平均停留不到40秒，主播话术也调整过、投流素材换过三版，转化仍没起色。卡在不知道是主播阿语表达不够本土、还是投放定向与直播间承接不匹配。这个CPA水平在沙特算正常吗？先调定向还是先换主播？",
+   "source": "白鲸出海",
+   "date": "2027-01-02",
+   "category": "short_drama",
+   "level": "A"
+  },
+  {
+   "title": "新加坡团队的数据合规问题会拖慢肯尼亚买量吗？",
+   "link": "https://www.baijing.cn/question/639824",
+   "summary": "我们做尼日利亚和肯尼亚市场的工具类 App，团队 12 人，新加坡主体负责投放和收款，月投放预算约 8 万美元。最近在肯尼亚投 Meta 和 Google，CPA 从 1.9 美元涨到 3.4 美元，转化率掉了 18%。排查后发现落地页和 SDK 采集了设备 ID、位置等字段，隐私政策只写了新加坡 PDPA，没有肯尼亚和尼日利亚的本地条款。已经补了同意弹窗和隐私页，但 CPA 没回来。想判断这波成本上涨里，数据合规整改到底该占多少归因，还是应先查归因链路和素材疲劳？",
+   "source": "白鲸出海",
+   "date": "2027-01-02",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "谷歌 Pixel 11 系列手机调价：最高涨 350 美元，仅两个版本维持原价",
+   "link": "https://www.ithome.com/1/050/889.htm",
+   "summary": "IT之家 1 月 2 日消息，据 Droid Life 于当地时间 1 月 1 日报道，谷歌上调了 Pixel 11 系列手机售价，除两个版本外，其他在售版本的价格都有显著上涨。 IT之家附本次价格调整如下： 机型与版本 现价 折合人民币约 原价 变动 Pixel 11 12GB+256GB 899 美元 6,005 元 899 美元 价格不变 Pixel 11 12GB+512GB 1,099 美元 7,341 元 1,019 美元 涨 80 美元（7.9%） Pixel 11 Pro 12GB+256GB 1,199 美元 8,009 元 1,099 美元 涨 100 美元（9.1%） Pixel 11 Pro 16GB+512GB 1,399 美元 9,345 元 1,219 美元 涨 180 美元（14.8%） Pixel 11 Pro 16GB+1TB 1,799 美元 12,016 元 1,449 美元 涨 350 美元（24.2%） Pixel 11 Pro XL 12GB+256GB 1,299 美元 8,677 元 1,299 美元 价格不变 Pixel 11 Pro XL 16GB+512GB 1,499 美元 10,013 元 1,419 美元 涨 80 美元（5.6%） Pixel 11 Pro XL 16GB+1TB 1,899 美元 12,684 元 1,649 美元 涨 250 美元（15.2%） Pixel 11 Pro Fold 16GB+256GB 1,999 美元 13,352 元 1,899 美元 涨 100 美元（5.3%） Pixel 11 Pro Fold 16GB+512GB 2,199 美元 14,688 元 2,019 美元 涨 180 美元（8.9%） Pixel 11 Pro Fold 16GB+1TB 2,599 美元 17,360 元 2,249 美元 涨 350 美元（15.6%） 据悉，受影响的市场不仅限于美国。谷歌还在英国、德国、日本、新加坡和印度上调了产品价格。谷歌并未官宣此次价格上调，也未给出具体解释。 2026 年 7 月，谷歌设备与服务部门副总裁沙基尔 · 巴卡特（Shakil Barkat）在接受 9to5Google 采访时曾表示， 公司一直难以消化不断上涨的内存成本 。他提到，定价调整将“根据供应实际情况进行动态调整”。",
+   "source": "IT之家",
+   "date": "2027-01-02",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "2026 年全年及 12 月汽车销量 / 交付汇总：比亚迪 460 万辆、上汽 451 万辆、吉利 312 万辆（实时更新）",
+   "link": "https://www.ithome.com/1/050/695.htm",
+   "summary": "IT之家 1 月 1 日消息，2027 开年首日，各家汽车品牌也陆续交出了上个月和过去一年的成绩单。IT之家为大家实时更新和汇总如下。 比亚迪 ：2026 年全年销售 4605774 辆同比增长 0.073%，其中乘用车销售 4531885 辆，乘用车及皮卡海外销售 1852552 辆同比增长 76.5%。 上汽集团 ：2026 年全年销售整车 451.3 万辆，自主品牌销量占比超过七成，新能源车销量 221.9 万辆同比增长超 35%，海外市场销售 164.5 万辆同比增长超 53%。 吉利汽车集团 ：2026 年全年累计销量 3120533 辆创历史新高，同比增长 3%；同期海外出口累计 1080242 辆，同比增长 157%；新能源累计销量 1959603 辆，同比增长 16%，两项均创历史新高。 奇瑞集团 ：2026 年全年销售汽车 3,023,728 辆，首次突破 300 万辆，创历史新高；出口 2,109,728 辆，成为中国首家年出口迈过 200 万辆大关的车企集团。 长安汽车 ：2026 年交付 255.39 万辆，海外销量 102.29 万辆同比增长 60.5%，新能源销量 116.27 万辆同比增长 4.8% 长城汽车 ：2026 年全年累计销售 1311397 辆；2026 年全年海外销量同比增长 34.39%。 零跑汽车： 超额达成年度百万目标，全球交付 1,003,337 辆，同比增长超 68%；海外出口超 24 万辆。 广汽丰田 ：2026 年销量 660,106 辆，铂智品牌全年交付 118,236 辆，占比达 17.91%。 长安启源 ：2026 年全球销量突破 50 万辆，达到 509,829 辆，AQ 系列同比增长 141%。 鸿蒙智行 ：2026 全年交付 476,762 辆，累计交付达 167 万辆。 小鹏集团 ：2026 年全年累计交付 454,897 辆。单月、季度、全年交付量均创历史新高。 小米汽车： 2026 年全年交付超 43 万辆。 广汽昊铂埃安 BU： 2026 年全年终端销量 410407 辆，同比上升 24.75%；12 月终端销量 45132 辆，创年内新高，连续 10 个月同比正增长。 理想汽车： 2026 年全年交付新车 409,264 辆。 蔚来公司 ：2026 年全年交付新车 404,451 辆，创历史新高，同比增长 24.1%。 极氪 ：2026 年全球交付汽车 381,927 辆，同比增长 70.4%。 深蓝汽车： 2026 年全球累计销量 347,583 辆。同比增长 4.34%。 极狐汽车 ：2026 年全年交付达 230,232 辆，同比增长 60.26%，增速位列主流新能源品牌 TOP2。 东风本田 ： 2026 年全系终端累计销量 220,378 辆。 东风奕派 ：2026 年累计交付整车 206,568 辆，出口累计同比增长 12%。 岚图汽车 ：2026 年全年累计交付 145,377 辆，30 万以上车型占比 64%。 阿维塔： 2026 全年累计交付 76,928 辆。",
+   "source": "IT之家",
+   "date": "2027-01-02",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "已去世实况主大头照被 Twitch 改造为抽卡表情包引发争议，官方道歉下架",
+   "link": "https://www.ithome.com/1/050/885.htm",
+   "summary": "IT之家 1 月 2 日消息，经常观看 Twitch 直播的用户大多对「LUL」这一表情并不陌生。该表情以一张闭眼大笑的人脸为主体，源自已故游戏评论类 YouTube 博主 TotalBiscuit（本名 John Bain）。他于 2018 年因癌症去世。 ▲ 「LUL」表情 近日，Twitch 却将他的面部形象改造成一系列恶搞表情，并将其放入虚拟宝箱，供观众随机抽取。此举引发其遗孀 Genna Bain 强烈不满。Twitch 于当地时间 12 月 31 日凌晨公开道歉，并宣布撤下相关表情。 IT之家获悉，此次争议源于 Twitch 于 12 月 9 日推出的「传奇表情」活动。该活动以 Kappa、LUL 等平台经典表情为基础，推出了 20 款限定收藏版本，并按照稀有程度划分为四个等级。观众可以通过订阅频道、赠送订阅或连续观看直播等方式获得宝箱，再从中随机抽取表情。 Genna Bain 是在直播聊天室中亲自抽到其中一款表情后，才得知 Twitch 推出了这项活动。随后，她在社交平台 X 上公开质问 Twitch：「这到底是什么？你们曾询问我是否同意使用已故丈夫的形象制作平台通用表情，我答应了，但我同意的可不是这种做法。」 据了解，LUL 最初是 TotalBiscuit 频道的订阅者专属表情，直到 2017 年才开放给 Twitch 全站用户免费使用。Genna 解释称，当初同意 Twitch 使用丈夫的形象，是希望其他用户在看到这张脸时会产生好奇，进而了解这张脸背后的人，以及丈夫曾为游戏行业作出的贡献。她表示，自己的初衷是让更多人记住丈夫，而不是让他的形象以这种恶搞方式被改造。 针对部分网友质疑她此举是为了获取经济利益，Genna 也予以反驳， 称当初允许 Twitch 使用 LUL 原版表情时，自己没有收取任何费用 。 对此，即将接任 Twitch 首席执行官的 Stephen Gillett 亲自回应称，尽管自己并不认识 TotalBiscuit，但此前曾在一场直播中看到他的头像，并向社区询问过相关情况。当时社区用户的回应充满了对他的敬意。他表示，Twitch 会尊重 TotalBiscuit 留下的遗产，并尽快妥善处理此事。 后续，Twitch 官方客服账号发布公告，公开承认处理不当，表示在制作这些衍生版本之前，平台本应事先征求 Genna 的意见，并采取更加谨慎的处理方式。Twitch 对此表示诚挚歉意，同时确认已经移除相关表情。",
+   "source": "IT之家",
+   "date": "2027-01-02",
+   "category": "industry",
+   "level": "B"
+  },
+  {
+   "title": "上汽集团 2026 全年销售整车 451.3 万辆，新能源车、海外销量均创历史纪录",
+   "link": "https://www.ithome.com/1/050/883.htm",
+   "summary": "IT之家 1 月 2 日消息，上汽集团今日宣布，2026 年 12 月，上汽集团销售整车 49.6 万辆，同比增长近 25%，单月销量重回榜首。 上汽集团称 2026 全年销售整车 451.3 万辆 ，同比实现正增长（IT之家注： 2025 年为 450.7 万 ，以此计算同比增长 0.13%），自主品牌销量占比超过七成， 新能源车销量、海外销量双双创下历史最高纪录 。 自主品牌 2026 年，上汽自主品牌销售 335.7 万辆，同比增长近 15%，占集团总销量比重近 75%，较去年同期提升 9.4 个百分点。 其中，1-12 月上汽乘用车累计销售 123.9 万辆，同比增长四成，MG 品牌国内销量实现翻番增长；上汽大通累计销售 32 万辆，同比增长近 45%；上汽通用五菱累计销售 157 万辆。 新能源车 2026 年，上汽销售新能源车 221.9 万辆，同比增长超过 35%。 自主品牌方面： 上汽乘用车累计销售新能源车 65.4 万辆，同比激增超过 140% 智己汽车累计销售 8.2 万辆 上汽大通累计销售新能源车 11.5 万辆，同比大涨超过 76% 上汽通用五菱累计销售新能源车 97.9 万辆，华境 S 累计交付突破 5 万辆 合资品牌方面： 上汽大众销售新能源车 12.1 万辆，同比增长翻番，ID. ERA 家族自 4 月首款车型上市以来，8 个月实现累计销售超 8.6 万辆； 上汽通用销售新能源车 14 万辆，同比大增超过 63%，别克至境 E7 上市 7 个月累计销量超过 5 万辆。 海外市场 2026 年，上汽海外市场销售 164.5 万辆，同比大涨超过 53% 2026 年，上汽 MG 在欧洲销量突破 40 万辆，同比增长近三成 相关阅读： 《 2026 年全年及 12 月汽车销量 / 交付汇总（实时更新） 》 2026 年 12 月汽车销量榜",
+   "source": "IT之家",
+   "date": "2027-01-02",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+   "link": "https://www.ithome.com/1/050/877.htm",
+   "summary": "IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。 此外，这款产品采用 纯平背板，镜头无突起 ，官方宣称“不只拍照，更是 AI 视觉入口”。 据介绍，魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。 博主 @数码闲聊站 此前（2026 年 12 月 30 日）爆料称，该机采用聚碳酸酯机身，重量 99g，屏幕为 4 英寸 1200*1080p 120Hz OLED，工程版是紫光展锐 8 核 5G 处理器 + 8GB 内存 + 额定 2450mAh + 33W 快充头。 延伸阅读 三星 JN1 是三星首款采用 0.64μm 像素的图像传感器，尺寸 1/2.76 英寸，兼容 1/2.8 英寸产品，可用于前置、超广角或长焦，支持 Tetrapixel 像素合并以提升暗光表现，并搭载 Double Super PD 快速对焦。 魅族 AI 小方块概念机曾在 2026 年 9 月 2 日的腾讯 WorkBuddy 生态发布会上亮相，深度融合 WorkBuddy 云端 AI 工作台能力。 2024 年 2 月，时任星纪魅族 CEO 沈子瑜宣布停止传统智能手机新项目开发、全面转向 All in AI；2026 年 6 月，亿咖通科技以 18 亿元收购魅族 Flyme 软件业务。",
+   "source": "IT之家",
+   "date": "2027-01-02",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Owll.ai: Bot-free AI note taker for meetings, calls and voice notes",
+   "link": "https://www.producthunt.com/products/owll-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Bot-free AI note taker and voice recorder for meetings, lectures, and calls across macOS, iOS, Android, Web, and Apple Watch. Transcribe in 100+ languages, get 10+ summary modes, and use Owll Agent to",
+   "source": "Product Hunt",
+   "date": "2027-01-02",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Turbo IDM: 100% Free Internet Download Manager",
+   "link": "https://www.producthunt.com/products/turbo-idm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Turbo IDM is a free, fast and reliable download manager for Windows with multi-connection downloads, video downloading and browser integration.",
+   "source": "Product Hunt",
+   "date": "2027-01-02",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Wings2Fashion: Custom Clothing Manufacturer & Apparel Exporter",
+   "link": "https://www.producthunt.com/products/wings2fashion?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Your trusted partner in clothing manufacturing and apparel export from India, Wings2Fashion combines creative design, premium fabrics, and advanced production to bring your fashion ideas to life.",
+   "source": "Product Hunt",
+   "date": "2027-01-02",
+   "category": "other",
+   "level": "B"
+  },
+  {
+   "title": "[新品] Awwtomation: Connect 500+ business tools to any AI client with one URL",
+   "link": "https://www.producthunt.com/products/awwtomation?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Awwtomation MCP is a hosted gateway that connects 500+ business tools, such as Shopify, HubSpot, Stripe and Slack, to any AI client through one OAuth-secured MCP URL. Connections start read-only, and ",
+   "source": "Product Hunt",
+   "date": "2027-01-02",
+   "category": "ai_tools",
+   "level": "A"
+  },
+  {
+   "title": "[新品] Universe Talk: Ask the Universe a question. Get an AI tarot reading.",
+   "link": "https://www.producthunt.com/products/universe-talk?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "Free AI tarot reading. Ask the Universe one question a day, choose a card from the full 78-card deck, and get a personal reading. Ask follow-ups in the same Reading. No sign-up needed. For reflection ",
+   "source": "Product Hunt",
+   "date": "2027-01-02",
+   "category": "ai_tools",
+   "level": "B"
+  },
+  {
+   "title": "[新品] QuickMorseCode: Translate, hear and learn Morse code, free in your browser",
+   "link": "https://www.producthunt.com/products/quickmorsecode?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+tk+%28ID%3A+296491%29",
+   "summary": "QuickMorseCode turns text into Morse code and back as you type. Hear it, flash it as light or save it as a WAV file. Learn by ear with a Koch trainer, decode Morse from audio, or design a name bracele",
+   "source": "Product Hunt",
+   "date": "2027-01-02",
+   "category": "other",
    "level": "B"
   }
  ]
